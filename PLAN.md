@@ -1,6 +1,6 @@
 # PLAN.md — Vyasa Reader
 
-**Status:** Phases 00–06 written; runtime and deployment unverified. Permission recorded 2026-11-10. Direct one-story website-fetch update merged to `main` in PR #4 (2026-11-15). First-story approval enforcement is on `fix/first-story-review-gate` awaiting final review/merge. Six-paragraph `aruni-uddalaka` text was separately reviewed and an approved PRIVATE overlay prepared on 2026-11-17. Default in-app click-to-read HTML chapter loading is now coded on this same branch, with optional HTTP Basic protection and explicit Original links. Runtime, deployment and Android behavior remain unverified.
+**Status (2026-12-20):** Phases 00–06 written. PR #4 and PR #5 merged into `main` (PR #5 on 2026-12-20). Default user-selected HTML story/chapter fetching, local server caching, optional HTTP Basic protection and explicit Original links are coded; live fetching, Android and EC2 remain unverified. The reviewed six-paragraph `aruni-uddalaka` **private overlay** is not committed or deployed. New branch `feature/reader-ui-redesign` starts from merged `main`; target screenshot layout is planned, not built.
 
 ## Goal
 
@@ -57,7 +57,18 @@ Build an independent, Android-first Kannada Mahabharata reader that also works o
 
 Default in-app, user-selected HTML chapter reading and a private server cache are implemented as **source only** (2026-11-17); no special mode switch or mandatory reader login. The Original link is opt-in. This does not auto-approve catalog items, crawl all chapters, expand public reuse rights, or replace manual review. See `docs/ON_DEMAND.md`. Runtime behavior remains unverified.
 
-These are proposed maintenance/integration tasks, **not completed phases**. Keep the existing simple Flask + JSON architecture. Work on only one explicitly requested task at a time.
+The numbered maintenance items remain proposed unless expressly completed in `docs/PROGRESS.md`; the default in-app click-to-fetch feature is already source-implemented but **not runtime-verified**. Preserve the simple Flask + JSON architecture and work on one scoped task at a time.
+
+## Pending reader UI redesign (new branch; not implemented)
+
+The user's supplied desktop and mobile reference screenshots define the **target visual layout**, not the current output. Implement separately after this documentation-sync task.
+
+- Desktop: chapter/story navigation sidebar on the left, focused Kannada reader in the middle, reading-progress/bookmark sidebar on the right.
+- Mobile: compact header, readable central story column, **fixed bottom Previous / Home / Chapters / Next** navigation that does not obscure content.
+- Controls: keep font A−/A+, theme, bookmark, Previous/Next, explicit **View original on VyasaOnline**, progress/resume behavior, safe unreviewed notice, and keyboard/touch accessibility.
+- Show real chapter labels/subtitles and reading progress **only when grounded in actual catalog/reader data**; no fabricated chapter number, collection, percentage, or content. The current backend does not provide the proposed full chapter hierarchy or progress percentage.
+- Preserve current Flask routes, persisted localStorage schema, fetch limits, private approved-content gate, Git-ignored server cache, and personal-use rights boundary.
+- Acceptance still pending: manual desktop and Android viewport checks, chapter index/data quality, fetch fallback, bookmarks, resume, and PWA HTTPS install. No screenshot-style UI or progress-percentage control is present today.
 
 ## Strict implementation workflow
 
@@ -82,7 +93,7 @@ These are proposed maintenance/integration tasks, **not completed phases**. Keep
 - [ ] Kannada text readable on Android and desktop; font/theme controls work.
 - [ ] Close/reopen installed app: last **in-app** story and nearby paragraph return.
 - [ ] Explicitly selected chapter does not get overridden by saved progress.
-- [ ] Link-only items open the original source; no false scroll-resume claim.
+- [ ] Supported HTML items open inside the app when selected; the Original site opens **only on an explicit click**. Unsupported items remain in app with an unavailable notice and optional Original link. No external-page scroll-resume claim.
 - [ ] Storage cleared/private mode gracefully loses saved position.
 - [ ] Installed HTTPS PWA launches standalone; offline shell handles missing content.
 - [ ] EC2 uses HTTPS, keeps Gunicorn private, and restarts after reboot.

@@ -1,5 +1,15 @@
 # Development Log
 
+## 2026-12-20 — Synchronize merged reader docs before screenshot UI redesign
+- Scope: Documentation-only audit on `feature/reader-ui-redesign` (created from merged `main`, PR #5); no app code, layout, server configuration, or tests changed.
+- Source comparison: Checked Flask routes, website HTML parser, private cache, public catalog, templates, CSS, JS state, service worker/manifest, Gunicorn service and deployment instructions against README, PLAN, progress, import, local run, default reader, PWA and deployment docs.
+- Corrected: PR #5 merged status, references to the retired `fix/first-story-review-gate` setup branch, obsolete claims that in-app reading needs an overlay/password/mode flag or that Flask has no runtime fetcher, and stale PWA cache wording.
+- Clarified: Manual approval for the privately reviewed Aruni JSON is **separate** from default `auto_unreviewed` user-selected HTML previews; public catalog remains `link_only`. Original site opens only on explicit click. Historical `prompts/PHASE_XX_*.md` and prior dated log entries remain unchanged as historical records.
+- Reader UI target (still pending): screenshot-inspired desktop navigation/reader/progress columns and mobile fixed-bottom navigation, without fake chapter labels or percentages. Tests and EC2/Android verification still pending.
+- Deployment documentation warning: checked-in service uses **two Gunicorn workers**, while the JSON fetch quota is protected only by a per-process lock and is not atomic between workers. Optional HTTP Basic credentials are **not set** in the service, so an unmodified publicly exposed instance would allow anonymous access. No config change or deployment performed.
+- Modified: `README.md`, `PLAN.md`, `docs/PROGRESS.md`, `docs/FIRST_IMPORT.md`, `docs/LOCAL_VERIFICATION.md`, `docs/ON_DEMAND.md`, `docs/PWA.md`, `deploy/DEPLOY_EC2.md`, `docs/DEVELOPMENT_LOG.md`.
+- Verification: GitHub source/documentation review only. No shell, Python, Git CLI, Flask, browser runtime, Android, EC2, or tests executed.
+
 ## 2026-11-17 — Make in-app chapter reading the default (same unmerged branch)
 - Scope: Reader navigation and optional source-link behavior, replacing the opt-in mode switch.
 - Summary: Stories and Parvas lead directly to the in-app source indexes; selecting a supported chapter fetches/caches only that HTML page and renders it in reader. Curated source entries fall back to automatic preview if no approved private copy is available. Original website requires explicit click; unsupported content stays on an in-app notice. Removed `VYASA_ON_DEMAND` requirement and the always-on password prompt. Optional paired HTTP Basic credentials remain for private HTTPS deployment; server-side quota, host allowlist, attribution, preview/review gate, and Git-ignored cache retained.

@@ -1,6 +1,6 @@
 # First selected content import — Aruni Uddalaka
 
-Status: **private Kannada story JSON source-reviewed and marked `approved` on 2026-11-17, in a separate private overlay ZIP; not committed, installed, run or deployed**. The repository importer itself was not executed. The unmerged `fix/first-story-review-gate` branch and public catalog remain `link_only`; in-app reading is enabled only once the private overlay is installed.
+Status (2026-12-20): **A six-paragraph Kannada story was reviewed and approved only in a separate private overlay on 2026-11-17; that overlay was not committed, installed, run or deployed.** PR #5 containing the review gate and automatic single-page HTML reader has been merged into `main`. The public catalog still marks `aruni-uddalaka` `link_only`, but a user-selected supported page can display as an explicitly **unreviewed automatic preview** without the overlay. A reviewed copy requires the private overlay and catalog update. The one-story importer was not executed.
 
 ## Verified references
 
@@ -24,13 +24,13 @@ Status: **private Kannada story JSON source-reviewed and marked `approved` on 20
 - All six draft paragraphs (`p0001`–`p0006`) were independently compared character-for-character to a manual plain-text capture of the *rendered* original story at the primary URL. After stripping website link formatting and normalizing the spaces, six of six matched. Original HTML bytes were unavailable, so this is not a raw HTML byte comparison.
 - The exact unmodified story-text SHA-256 remains `a448285a02fb0b30e7ba00322afbc041dbeda16bba30331a3dbfeb81acbb040c`. No website prose or Sanskrit verses were invented. The private JSON now has `review_status: approved` plus review metadata; the private catalog entry for `aruni-uddalaka` has `content_status: approved` and `content_path: "aruni-uddalaka.json"`.
 - The approved files are supplied as a **private ChatGPT ZIP**, not committed to public GitHub. The ZIP contains `data/content/aruni-uddalaka.json`, a private `data/catalog.json` snapshot, and `INSTALL_PRIVATE.md`. GitHub `data/catalog.json` deliberately remains `link_only` because the translation file is excluded from public Git.
-- **Install into a private checkout or private EC2 deployment after merging this branch:** copy the JSON into `data/content/`; update *only* the `aruni-uddalaka` record in the private catalog to `approved`, `content_path: "aruni-uddalaka.json"` (or use the ZIP's full catalog snapshot only if no newer changes were made).
-- Only after both approved files are installed together will `/read/aruni-uddalaka` be eligible to display six paragraph blocks, linked credit, reader controls, bookmarks and resume. This behavior is derived from source inspection only; Flask, Android, HTTPS and EC2 checks were **not run**.
+- **Install into a private checkout or private EC2 deployment (PR #5 is merged):** copy the JSON into `data/content/`; update *only* the `aruni-uddalaka` record in the private catalog to `approved`, `content_path: "aruni-uddalaka.json"` (or use the ZIP's full catalog snapshot only if no newer changes were made).
+- Only after both approved files are installed together will `/read/aruni-uddalaka` use the **reviewed six-paragraph local copy** with stable IDs. Without the overlay, it may show a separate **unreviewed** auto-fetched preview with controls if source extraction works. Flask, Android, HTTPS and EC2 checks were **not run**.
 - Keep ZIP, text, and the private catalog overlay out of public Git. If source revisions change paragraph boundaries, re-import to another private file, review before approval, and preserve anchors as needed.
 
-## Separate optional on-demand preview
+## Default in-app HTML preview (separate from manual approval)
 
-The user-requested, password-protected on-demand mode (`docs/ON_DEMAND.md`) can privately fetch one supported VyasaOnline HTML page when clicked and cache it in ignored `data/runtime/`. Such content is **unreviewed preview**, never automatically marked `approved` in `data/catalog.json`. The previously reviewed `data/content/aruni-uddalaka.json` and its manual approval process remain independent and preferred if installed.
+Selecting one supported VyasaOnline HTML story/chapter makes Flask attempt to fetch it into Git-ignored `data/runtime/` by default. No special mode flag or required password. This content is labeled `auto_unreviewed`, **not** catalog `approved`. The separately reviewed `data/content/aruni-uddalaka.json` plus private catalog approval take priority when installed. The original website opens only through an explicit link. See [`ON_DEMAND.md`](ON_DEMAND.md).
 
 ## Local testing
 
@@ -48,5 +48,5 @@ For clone/setup instructions, installing the separate approved private overlay, 
 ## Privacy and compatibility
 
 - `data/content/aruni-uddalaka.json` and `private-story.txt` are ignored by Git. **Never commit the imported translation to this public repository by default.**
-- In-app reader uses local `data/content/` JSON files; an approved catalog entry without its private file will display "text not available". Keep both files together on the intended private server.
-- No runtime fetch by Flask, no periodic polling, no bulk scraping, no automatic publish and no remote upload. Fetch failures require manual handling; no execution/Android/EC2 checks have been run.
+- A manually approved item loads private `data/content/` JSON only when its catalog entry and file `review_status` are approved. Otherwise the app can fall back to a separate **unreviewed** website preview; if that fails, it displays an in-app unavailable notice and optional Original link. Keep reviewed files and private catalog metadata together.
+- Flask **does** fetch one user-selected supported HTML page during normal reader navigation. There is **no** periodic polling, bulk crawl, background pre-download, automatic catalog approval, public-Git text import or remote upload. Fetch failures show an in-app fallback; runtime, Android and EC2 remain unverified.

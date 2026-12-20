@@ -1,6 +1,6 @@
 # Default in-app Kannada chapter reading
 
-**Status:** Implemented as source on `fix/first-story-review-gate`; not run or device-verified. This workflow is for the expressly permitted **personal, non-commercial** reading app. It is not a license to redistribute translations to a public audience.
+**Status (2026-12-20):** Default HTML story/chapter reading merged into `main` in PR #5. The new `feature/reader-ui-redesign` branch has the same reader source for now; screenshot-style UI is not implemented. Actual Flask, Android and EC2 behavior is unverified. The permission is for **personal, non-commercial** use, not public redistribution.
 
 ## Reader flow — no mode switch
 
@@ -18,8 +18,8 @@ Each fetched chapter is marked `auto_unreviewed` and visibly identified as an un
 From a clean checkout of the feature branch, using Python 3.10+:
 
 ```powershell
-git switch fix/first-story-review-gate
-git pull --ff-only origin fix/first-story-review-gate
+git switch feature/reader-ui-redesign
+git pull --ff-only origin feature/reader-ui-redesign
 py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install "Flask>=3,<4"
 .\.venv\Scripts\python.exe app.py
@@ -61,7 +61,7 @@ If a source index fails, inspect the original-index link, update local feature b
 
 - HTTPS allowlist: `vyasaonline.com` and `www.vyasaonline.com`; redirects and URL extensions for PDFs/archives/images blocked. Plain text is escaped in Jinja; no remote HTML/script execution.
 - Only one selected index or chapter page is fetched at a time. No background bulk crawler, automatic per-chapter refresh, or all-chapter pre-download.
-- Fetch quota is 20 **uncached** outbound requests/hour per single-worker app, persisted in `data/runtime/fetch_times.json`. Multiple production workers need stronger shared rate limiting and access controls. Initial index requests also count.
+- The current code aims for **20 uncached outbound requests/hour**, counts index fetches and stores timestamps in `data/runtime/fetch_times.json`. **Deployment mismatch:** `deploy/vyasa-reader.service` currently starts **two Gunicorn workers**, but its lock is process-local and the JSON file update is not atomic between workers. This quota cannot be relied upon with the checked-in deployment config. Before remote deployment, use one worker or implement a shared atomic rate limiter; this documentation update does **not** change the service file.
 - Cached translations and index metadata are Git-ignored under `data/runtime/`; do not force-commit them or the separately approved private Aruni overlay.
 - A story whose source HTML cannot be parsed is *not* promised to work; original website remains available on explicit request.
-- This branch changes reader defaults and navigation only. Flask runtime, actual chapter extraction, Android PWA, and EC2 security have **not been tested**.
+- Reader defaults are already merged through PR #5; the new branch still lacks the screenshot-style desktop/mobile reader layout and reading-percentage display. Flask runtime, actual chapter extraction, Android PWA, and EC2 security have **not been tested**.

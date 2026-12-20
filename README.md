@@ -1,13 +1,13 @@
 # Vyasa Reader
 
-**Status:** Phases 00–06 written, including PWA PNG icons; runtime, Android, and deployment not verified. Written permission for personal, non-commercial website-text use received 2026-11-10. The public catalog remains link-only except the fictional demo. One six-paragraph Kannada story has been reviewed and approved **in a separate private installation overlay**, not committed or deployed. Default in-app reading of selected VyasaOnline HTML stories/chapters is now implemented as source on the unmerged feature branch; password protection is optional and runtime behavior remains unverified.
+**Status (2026-12-20):** PR #5 merged into `main`. Default **in-app** reading for user-selected VyasaOnline HTML stories/chapters is in source code, with local server caching and an explicit original-site link. The public catalog approves only the fictional demo; the reviewed six-paragraph Aruni story exists in a **separate private overlay**, not in public Git or deployed. Runtime, Android, and EC2 behavior are **not verified**. The screenshot-inspired desktop/mobile reader redesign is **not implemented**; work is planned on `feature/reader-ui-redesign`.
 
 Small, independent Kannada Mahabharata reader for **Android and PC**, intended to run on an AWS EC2 instance. Goal: comfortable reading and resume from where you stopped.
 
 ## Experience
 
 - Open the installed app icon; resume the last permitted **in-app** story near its saved paragraph.
-- Browse Stories or Parvas/Chapters. Use Previous/Next, bookmarks, larger text, and dark/light mode.
+- Browse Stories or Parvas/Chapters. The current simple layout has Previous/Next, bookmarks, larger text, and dark/light mode. It does **not** yet have the requested three-column desktop reader, reading-progress sidebar, or fixed mobile navigation.
 - **Default:** Stories → select a story, or Parvas → select a Parva → select a chapter; each opens in the app, fetching that one permitted HTML page into private server cache if not already saved. The reader labels auto-extracted text unreviewed. VyasaOnline opens only when the reader explicitly clicks an **Original** link.
 - Same-browser/device progress only; clearing site data or using private browsing can remove it. **Exact resume does not work reliably inside external VyasaOnline pages.**
 
@@ -72,7 +72,9 @@ Use [`docs/LOCAL_VERIFICATION.md`](docs/LOCAL_VERIFICATION.md) and [`docs/ON_DEM
 
 ## Next work
 
-A six-paragraph Kannada story draft for `aruni-uddalaka` was prepared privately on 2026-11-15 and compared with the rendered original source on 2026-11-17. All six normalized story paragraphs matched; an approved private JSON and private catalog overlay were prepared **outside GitHub**. The overlay has **not** been installed or tested in the app. The public catalog remains `link_only`. See `docs/FIRST_IMPORT.md` for source hash, private overlay setup, and independent re-import instructions. The Aruni importer now fails closed unless exactly six paragraphs begin and end with the expected original-story text; this is a source-structure guard, **not** proof of textual accuracy. Reference the author's reader at https://vyasaonline.github.io/mahAbhArata/ and its GitHub `content` branch at https://github.com/vyasaonline/mahAbhArata/tree/content only for chapter cross-checking, not automatic replacement of website text. No content has been imported or deployed by this change. Revision handling and offline text caching remain separate work.
+**UI redesign is pending on `feature/reader-ui-redesign`.** Target: responsive three-column desktop reader (left chapter navigation, centre text, right progress/bookmarks); mobile header, Kannada reading column, and fixed bottom navigation. Progress percentages/indicators and parva/chapter metadata must use actual tracked state and source, not invented values. Preserve existing reader controls, cache, attribution, original-site opt-in link, and localStorage keys. Manual checks and content-fetch verification must precede deployment. See `PLAN.md` and `docs/PROGRESS.md`.
+
+A six-paragraph Kannada story draft for `aruni-uddalaka` was prepared privately on 2026-11-15 and compared with the rendered original source on 2026-11-17. All six normalized story paragraphs matched; an approved private JSON and private catalog overlay were prepared **outside GitHub**. The overlay has **not** been installed or tested in the app. The public catalog remains `link_only`. See `docs/FIRST_IMPORT.md` for source hash, private overlay setup, and independent re-import instructions. The Aruni importer now fails closed unless exactly six paragraphs begin and end with the expected original-story text; this is a source-structure guard, **not** proof of textual accuracy. Reference the author's reader at https://vyasaonline.github.io/mahAbhArata/ and its GitHub `content` branch at https://github.com/vyasaonline/mahAbhArata/tree/content only for chapter cross-checking, not automatic replacement of website text. No translated text is committed or deployed by this documentation update; private runtime fetch/cache exists in source but remains unverified. Revision handling and offline text caching remain separate work.
 
 ## Project documents
 
@@ -94,10 +96,10 @@ Avoid extra index/reference files unless project complexity actually requires th
 ## Claude Code: start and continue
 
 1. Put `CLAUDE.md`, `README.md`, `PLAN.md`, `SOURCES_AND_RIGHTS.md`, `docs/PROGRESS.md`, and the `prompts/` folder in the project.
-2. Request **Phase 00** using `prompts/PHASE_00_SOURCE_AND_RIGHTS.md`.
-3. Claude reads minimum relevant context, gives a brief plan, then **waits for `APPROVED`** (required by the phase prompts).
-4. After approval, Claude edits **only that phase**, updates progress and development log, reports affected files and `Verification: not run`, then stops.
-5. Review changes yourself. Request the next phase explicitly when ready. Never generate the whole app in one request.
+2. Phases **00–06 are already written**. The `prompts/PHASE_XX_*.md` files document their original scoped requirements; do **not** restart Phase 00 for the current redesign.
+3. For a new explicitly scoped maintenance task such as the reader UI redesign, follow `CLAUDE.md` and current `docs/PROGRESS.md`; apply a phase-prompt `APPROVED` gate only if using that phase prompt.
+4. Update progress and development log after each completed task; mark verification **not run** unless actually tested.
+5. Review changes on the feature branch before any merge or deployment.
 
 **Important:** Current `CLAUDE.md` forbids executing commands, tests, builds, installs, Git, and deployment. Claude may prepare deployment instructions in Phase 06 but must **not** deploy. You run manual checks and commands separately.
 

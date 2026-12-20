@@ -6,6 +6,8 @@ Placeholders: `YOUR_DOMAIN` (e.g. `reader.example.com`), `YOUR_IP` (your home/of
 
 Files: `deploy/vyasa-reader.service` (systemd unit) and `deploy/nginx-vyasa-reader.conf` (Nginx site).
 
+**Pre-deployment blockers (2026-12-20, documentation audit):** PR #5's default user-selected HTML reader has been merged, but this deployment configuration has **not** been validated. It starts **two Gunicorn workers**; the reader's current 20/hour server fetch quota is guarded by a process-local lock and a non-atomic shared JSON file. That quota is **not reliable** with two workers. Also, the included service does **not** set `VYASA_PRIVATE_USER` / `VYASA_PRIVATE_PASSWORD`, so by default the site is accessible without a login over publicly reachable HTTPS. The recorded translation permission covers **personal, non-commercial** use, not public redistribution. **Do not deploy this unmodified configuration as a public translated-content service.** Before private remote use, arrange authenticated access and a safe shared/single-worker limit; these are **not implemented or verified** by this documentation change.
+
 ## 1. Check the instance (read-only)
 
 ```
@@ -48,6 +50,8 @@ sudo -u vyasa /opt/vyasa-reader/.venv/bin/pip install -r /opt/vyasa-reader/requi
 Private repo: use a read-only deploy key for the `vyasa` user, or copy the files from your PC with `scp -r`. Never commit keys, tokens, or passwords to the repo.
 
 ## 4. Gunicorn under systemd
+
+**Current file check:** `deploy/vyasa-reader.service` uses `--workers 2` and contains no credential environment variables. It is a *sample*, not an approved production configuration for the new default text fetcher. The local Basic-auth gate works only if **both** `VYASA_PRIVATE_USER` and `VYASA_PRIVATE_PASSWORD` are set in the running server environment. Configure those privately on the intended personal HTTPS instance, and use a single worker or an actual cross-worker limiter before deploying. Do not commit credentials; restrict permissions of local environment files. No server changes are made by this task.
 
 ```
 sudo cp /opt/vyasa-reader/deploy/vyasa-reader.service /etc/systemd/system/

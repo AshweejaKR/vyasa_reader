@@ -1,6 +1,6 @@
 # Vyasa Reader — Local run and verification (first Kannada story)
 
-**Status:** Instructions prepared, **not executed**. The feature branch now defaults to **in-app chapter reading**, without the approved ZIP, mode variable or login prompt. See [`ON_DEMAND.md`](ON_DEMAND.md). The separately reviewed Aruni private overlay remains optional and outside Git.
+**Status (2026-12-20):** Instructions prepared, **not executed**. PR #5 was merged into `main`. This guide now targets `feature/reader-ui-redesign`, which currently has the same reader implementation; the reference-screenshot UI is not implemented. Default in-app chapter selection needs no ZIP or mode switch. Optional HTTP Basic credentials are supported; the reviewed Aruni overlay remains private and uncommitted.
 
 ## 1. Clone the feature branch (Windows PowerShell)
 
@@ -9,21 +9,21 @@ From a terminal in the directory where you keep projects:
 ```powershell
 git clone https://github.com/AshweejaKR/vyasa_reader.git
 cd vyasa_reader
-git switch --track origin/fix/first-story-review-gate
+git switch --track origin/feature/reader-ui-redesign
 py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install "Flask>=3,<4"
 ```
 
 Use Python 3.10+ (the code uses `Path.is_relative_to`). On Windows, **Gunicorn is not required** to run the Flask development app; it is for Linux deployment. The only app dependency needed for this local check is Flask.
 
-Already have a clone? Ensure the checkout is clean **before** adding private data, fetch branch updates, and switch to `fix/first-story-review-gate`; do not overwrite uncommitted work.
+Already have a clone? Ensure the checkout is clean **before** adding private data, fetch branch updates, and switch to `feature/reader-ui-redesign`; do not overwrite uncommitted work.
 
 Linux/macOS alternative:
 
 ```sh
 git clone https://github.com/AshweejaKR/vyasa_reader.git
 cd vyasa_reader
-git switch --track origin/fix/first-story-review-gate
+git switch --track origin/feature/reader-ui-redesign
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 ```
@@ -97,4 +97,4 @@ git status --short
 
 ## 6. Record outcomes
 
-For each acceptance check, record **Pass/Fail**, browser/OS, any failure steps and screenshot locally. Do not mark Android/EC2 as verified until tested on those devices. The final merge of this feature branch remains the owner's decision.
+For each acceptance check, record **Pass/Fail**, browser/OS, any failure steps and screenshot locally. Do not mark Android/EC2 as verified until tested on those devices. PR #5 is merged already; the **new UI redesign branch** is separate and unmerged. A documentation-only sync does not complete the redesign.
