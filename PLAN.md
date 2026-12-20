@@ -10,7 +10,7 @@ Build an independent, Android-first Kannada Mahabharata reader that also works o
 
 - Browse a small, curated catalog: Kannada stories and Parva/chapter links.
 - Read **permitted** content in a clean, responsive layout; large Kannada text, font controls, dark/light mode, Previous/Next.
-- Save the last in-app item and paragraph position automatically in browser `localStorage`; enable auto-resume by default, provide Continue Reading and bookmarks.
+- Save the last in-app item and paragraph position automatically in browser `localStorage`; offer optional auto-resume (off for new users), Continue Reading and bookmarks.
 - Install as an Android PWA over HTTPS; use a home-screen icon and basic offline app shell.
 - Work on mobile and desktop. Progress is **device/browser-specific**, not synchronized.
 
@@ -69,6 +69,14 @@ The user's supplied desktop/mobile screenshots guide this branch's visual design
 - The sidebar uses cached Parva/collection titles and real sibling chapter entries. The percentage is an **approximation computed from the current reader viewport/scroll position**, not backend completion history. No fabricated chapter numbers, translations or subtitles.
 - Preserve current Flask routes, persisted localStorage schema, fetch limits, private approved-content gate, Git-ignored server cache, and personal-use rights boundary.
 - Acceptance still pending: manual desktop/Android behavior, index accuracy, chapter fetch quality, previous/next, scroll percentage, bookmarks, resume, and HTTPS PWA installation. **Defer UI polish checks while the full Mahabharata Parva/Upa Parva/chapter flow is validated.**
+
+## Main reader default and alternate stories mode — source implemented
+
+- **Default Home selection:** Main Mahabharata (18 Maha Parvas), then source-linked Upa Parvas and Chapters. The index is loaded once into private server cache on Home; chapter text fetches only upon selection.
+- **User setting:** Select Individual Stories on Home to switch the displayed collection. Preference persists in device localStorage as `vyasa.v1.libraryMode`; direct Stories and Parvas URLs remain accessible. Never conflate the selected 59 Stories with the 18 main books. The website's in-progress Harivamsha is excluded from the default 18.
+- **Existing automatic resume:** User-selectable and retained for existing saved preferences, but off for new users so opening the app shows the Main library.
+- **Older source chapters:** Group direct chapter links by actual Upa Parva prefixes in source titles; newer pages use linked Upa Parva indexes. This does not create fabricated source URLs.
+- **Runtime:** No Flask/Android or full source-parse testing conducted for this change. Record as pending before merge.
 
 ## Current content-reading priority — source implementation prepared
 

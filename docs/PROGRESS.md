@@ -38,7 +38,8 @@ Rules: Change only the requested phase after approval. Mark complete only after 
 - [ ] **TODO — deferred:** Validate chapter text revisions and bookmark/paragraph anchor stability; PWA offline content still shell-only.
 - [x] Prioritized full Mahabharata chapter flow over deferred UI polishing (2026-12-20).
 - [x] Prepared source-only Parva → available Upa Parva → chapter navigation with filtered real VyasaOnline links and v2 index/chapter cache, preserving single-page fetch and explicit Original choice (2026-12-20; **runtime not run**).
-- [ ] **Priority 1 — verify on local Windows + Android:** Parvas → Adi Parva → available Upa Parva → Chapter 1 text, previous/next order, long Kannada body, no wrong footer/related links; then test another Maha Parva. Record actual errors before marking passed.
+- [x] Implemented default **Home = Main 18 Maha Parvas**, optional persistent **Individual Stories** preference, source-title Upa Parva headings for older direct-chapter lists, and separate Harivamsha exclusion (2026-12-20; source only, **not tested**).
+- [ ] **Priority 1 — verify on local Windows + Android:** Home displays 18 main Parvas by default; switch to Stories and refresh to confirm preference; switch back; Adi Parva → Upa Parva → Chapter 1 text; older Sabha Parva shows Upa Parva headings above chapter links; check another main Parva and Previous/Next. Record failures.
 - [ ] Install approved private JSON plus private catalog overlay into a checkout and confirm `/read/aruni-uddalaka` displays correctly.
 - [ ] Manual reader/resume/bookmark checks and handling of revised paragraph anchors.
 - [ ] Manual revision refresh for Adi Parva, additional recensions, and Shastra Samgraha when available.

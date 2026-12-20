@@ -4,8 +4,8 @@
 
 ## Reader flow — no mode switch
 
-1. Open the app home page at `http://127.0.0.1:5000/`.
-2. Choose **Stories** for the separate selected-story index, or **Parvas** for the main 18-Parva Mahabharata index. Select one Parva; where the source offers linked Upa Parvas, select an Upa Parva, then its chapter. On older index layouts, the Parva may link directly to chapters. No background bulk download.
+1. Open the app home page at `http://127.0.0.1:5000/`. **Main Mahabharata (18 Maha Parvas)** is the default Home collection. Choose **Individual Stories** using the Home collection selector when wanted; the choice is saved in that browser. The Home page retrieves only the missing Maha Parva **index**, not all chapters. New browser profiles have auto-resume off by default; users can enable it separately.
+2. Select a Maha Parva → linked Upa Parva → Chapter. On older index layouts without separate Upa Parva URLs, chapter links are grouped under the Upa Parva names already present in their original titles. The separate **Individual Stories** mode remains available; it is not the full epic. Harivamsha remains distinct from the 18 main Parvas. No background bulk download.
 3. Select one story or chapter. Flask retrieves **that one allowed VyasaOnline HTML page** (unless already cached), extracts text, and displays it in the reader without navigating to VyasaOnline.
 4. A successfully fetched chapter is stored privately in `data/runtime/chapters-v2/v-*.json` on the Flask/EC2 server. Indexes are cached as `data/runtime/index-v2-*.json`; the v2 paths intentionally avoid stale or mixed legacy cached index entries. Only user-selected pages are fetched. No public catalog edits required.
 5. Use **View original on VyasaOnline** in the reader **only when you intentionally want to visit the source**. The source-list page also has an explicit original-index link. Fetch failures, PDF-only sources and unsupported layouts show an in-app notice, never an automatic offsite redirect.

@@ -12,7 +12,12 @@
   {% if error %}<p class="notice" role="alert">{{ error }}</p>{% endif %}
   {% if entries %}
   <ol class="list chapter-index">
+    {% set group = namespace(upa='') %}
     {% for entry in entries %}
+    {% if entry.upa_title is defined and entry.upa_title != group.upa %}
+    <li class="chapter-group-title"><h2>{{ entry.upa_title }}</h2></li>
+    {% set group.upa = entry.upa_title %}
+    {% endif %}
     <li>
       {% if entry.kind in ('parva', 'upa_parva') %}
       <a href="{{ url_for('source_browse', section='parvas', parent=entry.id) }}">{{ entry.title }}</a>

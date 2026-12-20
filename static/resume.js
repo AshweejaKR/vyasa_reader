@@ -19,7 +19,7 @@
     if (!s || typeof s !== "object" || s.v !== 1) s = {};
     return {
       v: 1,
-      auto: s.auto !== false,
+      auto: s.auto === true,
       last: clean(s.last),
       items: s.items && typeof s.items === "object" && !Array.isArray(s.items) ? s.items : {},
       bookmarks: Array.isArray(s.bookmarks) ? s.bookmarks.map(clean).filter(Boolean) : []
@@ -179,6 +179,21 @@
   }
 
   function home(box) {
+    var mode = document.getElementById("library-mode");
+    if (mode) {
+      var stored = null;
+      try { stored = localStorage.getItem("vyasa.v1.libraryMode"); } catch (e) {}
+      mode.value = stored === "stories" ? "stories" : "parvas";
+      function showLibrary() {
+        document.getElementById("parvas").hidden = mode.value !== "parvas";
+        document.getElementById("stories").hidden = mode.value !== "stories";
+      }
+      mode.addEventListener("change", function () {
+        try { localStorage.setItem("vyasa.v1.libraryMode", mode.value); } catch (e) {}
+        showLibrary();
+      });
+      showLibrary();
+    }
     var titles = {};
     try { titles = JSON.parse(box.getAttribute("data-items")) || {}; } catch (e) { titles = {}; }
     var s = load();

@@ -1,30 +1,53 @@
 {% extends "base.html" %}
 {% from "_items.html" import entries %}
+{% block title %}ಮಹಾಭಾರತ — ವ್ಯಾಸ ಓದುಗ{% endblock %}
 {% block content %}
 {% if error %}<p class="notice" role="alert">{{ error }}</p>{% endif %}
 
-<section aria-labelledby="continue">
-  <h2 id="continue">Continue Reading</h2>
-  <div id="resume" data-items='{{ approved|tojson }}'>
-    <p class="empty" id="resume-empty">Nothing yet. Your last story will appear here.</p>
-    <p id="resume-go" hidden><a class="button" href="{{ url_for('home') }}">Continue Reading: <span></span></a></p>
-  </div>
-  <label class="setting"><input type="checkbox" id="auto-resume" checked> Auto-resume last story when the app opens</label>
-  <h3>Bookmarks</h3>
-  <ul class="list" id="bookmarks"></ul>
-  <p class="empty" id="bookmarks-empty">No bookmarks yet.</p>
-  <p class="credit">Reading position and bookmarks are saved only in this browser on this device. Clearing site data, private/incognito mode, or another phone or browser will not have them. Positions inside VyasaOnline pages cannot be saved.</p>
+<section class="home-library-choice" aria-labelledby="library-choice-title">
+  <h1 id="library-choice-title">ಮಹಾಭಾರತ ಓದುವ ಗ್ರಂಥಾಲಯ</h1>
+  <label for="library-mode">ಮೊದಲು ತೋರಿಸಬೇಕಾದ ವಿಭಾಗ</label>
+  <select id="library-mode" name="library-mode">
+    <option value="parvas">ಮುಖ್ಯ ಮಹಾಭಾರತ — 18 ಮಹಾಪರ್ವಗಳು (ಪೂರ್ವನಿಯೋಜಿತ)</option>
+    <option value="stories">ಪ್ರತ್ಯೇಕ ಮಹಾಭಾರತದ ಕಥೆಗಳು</option>
+  </select>
+  <p class="credit">ಈ ಆಯ್ಕೆಯನ್ನು ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಉಳಿಸಲಾಗುತ್ತದೆ. ಎರಡೂ ವಿಭಾಗಗಳನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ತೆರೆಯಬಹುದು.</p>
 </section>
 
-<section id="stories" aria-labelledby="stories-h">
-  <h2 id="stories-h"><a href="{{ url_for('stories') }}">Stories</a></h2>
-  <p><a href="{{ url_for('stories') }}">Browse Kannada stories and read here</a></p>
-  <h3>Selected stories</h3>
+<section id="parvas" class="home-library-section" aria-labelledby="parvas-h">
+  <h2 id="parvas-h">ಮುಖ್ಯ ಮಹಾಭಾರತ — 18 ಮಹಾಪರ್ವಗಳು</h2>
+  <p class="credit">ಮಹಾಪರ್ವ → ಉಪಪರ್ವ → ಅಧ್ಯಾಯ → ಕನ್ನಡ ಪಠ್ಯ</p>
+  {% if parva_error %}<p class="notice" role="alert">ಮಹಾಪರ್ವಗಳ ಪಟ್ಟಿ ಈಗ ದೊರೆಯಲಿಲ್ಲ: {{ parva_error }}</p>{% endif %}
+  {% if main_parvas %}
+  <ol class="list main-parvas">
+    {% for parva in main_parvas %}
+    <li>
+      <a href="{{ url_for('source_browse', section='parvas', parent=parva.id) }}">{{ parva.title }}</a>
+      <small>ಉಪಪರ್ವಗಳು ಮತ್ತು ಅಧ್ಯಾಯಗಳನ್ನು ನೋಡಿ</small>
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+  <p><a class="button" href="{{ url_for('parvas') }}">ಎಲ್ಲ ಮಹಾಪರ್ವಗಳನ್ನು ನೋಡಿ</a></p>
+</section>
+
+<section id="stories" class="home-library-section" aria-labelledby="stories-h" hidden>
+  <h2 id="stories-h">ಪ್ರತ್ಯೇಕ ಮಹಾಭಾರತದ ಕಥೆಗಳು</h2>
+  <p class="credit">ಆಯ್ದ ಕಥೆಗಳು — ಇದು ಪೂರ್ಣ 18-ಪರ್ವ ಮಹಾಭಾರತದ ಬದಲಿಯಲ್ಲ.</p>
+  <p><a class="button" href="{{ url_for('stories') }}">ಕಥೆಗಳ ಸಂಗ್ರಹವನ್ನು ತೆರೆಯಿರಿ</a></p>
   {{ entries(stories) }}
 </section>
 
-<section id="parvas" aria-labelledby="parvas-h">
-  <h2 id="parvas-h"><a href="{{ url_for('parvas') }}">Parvas</a></h2>
-  <p><a href="{{ url_for('parvas') }}">Browse Maha Parvas and chapters</a></p>
+<section aria-labelledby="continue">
+  <h2 id="continue">ಓದು ಮುಂದುವರಿಸಿ</h2>
+  <div id="resume" data-items='{{ approved|tojson }}'>
+    <p class="empty" id="resume-empty">ಇನ್ನೂ ಯಾವುದೇ ಓದುವ ಸ್ಥಳ ಉಳಿಸಿಲ್ಲ.</p>
+    <p id="resume-go" hidden><a class="button" href="{{ url_for('home') }}">ಮುಂದುವರಿಸಿ: <span></span></a></p>
+  </div>
+  <label class="setting"><input type="checkbox" id="auto-resume"> ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯುವಾಗ ಕೊನೆಯ ಅಧ್ಯಾಯವನ್ನು ಸ್ವಯಂ ತೆರೆಯಿರಿ</label>
+  <h3>ಉಳಿಸಿದ ಓದುವ ಸ್ಥಳಗಳು</h3>
+  <ul class="list" id="bookmarks"></ul>
+  <p class="empty" id="bookmarks-empty">ಇನ್ನೂ ಬುಕ್‌ಮಾರ್ಕ್ ಇಲ್ಲ.</p>
+  <p class="credit">ಆಯ್ಕೆ ಹಾಗೂ ಓದುವ ಪ್ರಗತಿಯನ್ನು ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಉಳಿಸಲಾಗುತ್ತದೆ.</p>
 </section>
 {% endblock %}

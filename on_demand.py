@@ -18,7 +18,7 @@ INDEX = {
     "parvas": "https://www.vyasaonline.com/translations10/",
 }
 LOCK = threading.Lock()
-PARVA_PATH = re.compile(r"^/(?:[a-z-]+-parva|harivamsha)/$")
+PARVA_PATH = re.compile(r"^/[a-z-]+-parva/$")
 CHAPTER_PATH = re.compile(r"^/[a-z-]+-chapter-\d+/$")
 POST_PATH = re.compile(r"^/\d{4}/\d{2}/\d{2}/[^/]+/mahabharata/$")
 
@@ -94,7 +94,8 @@ def navigation(section, parent=None):
         return None
     url = node["url"] if node else INDEX[section]
     # New index version excludes cached mixed Story/Parva/footer links.
-    cache_path = ROOT / ("index-v2-" + _id(url) + ".json")
+    version = "index-v3-" if section == "parvas" and parent is None else "index-v2-"
+    cache_path = ROOT / (version + _id(url) + ".json")
     cached = _read(cache_path, None)
     if isinstance(cached, list) and cached:
         return cached

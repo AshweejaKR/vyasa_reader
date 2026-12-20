@@ -28,6 +28,7 @@ def library_sidebar():
         entry for entry in registry().values()
         if isinstance(entry, dict) and entry.get("kind") == "parva"
         and entry.get("parent") == "parvas"
+        and entry.get("url", "").rstrip("/").endswith("-parva")
     ]}
 
 
@@ -128,8 +129,16 @@ def home():
     parvas = [i for i in items if i["collection"] == "parvas"]
     approved = {i["id"]: i["title"] for i in items if i["content_status"] == "approved"}
     approved.update(cached_titles())
-    return render_template("home.html", stories=stories, parvas=parvas,
-                           approved=approved, error=error)
+    try:
+        main_parvas = navigation("parvas")
+        parva_error = None
+    except SourceError as exc:
+        main_parvas, parva_error = [], str(exc)
+    return render_template(
+        "home.html", stories=stories, parvas=parvas,
+        main_parvas=main_parvas or [], parva_error=parva_error,
+        approved=approved, error=error,
+    )
 
 
 @app.route("/stories")
@@ -159,6 +168,12 @@ def source_browse(section, parent=None):
     record = registry().get(parent) if parent else None
     origin = record["url"] if record else INDEX[section]
     back_parent = record["parent"] if record and record["kind"] == "upa_parva" else None
+    if record and record["kind"] == "parva":
+        for entry in entries:
+            if entry["kind"] == "chapter":
+                name, separator, _ = entry["title"].partition(":")
+                if separator and ("ಪರ್ವ" in name or "parva" in name.casefold()):
+                    entry["upa_title"] = name.strip()
     return render_template(
         "source_list.html", section=section, parent=parent,
         parent_title=record["title"] if record else None,

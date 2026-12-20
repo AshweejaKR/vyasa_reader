@@ -65,10 +65,12 @@ Expected from the approved private overlay: six Kannada paragraphs, B.M. Ramesh 
 
 **Do not run the importer over this approved JSON**: `scripts/import_selected_story.py` refuses to overwrite existing content. The approved ZIP is already the selected reviewed text.
 
-## 4. Priority check — actual Mahabharata chapters (not executed)
+## 4. Priority check — default library and actual chapters (not executed)
+
+0. Open `/` in a fresh browser profile. **Main Mahabharata** should be selected, with the 18 source-linked Maha Parvas listed. Select **Individual Stories** using the collection setting, reload, verify it remains selected, then switch back and reload. If a saved explicit auto-resume preference redirects to a previous chapter, disable that preference on Home to inspect the library.
 
 1. After pulling the latest feature branch and restarting Flask, open **Parvas** inside the app, not Stories. The separate Stories list is a selection of 59 narrative episodes.
-2. Choose **Adi Parva**. If the website's current layout exposes **Anukramanika Parva**, select it, then **Chapter 1**. If the source lists chapters directly, select Chapter 1 from the Parva list.
+2. Choose **Adi Parva**. If the website's current layout exposes **Anukramanika Parva**, select it, then **Chapter 1**. Older indexes such as Sabha Parva may list chapters directly: verify chapter links are grouped beneath real **Upa Parva** headings derived from their source titles.
 3. Confirm Kannada text loads **inside** Vyasa Reader, the source is credited as B.M. Ramesh / VyasaOnline, and an unreviewed-preview notice appears. The optional Original link must not auto-open.
 4. Check a second Maha Parva, such as **Sabha Parva**, and its first available chapter. Do not claim all 18 work from two successes.
 5. On failure, record exact app route, source-page link, error/message and whether the site shows the requested chapter in Chrome. Index/chapter caches now use version `v2` paths under ignored `data/runtime/`; no need to delete private reviewed content.

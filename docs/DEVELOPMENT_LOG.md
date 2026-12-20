@@ -1,5 +1,12 @@
 # Development Log
 
+## 2026-12-20 — Main 18-Parva library default, Individual Stories user setting
+- Scope: Default Home library selection and source-linked Upa Parva headings on the same unmerged reader feature branch; preserve existing Android reader layout, click-to-fetch content rights, and original-site opt-in.
+- Changes: Home now displays the cached/fetched **18 main Maha Parvas** first, not the selected Stories list. User can select Individual Stories in Home settings, persisted in `vyasa.v1.libraryMode`. Existing chapter resume remains available; new browser profiles start auto-resume disabled so the Main library is visible on launch. Excluded the separate Harivamsha from the default Maha Parva count and versioned the root Parva index cache as v3. For older Parva indexes that link directly to individual chapters, show source-derived Upa Parva names as subheadings; newer linked Upa Parvas retain their own pages.
+- PWA: Bumped app-shell cache from v4 to v5; browser text/offline chapter caching unchanged.
+- Modified: `on_demand.py`, `app.py`, `templates/home.html`, `templates/source_list.html`, `static/resume.js`, `static/style.css`, `static/sw.js`, `README.md`, `PLAN.md`, `docs/PROGRESS.md`, `docs/ON_DEMAND.md`, `docs/PWA.md`, `docs/LOCAL_VERIFICATION.md`, `docs/DEVELOPMENT_LOG.md`.
+- Verification: GitHub source and live website index structure inspected. No Flask, Windows, browser, or Android runtime execution; no new translation text published. Manual verification pending.
+
 ## 2026-12-20 — Parva/Upa Parva/chapter reading first; UI tests deferred
 - Scope: Support full Mahabharata website navigation rather than treating the 59 selected Stories as full book chapters.
 - Website structure reviewed: VyasaOnline translations index with 18 Maha Parvas; Adi Parva contains Upa Parva pages and chapter links; older book indexes may list chapters directly. These vary by source page.

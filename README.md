@@ -6,9 +6,9 @@ Small, independent Kannada Mahabharata reader for **Android and PC**, intended t
 
 ## Experience
 
-- Open the installed app icon; resume the last permitted **in-app** story near its saved paragraph.
+- Open the app to the full Mahabharata library by default; automatic last-chapter resume is **off for new browser state** and can be switched on explicitly. Existing users who enabled auto-resume keep their choice.
 - Browse Stories or Parvas/Chapters. The redesigned **desktop** reader has a left library/chapter sidebar, central Kannada text, and right progress panel. **Mobile** has a compact header, A−/A+ controls, theme/bookmark icons, and fixed Previous/Home/Chapters/Next navigation. The progress percentage is an **approximation from current scroll position**, not a record of reading comprehension.
-- **Full Mahabharata:** Parvas → choose a Maha Parva → available Upa Parva (when linked) → individual chapter. Source pages with only chapter links skip the Upa Parva level. The **Stories** list is a separate collection of selected episodes, not the full Mahabharata. Only the selected permitted HTML chapter is fetched into a private versioned server cache and marked unreviewed. The original website opens only when the reader selects the **Original** link.
+- **Default library:** Home opens with the **Main Mahabharata — 18 Maha Parvas** list selected, fetched from the website's index once and privately cached. Choose one Maha Parva → linked Upa Parva → chapter; on older pages, source-derived Upa Parva names appear as headings above chapter links. Use the **Home → ಮೊದಲು ತೋರಿಸಬೇಕಾದ ವಿಭಾಗ** selector to switch to **Individual Stories**; the choice is stored only in this browser (`vyasa.v1.libraryMode`). The separately linked Stories index is a collection of selected episodes, not the full epic. Harivamsha is not counted among the 18 main Parvas. A selected HTML chapter is fetched into private server cache and marked unreviewed; Original is always optional.
 - Same-browser/device progress only; clearing site data or using private browsing can remove it. **Exact resume does not work reliably inside external VyasaOnline pages.**
 
 ## Design choices
@@ -69,6 +69,10 @@ Limits: positions and bookmarks live only in this browser on this device. Cleari
 ## Local verification (not run)
 
 Use [`docs/LOCAL_VERIFICATION.md`](docs/LOCAL_VERIFICATION.md) and [`docs/ON_DEMAND.md`](docs/ON_DEMAND.md) for Windows setup and default in-app chapter browsing. No `VYASA_ON_DEMAND` switch or mandatory login is needed locally. A reader may set both `VYASA_PRIVATE_USER` and `VYASA_PRIVATE_PASSWORD` to protect a private HTTPS deployment. The selected story text is cached under Git-ignored `data/runtime/` and is **not** marked editorially approved. The public catalog remains `link_only` for unreviewed source material. Runtime behavior, Android and EC2 have not been verified.
+
+## Library mode: default Main Mahabharata, optional Individual Stories
+
+The Home selector defaults to `parvas`. Switching to `stories` changes the visible Home collection and stores `vyasa.v1.libraryMode` in localStorage; direct links to either library remain available. The initial Home view fetches **only the 18-Maha-Parva index** when not cached, not all chapters. Older Parva pages that list chapter links directly can show Upa Parva headings from prefixes in the **source's own Kannada chapter titles**. Newly created `vyasa.v1.state` uses `auto=false` unless the user enables automatic resume; this does not erase saved reading positions. Existing explicit auto-resume preference remains supported.
 
 ## Main content-reading priority and deferred checks
 
