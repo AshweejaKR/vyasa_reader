@@ -1,5 +1,58 @@
 # Development Log
 
+## 2026-11-17 — Make in-app chapter reading the default (same unmerged branch)
+- Scope: Reader navigation and optional source-link behavior, replacing the opt-in mode switch.
+- Summary: Stories and Parvas lead directly to the in-app source indexes; selecting a supported chapter fetches/caches only that HTML page and renders it in reader. Curated source entries fall back to automatic preview if no approved private copy is available. Original website requires explicit click; unsupported content stays on an in-app notice. Removed `VYASA_ON_DEMAND` requirement and the always-on password prompt. Optional paired HTTP Basic credentials remain for private HTTPS deployment; server-side quota, host allowlist, attribution, preview/review gate, and Git-ignored cache retained.
+- Modified: `app.py`, `on_demand.py`, `templates/home.html`, `templates/_items.html`, `templates/source_list.html`, `templates/read.html`, `README.md`, `PLAN.md`, `docs/PROGRESS.md`, `docs/LOCAL_VERIFICATION.md`, `docs/ON_DEMAND.md`, `docs/CONTENT_ACCESS_DECISION.md`, `docs/DEVELOPMENT_LOG.md`.
+- Verification: Public source structures and GitHub source reviewed; app execution, fetching, bookmarks/resume, Android, EC2 and security testing **not run**; no translation text uploaded to public Git.
+
+## 2026-11-17 — Repair empty VyasaOnline index extraction (same unmerged feature branch)
+- Scope: User-reported "Index structure unexpected; no chapters saved" in private on-demand source navigation.
+- Cause: The first parser required `entry-content`/`post-content` and `ol > li > a` simultaneously; real WordPress index list links may sit outside that narrow content wrapper or in different lists. A zero-link result triggered the error.
+- Fix: Recognize ordered-list anchors without requiring the WordPress content wrapper, plus unordered lists within article/main; exclude navigation/header/footer/aside tags; keep original verified 59-link Kannada Stories index. Root Parva list accepts Parva/Harivamsha entries; chapter lists exclude links back to other Maha Parvas. Error now explains unsupported indexes and points to the original site.
+- Sources checked: VyasaOnline Stories in Mahabharata (Kannada), Translations, Adi Parva, and Aruni webpage, 2026-11-17. No copyrighted content committed.
+- Modified: `source_html.py`, `on_demand.py`, `README.md`, `docs/ON_DEMAND.md`, `docs/PROGRESS.md`, `docs/DEVELOPMENT_LOG.md`.
+- Verification: Website structure and source-only static review; repository code, Flask, Windows runtime, Android, and EC2 **not executed or verified**.
+
+## 2026-11-17 — Opt-in on-demand Kannada HTML chapter loading (same unmerged feature branch)
+- Scope: One expressly requested, click-to-fetch website chapter feature for the personal app. No bulk crawling, source-revision overwrites, or automatic catalog approval.
+- Summary: Added fixed-host HTTPS WordPress paragraph/index parser and a private metadata/chapter JSON cache under ignored `data/runtime/`; dynamic story index, Parva-to-chapter navigation, curated story fallback, original URL/translator attribution, explicit unreviewed reader-preview notice, bookmarks/resume lookup, per-worker 20-fetch/hour quota, and opt-in HTTP Basic protection for the personal app. PDF/GitHub/third-party content excluded; previews do not change catalog approval.
+- Added: `source_html.py`, `on_demand.py`, `templates/source_list.html`, `docs/ON_DEMAND.md`.
+- Modified: `app.py`, `.gitignore`, `templates/home.html`, `templates/list.html`, `templates/_items.html`, `templates/read.html`, `README.md`, `PLAN.md`, `docs/PROGRESS.md`, `docs/DEVELOPMENT_LOG.md`, `docs/LOCAL_VERIFICATION.md`, `docs/FIRST_IMPORT.md`, `docs/PWA.md`, `docs/CONTENT_ACCESS_DECISION.md`.
+- Verification: Site indexes and example story/chapter pages inspected via web; GitHub source changes reviewed statically only. Flask fetch/parser behavior, runtime, security, Android and EC2 **not run / not verified**. No private translation committed.
+
+## 2026-11-17 — Local verification instructions (same unmerged feature branch)
+- Scope: Document how to run the existing Flask app and verify the privately approved first Kannada story without exposing it in public Git.
+- Summary: Added Windows PowerShell and Linux/macOS clone/setup commands, expected route checks, private overlay installation, Kannada/attribution/bookmark/auto-resume test checklist, review-status and missing-content checks, PWA scope limits, and instructions to restore the public catalog. Linked the guide from README and first-import docs. No runtime chapter fetcher, server text cache, or new content import implemented.
+- Added: `docs/LOCAL_VERIFICATION.md`. Modified: `README.md`, `docs/FIRST_IMPORT.md`, `docs/PROGRESS.md`, `docs/DEVELOPMENT_LOG.md`.
+- Verification: GitHub file/source inspection only. No terminal commands, app runs, tests, Android, or EC2 deployment executed. Approved Kannada text remains outside public GitHub.
+
+## 2026-11-17 — First Kannada story reviewed and approved privately (same unmerged branch)
+- Scope: `aruni-uddalaka` text review and private reading enablement package only.
+- Summary: Reopened the private six-paragraph draft, compared each paragraph with the visible original story rendered on VyasaOnline (six exact matches after link markup removal and space normalization), checked attribution, original URL, stable IDs, and SHA-256. Prepared separate downloadable **private** ZIP with `review_status: approved` JSON and catalog overlay setting `content_status: approved`. No copyrighted text or approved public-catalog entry committed to GitHub.
+- SHA-256: `a448285a02fb0b30e7ba00322afbc041dbeda16bba30331a3dbfeb81acbb040c` (text unchanged).
+- Modified documentation: `README.md`, `PLAN.md`, `docs/FIRST_IMPORT.md`, `docs/PROGRESS.md`, `docs/DEVELOPMENT_LOG.md`.
+- Verification: six private draft paragraphs compared with manually transcribed rendered source; approved private JSON and catalog parsed/structurally checked. **Raw HTML not byte-compared; repository importer not run; Flask, Android, HTTPS and EC2 runtime tests not run; private overlay not installed or deployed**. Branch remains open pending final review.
+
+## 2026-11-15 — Prepared private Kannada story draft (same unmerged branch)
+- Scope: First actual website-text content candidate for `aruni-uddalaka` only.
+- Summary: Retrieved the original VyasaOnline story and assembled six Kannada narrative paragraphs in `data/content/aruni-uddalaka.json` with original URL, B.M. Ramesh attribution, chapter cross-reference, stable `p0001`–`p0006` IDs, permission date, SHA-256, and `review_status: pending`. Provided the JSON separately as a private downloadable package. No text was added to GitHub and the public catalog remains `link_only`. The JSON was manually assembled from the retrieved page text, **not** produced by executing the repo importer.
+- Source hash: `a448285a02fb0b30e7ba00322afbc041dbeda16bba30331a3dbfeb81acbb040c` (six paragraphs separated by two newlines).
+- Modified documentation: `README.md`, `docs/FIRST_IMPORT.md`, `docs/PROGRESS.md`, `docs/DEVELOPMENT_LOG.md`.
+- Verification: private JSON parsed and checked for six unique nonempty ordered blocks and consistent hash; no byte-for-byte HTML source comparison, owner sign-off, importer run, Flask runtime, Android or EC2 validation. Content remains pending review, not installed or published.
+
+## 2026-11-15 — First-story source-boundary guard (same unmerged branch)
+- Scope: Safe, source-specific extraction for `aruni-uddalaka`; no other chapters or bulk import.
+- Summary: Checked the original VyasaOnline story text (six narrative paragraphs) and tightened `scripts/import_selected_story.py`: stop at the “The other stories” section even outside a paragraph, require exactly six paragraphs, and verify beginning/end text before generating private review-pending JSON. The existing explicit approval gate and public `link_only` catalog state remain.
+- Modified: `scripts/import_selected_story.py`, `README.md`, `docs/FIRST_IMPORT.md`, `docs/PROGRESS.md`, `docs/DEVELOPMENT_LOG.md`.
+- Verification: source inspection and static change review only; importer and runtime tests not run under `CLAUDE.md` project rules. Translation text not downloaded into a private JSON file, reviewed, approved, deployed, or committed.
+
+## 2026-11-15 — Prevent unreviewed imported text from appearing (feature branch)
+- Scope: First selected story `aruni-uddalaka` review safeguard before any real translation is enabled.
+- Summary: Checked the primary VyasaOnline story page (six narrative paragraphs, then unrelated stories index/comments). Added a Flask content-loader gate requiring `review_status: "approved"` for imported website items with a source URL. Existing original demo without source URL remains unaffected. Updated first-import instructions and stale merged-branch status.
+- Modified: `app.py`, `README.md`, `PLAN.md`, `docs/FIRST_IMPORT.md`, `docs/PROGRESS.md`, `docs/DEVELOPMENT_LOG.md`.
+- Verification: source-page review and static code review only. Importer not run; translation text not downloaded into a private JSON file, independently compared or enabled; runtime, Android and EC2 not verified. No translation text committed to public GitHub.
+
 ## 2026-11-15 — Website one-time story import and chapter references (feature branch)
 - Summary: Extended the existing `aruni-uddalaka` importer to support one explicit HTTPS fetch of the original VyasaOnline website story, extracting post paragraphs, ignoring HTML navigation/scripts/comments, and generating private JSON with source URL, author, content hash, chapter cross-reference and `pending` review status. Retained private UTF-8 text import as fallback. No public text or automatic approval.
 - References: https://vyasaonline.github.io/mahAbhArata/ and https://github.com/vyasaonline/mahAbhArata/tree/content (chapter `01_Adiparva/003_paushya-parva.md`), for cross-checking only; website story remains primary and permitted source.

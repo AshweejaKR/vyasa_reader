@@ -27,6 +27,10 @@ A one-time website-only importer can generate private, review-pending JSON witho
 5. Offline caching is permitted for this personal app, but opt into bounded same-origin text caching only after implementing clear versioning, cache limits, and invalidation. Existing service worker still caches app shell only.
 6. Keep original correspondence private. Record any new restrictions or withdrawal here and honor removal requests.
 
+## Default in-app reading (2026-11-17)
+
+The reader now tries to display only a **user-selected** VyasaOnline HTML story/chapter inside the app, caching its plain text privately and marking it `auto_unreviewed`. A separate Original link lets the reader choose to leave the app. No auto-approval of the public catalog, background crawling, or unreviewed translation publication in Git. A password is **not required** for local personal use, but optional paired HTTP Basic credentials may protect private HTTPS deployments. The permission reply authorizes the described personal, non-commercial app; it does **not** authorize open public redistribution. Do not expose the anonymous service to a public audience without additional rights and protections. See `docs/ON_DEMAND.md`; runtime/Android/EC2 unverified.
+
 ## Historical research
 
 Earlier source checks (2026-10-29) found the stories and Parvas indexes, chapter index, and the public GitHub repository; no obvious repository license was found. Those checks predate the direct written permission and no longer block the narrowly described website-text use. See `SOURCES_AND_RIGHTS.md` for entry points and unresolved technical details.

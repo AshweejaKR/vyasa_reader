@@ -1,6 +1,6 @@
 # Vyasa Reader
 
-**Status:** Phases 00–06 written, including PWA PNG icons; runtime, Android, and deployment not verified. Written permission for the described personal, non-commercial website-text use received 2026-11-10. Existing catalog remains link-only except the fictional demo until selected translations are imported.
+**Status:** Phases 00–06 written, including PWA PNG icons; runtime, Android, and deployment not verified. Written permission for personal, non-commercial website-text use received 2026-11-10. The public catalog remains link-only except the fictional demo. One six-paragraph Kannada story has been reviewed and approved **in a separate private installation overlay**, not committed or deployed. Default in-app reading of selected VyasaOnline HTML stories/chapters is now implemented as source on the unmerged feature branch; password protection is optional and runtime behavior remains unverified.
 
 Small, independent Kannada Mahabharata reader for **Android and PC**, intended to run on an AWS EC2 instance. Goal: comfortable reading and resume from where you stopped.
 
@@ -8,7 +8,7 @@ Small, independent Kannada Mahabharata reader for **Android and PC**, intended t
 
 - Open the installed app icon; resume the last permitted **in-app** story near its saved paragraph.
 - Browse Stories or Parvas/Chapters. Use Previous/Next, bookmarks, larger text, and dark/light mode.
-- Open entries still marked `link_only` on [VyasaOnline](https://www.vyasaonline.com/). Website-text permission is recorded, but entries are not imported automatically.
+- **Default:** Stories → select a story, or Parvas → select a Parva → select a chapter; each opens in the app, fetching that one permitted HTML page into private server cache if not already saved. The reader labels auto-extracted text unreviewed. VyasaOnline opens only when the reader explicitly clicks an **Original** link.
 - Same-browser/device progress only; clearing site data or using private browsing can remove it. **Exact resume does not work reliably inside external VyasaOnline pages.**
 
 ## Design choices
@@ -31,9 +31,9 @@ python app.py
 Smoke check, with the app running on http://127.0.0.1:5000:
 
 1. `/` shows "Vyasa Reader", Stories and Parvas navigation, an empty Continue Reading state, and Kannada titles.
-2. `/stories` and `/parvas` list their entries in order.
+2. `/stories` and `/parvas` lead to the app's VyasaOnline-based story and Maha Parva indexes; no special mode switch.
 3. The demo story opens at `/read/demo-story` with its demo notice, credit, and Next link. It is fictional text written for testing.
-4. A link-only title opens `/read/<id>` with an **Open Original** button; the original opens only when you click it.
+4. `/read/aruni-uddalaka` tries to fetch the selected Kannada story into a private server cache and render it in app; if extraction fails, it displays an unavailable notice and an optional source link.
 5. `/health` returns `{"status":"ok"}`.
 6. `/anything-else` and `/read/unknown` show the "Page not found" page with a 404 status.
 
@@ -45,7 +45,7 @@ Open `/read/demo-story` at about 360 px, 412 px, and desktop width (browser dev 
 2. A- and A+ change text size and disable at the limits; Dark/Light mode switches the theme.
 3. Refresh the page: size and theme are kept (`vyasa.v1.fontStep`, `vyasa.v1.theme` in localStorage).
 4. Tab through Back to library, A-, A+, theme toggle, and Previous/Next; focus is visible.
-5. The verse keeps its line break. A link-only item (`/read/aruni-uddalaka`) shows no story text and no reader controls.
+5. The demo verse keeps its line break. A supported story (`/read/aruni-uddalaka`) should display Kannada paragraphs within the reader; the original link is optional.
 
 ## Resume and bookmarks manual checks (Phase 04; not run / not verified)
 
@@ -57,18 +57,22 @@ State is one versioned localStorage key, `vyasa.v1.state` (last item, block anch
 4. Turn Auto-resume off on Home: a fresh launch shows the Continue Reading button instead.
 5. Bookmark this spot, then open it from the Home bookmark list; Remove deletes it.
 6. Set `vyasa.v1.state` to `{bad` or `[]`, or to a deleted item id: pages load normally with no redirect.
-7. Link-only items show a notice that their position is not saved.
+7. Unsupported source pages show an unavailable notice; source-site reading position is not saved. Successfully displayed HTML chapters can be bookmarked.
 
 Limits: positions and bookmarks live only in this browser on this device. Clearing site data, private/incognito mode, or another phone/browser loses them.
 
 ## Content rules (Phase 02)
 
 - `content_status` is `link_only` or `approved`. `approved` items load a JSON file from `data/content/` (blocks of `heading`, `paragraph`, `verse`, each with a stable `id`).
-- Only the fictional demo is currently `approved`. A one-story manual/direct HTTPS importer is available at `scripts/import_selected_story.py` for `aruni-uddalaka`; it writes **private, review-pending** JSON. The website story remains `link_only` until separately reviewed and privately deployed; see `docs/FIRST_IMPORT.md`.
+- Only the fictional demo is currently `approved` **in the public catalog**. A six-paragraph `aruni-uddalaka` translation has been source-reviewed and placed in an **approved, private overlay** with a matching private catalog. The overlay is not deployed; the public catalog remains `link_only`. The one-story importer remains available for later manual re-import, which starts at `review_status: pending`. Flask refuses to render imported text without `review_status: "approved"`; see `docs/FIRST_IMPORT.md`.
+
+## Local verification (not run)
+
+Use [`docs/LOCAL_VERIFICATION.md`](docs/LOCAL_VERIFICATION.md) and [`docs/ON_DEMAND.md`](docs/ON_DEMAND.md) for Windows setup and default in-app chapter browsing. No `VYASA_ON_DEMAND` switch or mandatory login is needed locally. A reader may set both `VYASA_PRIVATE_USER` and `VYASA_PRIVATE_PASSWORD` to protect a private HTTPS deployment. The selected story text is cached under Git-ignored `data/runtime/` and is **not** marked editorially approved. The public catalog remains `link_only` for unreviewed source material. Runtime behavior, Android and EC2 have not been verified.
 
 ## Next work
 
-Follow `docs/FIRST_IMPORT.md` for a **single one-time website fetch** (`--fetch`) or private text-file import, paragraph review, and approval. Reference the author's reader at https://vyasaonline.github.io/mahAbhArata/ and its GitHub `content` branch at https://github.com/vyasaonline/mahAbhArata/tree/content only for chapter cross-checking, not automatic replacement of website text. No content has been imported or deployed by this change. Revision handling and offline text caching remain separate work.
+A six-paragraph Kannada story draft for `aruni-uddalaka` was prepared privately on 2026-11-15 and compared with the rendered original source on 2026-11-17. All six normalized story paragraphs matched; an approved private JSON and private catalog overlay were prepared **outside GitHub**. The overlay has **not** been installed or tested in the app. The public catalog remains `link_only`. See `docs/FIRST_IMPORT.md` for source hash, private overlay setup, and independent re-import instructions. The Aruni importer now fails closed unless exactly six paragraphs begin and end with the expected original-story text; this is a source-structure guard, **not** proof of textual accuracy. Reference the author's reader at https://vyasaonline.github.io/mahAbhArata/ and its GitHub `content` branch at https://github.com/vyasaonline/mahAbhArata/tree/content only for chapter cross-checking, not automatic replacement of website text. No content has been imported or deployed by this change. Revision handling and offline text caching remain separate work.
 
 ## Project documents
 
@@ -78,6 +82,8 @@ Follow `docs/FIRST_IMPORT.md` for a **single one-time website fetch** (`--fetch`
 | `PLAN.md` | MVP scope, phase boundaries, data behavior, manual acceptance |
 | `docs/PROGRESS.md` | **Required by `CLAUDE.md`** to know which phase is pending or complete |
 | `docs/FIRST_IMPORT.md` | One-story website import and GitHub chapter cross-reference; manual review required |
+| `docs/LOCAL_VERIFICATION.md` | Windows/Linux local startup, private overlay install, manual checks, and safe cleanup |
+| `docs/ON_DEMAND.md` | Default in-app chapter reading, optional credentials, cache controls, and manual checks |
 | `SOURCES_AND_RIGHTS.md` | Original website links and permission questions |
 | `prompts/PHASE_XX_*.md` | Existing phase-specific Claude Code instructions |
 | `docs/PWA.md` | PWA install, caching scope, and troubleshooting |
@@ -118,4 +124,4 @@ See `PLAN.md` for specific deliverables and acceptance criteria.
 
 ## What is not promised
 
-The author's written permission covers the described personal, non-commercial app use of website text, **not** a blanket open-source license. Existing `link_only` items still open externally and cannot resume precisely. See `docs/CONTENT_ACCESS_DECISION.md` and `PLAN.md` for scoped import and future revision handling.
+The author's written permission covers the described personal, non-commercial app use of website text, **not** a blanket open-source license. Supported selected HTML stories and chapters open inside this reader by default and can resume after caching; no bulk download happens on launch. **Original website navigation is always explicit.** PDF-only and unsupported source pages may not render in app. See `docs/CONTENT_ACCESS_DECISION.md` and `PLAN.md` for scoped import and future revision handling.

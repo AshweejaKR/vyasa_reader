@@ -4,7 +4,7 @@
     {% for item in items %}
     <li>
       <a href="{{ url_for('read', item_id=item.id) }}">{{ item.title }}</a>
-      <small>{% if item.content_status == 'approved' %}Read in app{% else %}Link to original on {{ item.source_name or 'source site' }}{% endif %}</small>
+      <small>Open in reader</small>
     </li>
     {% endfor %}
   </ul>
