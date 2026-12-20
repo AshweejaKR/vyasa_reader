@@ -1,5 +1,13 @@
 # Development Log
 
+## 2026-12-20 — Parva/Upa Parva/chapter reading first; UI tests deferred
+- Scope: Support full Mahabharata website navigation rather than treating the 59 selected Stories as full book chapters.
+- Website structure reviewed: VyasaOnline translations index with 18 Maha Parvas; Adi Parva contains Upa Parva pages and chapter links; older book indexes may list chapters directly. These vary by source page.
+- Source-only change: broaden safe link capture in site content; classify only real Parva, Upa Parva, chapter and story URLs; link within in-app navigation; use versioned private index/chapter caches to bypass stale mixed indexes; continue to fetch one selected HTML chapter only and label automatically extracted text unreviewed. No original text committed.
+- Deferred TODO: Bookmark persistence, resume, footer overlap, Previous/Next, desktop reading percentage and installed Android HTTPS PWA, plus source revision handling.
+- Modified: `source_html.py`, `on_demand.py`, `app.py`, `templates/source_list.html`, `README.md`, `PLAN.md`, `docs/PROGRESS.md`, `docs/ON_DEMAND.md`, `docs/DEVELOPMENT_LOG.md`, `docs/LOCAL_VERIFICATION.md`.
+- Verification: Source/web page structure inspection only; app, complete chapter parsing, Windows, Android and EC2 **not run or verified**.
+
 ## 2026-12-20 — Screenshot-inspired desktop and Android reader UI (new feature branch)
 - Scope: UI-only enhancement on `feature/reader-ui-redesign`; no new content ingestion, translation data, remote API, backend crawler or deployment.
 - Summary: Reworked the site shell into desktop left library/Parva/chapter sidebar + central Kannada reading column + right scroll-progress rail, with compact Android header and safe-area-aware fixed bottom Previous/Home/Chapters/Next navigation. Kept the existing Flask routes, permitted click-only HTML chapter loading, attribution/explicit original link, paragraph anchors and localStorage schema. Added real cached Parva/sibling metadata to templates (no invented chapter titles); progress percentage is an **estimate of viewport scroll through content**, not reading verification. Icon-only theme/bookmark controls carry accessibility labels and saved-bookmark feedback.

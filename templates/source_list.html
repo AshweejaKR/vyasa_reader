@@ -1,25 +1,30 @@
 {% extends "base.html" %}
-{% block title %}VyasaOnline {{ section }} - Vyasa Reader{% endblock %}
+{% block title %}{{ parent_title or ('ಕಥೆಗಳು' if section == 'stories' else 'ಮಹಾಪರ್ವಗಳು') }} - Vyasa Reader{% endblock %}
 {% block content %}
-<section aria-labelledby="source-h">
-  <h2 id="source-h">{% if parent %}Chapters{% elif section == 'stories' %}Kannada Stories{% else %}Maha Parvas{% endif %}</h2>
+<section class="source-index" aria-labelledby="source-h">
+  <nav aria-label="ವಿಭಾಗಗಳು" class="index-breadcrumbs">
+    <a href="{{ url_for('home') }}">ಮುಖಪುಟ</a> ›
+    <a href="{{ url_for('source_browse', section=section) }}">{{ 'ಕಥೆಗಳು' if section == 'stories' else 'ಮಹಾಪರ್ವಗಳು' }}</a>
+    {% if back_parent %} › <a href="{{ url_for('source_browse', section='parvas', parent=back_parent) }}">ಪರ್ವದ ವಿಭಾಗಗಳು</a>{% endif %}
+  </nav>
+  <h1 id="source-h">{{ parent_title or ('ಮಹಾಭಾರತದ ಕಥೆಗಳು' if section == 'stories' else 'ಮಹಾಭಾರತದ ಮಹಾಪರ್ವಗಳು') }}</h1>
+  <p class="credit">ಮೂಲ: B.M. Ramesh · VyasaOnline. ಆಯ್ಕೆ ಮಾಡಿದ ಅಧ್ಯಾಯ ಮಾತ್ರ ಇಲ್ಲಿ ತರಲಾಗುತ್ತದೆ.</p>
   {% if error %}<p class="notice" role="alert">{{ error }}</p>{% endif %}
   {% if entries %}
-  <ul class="list">
+  <ol class="list chapter-index">
     {% for entry in entries %}
     <li>
-      {% if entry.kind == 'parva' %}
+      {% if entry.kind in ('parva', 'upa_parva') %}
       <a href="{{ url_for('source_browse', section='parvas', parent=entry.id) }}">{{ entry.title }}</a>
-      <small>Browse chapters</small>
+      <small>{{ 'ಉಪಪರ್ವಗಳನ್ನು / ಅಧ್ಯಾಯಗಳನ್ನು ನೋಡಿ' if entry.kind == 'parva' else 'ಅಧ್ಯಾಯಗಳನ್ನು ನೋಡಿ' }}</small>
       {% else %}
       <a href="{{ url_for('read', item_id=entry.id) }}">{{ entry.title }}</a>
-      <small>Read in app</small>
+      <small>ಅಧ್ಯಾಯವನ್ನು ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ ಓದಿ</small>
       {% endif %}
     </li>
     {% endfor %}
-  </ul>
-  {% elif not error %}<p class="empty">No compatible links found.</p>{% endif %}
-  <p><a href="{{ origin }}" target="_blank" rel="noopener noreferrer">View original index on VyasaOnline</a></p>
-  <p><a href="{{ url_for('source_browse', section=section) }}">Back to {{ section }}</a></p>
+  </ol>
+  {% elif not error %}<p class="empty">ಇಲ್ಲಿ ಓದಲು ಸೂಕ್ತ ಅಧ್ಯಾಯಗಳ ಲಿಂಕ್ ಸಿಗಲಿಲ್ಲ.</p>{% endif %}
+  <p class="source-original"><a href="{{ origin }}" target="_blank" rel="noopener noreferrer">ಮೂಲ VyasaOnline ಪಟ್ಟಿಯನ್ನು ನೋಡಿ (ಐಚ್ಛಿಕ)</a></p>
 </section>
 {% endblock %}

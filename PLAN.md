@@ -68,7 +68,15 @@ The user's supplied desktop/mobile screenshots guide this branch's visual design
 - Controls: keep font A−/A+, theme, bookmark, Previous/Next, explicit **View original on VyasaOnline**, progress/resume behavior, safe unreviewed notice, and keyboard/touch accessibility.
 - The sidebar uses cached Parva/collection titles and real sibling chapter entries. The percentage is an **approximation computed from the current reader viewport/scroll position**, not backend completion history. No fabricated chapter numbers, translations or subtitles.
 - Preserve current Flask routes, persisted localStorage schema, fetch limits, private approved-content gate, Git-ignored server cache, and personal-use rights boundary.
-- Acceptance still pending: manual desktop/Android viewport checks, source chapter index/data quality, chapter fetching fallback, scroll percentage, bookmarks, resume, dark mode, mobile navigation, and PWA HTTPS installation. UI code exists; runtime has not been checked.
+- Acceptance still pending: manual desktop/Android behavior, index accuracy, chapter fetch quality, previous/next, scroll percentage, bookmarks, resume, and HTTPS PWA installation. **Defer UI polish checks while the full Mahabharata Parva/Upa Parva/chapter flow is validated.**
+
+## Current content-reading priority — source implementation prepared
+
+- Target path: **Maha Parvas (18) → Upa Parva if the source offers one → actual chapter text inside Vyasa Reader**. The separate 59-story list is not the full epic.
+- Source index rules: allow only VyasaOnline HTTPS, recognize Parva/Upa Parva/chapter URL patterns, reject cross-linked unrelated Parvas, footers, PDFs and unsupported pages. Never invent chapter numbers or contents.
+- Selected chapter: fetch only on click; parse Kannada paragraph text, save a private `auto_unreviewed` preview, link to VyasaOnline only by explicit choice. Keep reviewed overlays separate and original content out of public Git.
+- Old index/chapter cache layouts are superseded by v2 paths to prevent mixed legacy results. Existing resume/bookmark IDs are still based on source URLs.
+- **Pending manual validation:** Parva and chapter index structure across the website's old/new layouts, complete translated bodies, and accurate navigation in a real running browser; do not mark source-only work production-ready.
 
 ## Strict implementation workflow
 

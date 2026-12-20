@@ -8,7 +8,7 @@ Small, independent Kannada Mahabharata reader for **Android and PC**, intended t
 
 - Open the installed app icon; resume the last permitted **in-app** story near its saved paragraph.
 - Browse Stories or Parvas/Chapters. The redesigned **desktop** reader has a left library/chapter sidebar, central Kannada text, and right progress panel. **Mobile** has a compact header, A−/A+ controls, theme/bookmark icons, and fixed Previous/Home/Chapters/Next navigation. The progress percentage is an **approximation from current scroll position**, not a record of reading comprehension.
-- **Default:** Stories → select a story, or Parvas → select a Parva → select a chapter; each opens in the app, fetching that one permitted HTML page into private server cache if not already saved. The reader labels auto-extracted text unreviewed. VyasaOnline opens only when the reader explicitly clicks an **Original** link.
+- **Full Mahabharata:** Parvas → choose a Maha Parva → available Upa Parva (when linked) → individual chapter. Source pages with only chapter links skip the Upa Parva level. The **Stories** list is a separate collection of selected episodes, not the full Mahabharata. Only the selected permitted HTML chapter is fetched into a private versioned server cache and marked unreviewed. The original website opens only when the reader selects the **Original** link.
 - Same-browser/device progress only; clearing site data or using private browsing can remove it. **Exact resume does not work reliably inside external VyasaOnline pages.**
 
 ## Design choices
@@ -69,6 +69,12 @@ Limits: positions and bookmarks live only in this browser on this device. Cleari
 ## Local verification (not run)
 
 Use [`docs/LOCAL_VERIFICATION.md`](docs/LOCAL_VERIFICATION.md) and [`docs/ON_DEMAND.md`](docs/ON_DEMAND.md) for Windows setup and default in-app chapter browsing. No `VYASA_ON_DEMAND` switch or mandatory login is needed locally. A reader may set both `VYASA_PRIVATE_USER` and `VYASA_PRIVATE_PASSWORD` to protect a private HTTPS deployment. The selected story text is cached under Git-ignored `data/runtime/` and is **not** marked editorially approved. The public catalog remains `link_only` for unreviewed source material. Runtime behavior, Android and EC2 have not been verified.
+
+## Main content-reading priority and deferred checks
+
+The latest feature-branch source targets actual VyasaOnline **Maha Parva → Upa Parva (if linked) → Chapter** navigation. The first manual acceptance target is Adi Parva → Anukramanika Parva → Chapter 1, followed by another main Parva; verify each chapter renders Kannada content without navigation/footer text. The website may use both direct chapter lists and Upa Parva lists. New index/chapter caches use `index-v2-*.json` and `chapters-v2/` under ignored `data/runtime/`. No complete-Mahabharata import or automated crawling has run.
+
+**TODO later:** Verify bookmarks, auto-resume, scroll percentage, last paragraph/bottom navigation overlap, Previous/Next, and Android HTTPS PWA installation. These are explicitly deferred, not accepted as passing tests.
 
 ## Next work
 

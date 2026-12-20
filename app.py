@@ -156,9 +156,14 @@ def source_browse(section, parent=None):
         entries, error = [], str(exc)
     if entries is None:
         abort(404)
-    origin = registry()[parent]["url"] if parent else INDEX[section]
-    return render_template("source_list.html", section=section, parent=parent,
-                           entries=entries, origin=origin, error=error)
+    record = registry().get(parent) if parent else None
+    origin = record["url"] if record else INDEX[section]
+    back_parent = record["parent"] if record and record["kind"] == "upa_parva" else None
+    return render_template(
+        "source_list.html", section=section, parent=parent,
+        parent_title=record["title"] if record else None,
+        back_parent=back_parent, entries=entries, origin=origin, error=error,
+    )
 
 
 @app.route("/read/<item_id>")
@@ -178,11 +183,14 @@ def read(item_id):
         ]
         parent = records.get(record["parent"])
         is_parva = record["collection"] == "parvas" and isinstance(parent, dict)
+        active_parva = record["parent"] if is_parva else None
+        if is_parva and parent.get("kind") == "upa_parva":
+            active_parva = parent.get("parent")
         return render_template(
             "read.html", item=reader_item(record), content=content,
             prev_item=prev_item, next_item=next_item, nav_items=siblings,
             section_parent=record["parent"] if is_parva else None,
-            active_parva=record["parent"] if is_parva else None,
+            active_parva=active_parva,
             section_label=parent["title"] if is_parva else
             ("ಕಥೆಗಳು" if record["collection"] == "stories" else "ಪರ್ವಗಳು"),
         )

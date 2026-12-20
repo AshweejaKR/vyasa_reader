@@ -1,12 +1,14 @@
-"""Default in-app reader: fetch selected website chapters into private local cache."""
+"""Click-to-read VyasaOnline Parva/Upa-Parva/chapter indexes and private cache."""
 import hashlib
 import json
 import os
+import re
 import threading
 import time
-from tempfile import NamedTemporaryFile
 from datetime import datetime, timezone
 from pathlib import Path
+from tempfile import NamedTemporaryFile
+from urllib.parse import urlsplit
 
 from source_html import SourceError, fetch_html, parse_page, source_url
 
@@ -16,6 +18,9 @@ INDEX = {
     "parvas": "https://www.vyasaonline.com/translations10/",
 }
 LOCK = threading.Lock()
+PARVA_PATH = re.compile(r"^/(?:[a-z-]+-parva|harivamsha)/$")
+CHAPTER_PATH = re.compile(r"^/[a-z-]+-chapter-\d+/$")
+POST_PATH = re.compile(r"^/\d{4}/\d{2}/\d{2}/[^/]+/mahabharata/$")
 
 
 def _id(url):
@@ -40,13 +45,14 @@ def _write(path, value):
 
 
 def _page(url):
-    """Cap all uncached outbound page requests to 20 per hour per app worker."""
+    """Permit at most 20 uncached fetches/hour with one Flask worker."""
     with LOCK:
         history = ROOT / "fetch_times.json"
         now = time.time()
-        recent = [t for t in _read(history, []) if isinstance(t, (int, float)) and now - 3600 < t <= now]
+        recent = [t for t in _read(history, []) if isinstance(t, (int, float))
+                  and now - 3600 < t <= now]
         if len(recent) >= 20:
-            raise SourceError("Hourly fetch limit reached; use cached pages or retry later.")
+            raise SourceError("Hourly fetch limit reached; try cached pages later.")
         _write(history, recent + [now])
     return parse_page(fetch_html(url))
 
@@ -56,51 +62,63 @@ def registry():
     return entries if isinstance(entries, dict) else {}
 
 
+def _link_kind(section, parent, url, title):
+    path = urlsplit(url).path
+    if section == "stories":
+        return "chapter" if POST_PATH.fullmatch(path) else None
+    if parent is None:
+        return "parva" if PARVA_PATH.fullmatch(path) else None
+    root = urlsplit(parent["url"]).path
+    if parent["kind"] == "parva" and path.startswith(root):
+        suffix = path[len(root):]
+        if re.fullmatch(r"[a-z-]+-parva/", suffix):
+            return "upa_parva"
+    if CHAPTER_PATH.fullmatch(path):
+        return "chapter"
+    if POST_PATH.fullmatch(path) and any(word in title.casefold()
+            for word in ("ಪರ್ವ", "ಅಧ್ಯಾಯ", "chapter")):
+        return "chapter"
+    if parent["kind"] == "upa_parva" and path.startswith(root):
+        if re.fullmatch(r"chapter-\d+/", path[len(root):]):
+            return "chapter"
+    return None
+
+
 def navigation(section, parent=None):
     if section not in INDEX:
         return None
     records = registry()
-    if parent is not None:
-        record = records.get(parent)
-        if (section != "parvas" or not isinstance(record, dict)
-                or record.get("kind") != "parva"):
-            return None
-        url = record["url"]
-    else:
-        url = INDEX[section]
-    index_path = ROOT / ("index-" + _id(url) + ".json")
-    cached = _read(index_path, None)
-    if isinstance(cached, list):
+    node = records.get(parent) if parent else None
+    if parent and (section != "parvas" or not isinstance(node, dict)
+                   or node.get("kind") not in ("parva", "upa_parva")):
+        return None
+    url = node["url"] if node else INDEX[section]
+    # New index version excludes cached mixed Story/Parva/footer links.
+    cache_path = ROOT / ("index-v2-" + _id(url) + ".json")
+    cached = _read(cache_path, None)
+    if isinstance(cached, list) and cached:
         return cached
     page = _page(url)
-    found = []
-    seen = set()
-    kind = "parva" if section == "parvas" and parent is None else "chapter"
-    parva_path = ROOT / ("index-" + _id(INDEX["parvas"]) + ".json")
-    other_parvas = {entry["url"] for entry in _read(parva_path, [])
-                    if isinstance(entry, dict) and isinstance(entry.get("url"), str)}
+    found, seen = [], set()
     for href, title in page.links:
         address = source_url(href, url)
         if not address or address == url or address in seen:
             continue
-        if kind == "parva" and not (
-                "parva" in title.casefold() or "harivamsha" in title.casefold()
-                or "ಪರ್ವ" in title or "ಹರಿವಂಶ" in title):
-            continue
-        if parent is not None and address in other_parvas:
+        kind = _link_kind(section, node, address, title)
+        if kind is None:
             continue
         seen.add(address)
-        item_id = _id(address)
-        found.append({"id": item_id, "title": title, "url": address, "kind": kind})
-        records[item_id] = {
-            "id": item_id, "title": title, "url": address,
-            "kind": kind, "collection": section, "parent": parent or section,
-        }
+        found.append({"id": _id(address), "title": title, "url": address, "kind": kind})
+    if node and node["kind"] == "parva" and any(e["kind"] == "upa_parva" for e in found):
+        found = [entry for entry in found if entry["kind"] == "upa_parva"]
     if not 1 <= len(found) <= 500:
-        raise SourceError("No supported chapter links found on this page. "
-                          "Use Open original index for PDF-only or unsupported pages.")
+        raise SourceError("No supported Parva/chapter links found; use the original index.")
+    for entry in found:
+        records[entry["id"]] = {
+            **entry, "collection": section, "parent": parent or section,
+        }
     _write(ROOT / "registry.json", records)
-    _write(index_path, found)
+    _write(cache_path, found)
     return found
 
 
@@ -112,7 +130,6 @@ def item(item_id):
 
 
 def register_direct(entry):
-    """Allow an already-curated website story without changing public catalog."""
     address = source_url(entry["source_url"])
     if not address:
         return None
@@ -138,16 +155,16 @@ def reader_item(record):
 
 
 def load_chapter(record):
-    path = ROOT / "chapters" / (record["id"] + ".json")
+    path = ROOT / "chapters-v2" / (record["id"] + ".json")
     existing = _read(path, None)
-    if existing is not None:
-        return existing if isinstance(existing, dict) and existing.get("auto_preview") is True else None
+    if isinstance(existing, dict) and existing.get("auto_preview") is True:
+        return existing
     page = _page(record["url"])
     parts = page.paragraphs
     plain = "\n\n".join(parts)
     if (not 1 <= len(parts) <= 1200 or not 150 <= len(plain) <= 450_000
             or sum("\u0c80" <= ch <= "\u0cff" for ch in plain) < 10):
-        raise SourceError("Source body could not be safely identified.")
+        raise SourceError("Selected chapter text could not be identified safely.")
     content = {
         "title": record["title"], "author": "B.M. Ramesh",
         "source_name": "VyasaOnline", "source_url": record["url"],
@@ -164,19 +181,20 @@ def load_chapter(record):
 def cached_titles():
     titles = {}
     for record in registry().values():
-        if (isinstance(record, dict) and record.get("kind") == "chapter"
-                and (ROOT / "chapters" / (record["id"] + ".json")).is_file()):
-            titles[record["id"]] = record["title"]
+        if isinstance(record, dict) and record.get("kind") == "chapter":
+            folder = ROOT / "chapters-v2" / (record["id"] + ".json")
+            if folder.is_file():
+                titles[record["id"]] = record["title"]
     return titles
 
 
 def neighbors(record):
-    siblings = [x for x in registry().values()
-                if isinstance(x, dict) and x.get("kind") == "chapter"
-                and x.get("parent") == record["parent"]]
-    ids = [x["id"] for x in siblings]
+    siblings = [e for e in registry().values()
+                if isinstance(e, dict) and e.get("kind") == "chapter"
+                and e.get("parent") == record["parent"]]
+    ids = [e["id"] for e in siblings]
     if record["id"] not in ids:
         return None, None
-    position = ids.index(record["id"])
-    return (reader_item(siblings[position - 1]) if position else None,
-            reader_item(siblings[position + 1]) if position + 1 < len(siblings) else None)
+    i = ids.index(record["id"])
+    return (reader_item(siblings[i - 1]) if i else None,
+            reader_item(siblings[i + 1]) if i + 1 < len(siblings) else None)

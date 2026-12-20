@@ -1,7 +1,7 @@
 # Phase Progress — Vyasa Reader
 
 Current phase: **All planned phases (00–06) written**
-Current status (2026-12-20): **PR #5 merged into `main`. Default click-to-read Kannada HTML story/Parva/chapter code present; private server cache, explicit Original links, optional password, fetch limit, and unreviewed notice preserved. The approved Aruni overlay remains private and uninstalled. Runtime, Android and EC2 unverified. The screenshot-inspired desktop three-column reader and mobile bottom navigation are implemented in source on `feature/reader-ui-redesign` but not runtime-verified or merged.**
+Current status (2026-12-20): **PR #5 merged into `main`; redesigned mobile Kannada reader has been visually observed in user screenshots on Android Chrome. Full Mahabharata Parva/Upa Parva/chapter parsing improvements are source-only on the unmerged redesign branch, not live-verified. Private chapter cache, explicit Original link, optional password and unreviewed notice remain. The approved Aruni overlay is private/uninstalled; EC2 and HTTPS PWA are unverified.**
 
 Note: Phase 01 was implemented before Phase 00; the sequence is now reconciled. Phase 00 originally used `link_only`; 2026-11-10 author permission now allows the described personal-app website-text use. Existing catalog items remain `link_only` until individually imported.
 
@@ -34,7 +34,11 @@ Rules: Change only the requested phase after approval. Mark complete only after 
 - [x] PR #5 merged into `main` on 2026-12-20; the reader redesign branch was created from that merged commit. Historical mentions of the old feature branch in dated log entries do not imply current work is unmerged.
 - [x] Reconciled current project documentation with the merged code before UI redesign (2026-12-20; docs only, source inspection; runtime not run).
 - [x] Implemented screenshot-inspired desktop library/reader/progress layout and mobile fixed Previous/Home/Chapters/Next navigation; retained A−/A+, theme, bookmark, original-source link and existing resume storage. Progress is an estimated viewport percentage; chapter names come only from cached source metadata (2026-12-20, source only).
-- [ ] Verify this UI at 360px, 412px and desktop widths, and validate scroll-based progress, dark mode, bookmarks, resume, and navigation on a real browser/Android PWA. **Not run.**
+- [ ] **TODO — deferred:** Test bookmarks persistence, last-paragraph visibility, Previous/Next, auto-resume, desktop reading percentage, and actual HTTPS PWA installation; initial Android screenshot checks showed the new Kannada mobile layout. Functional verification remains pending.
+- [ ] **TODO — deferred:** Validate chapter text revisions and bookmark/paragraph anchor stability; PWA offline content still shell-only.
+- [x] Prioritized full Mahabharata chapter flow over deferred UI polishing (2026-12-20).
+- [x] Prepared source-only Parva → available Upa Parva → chapter navigation with filtered real VyasaOnline links and v2 index/chapter cache, preserving single-page fetch and explicit Original choice (2026-12-20; **runtime not run**).
+- [ ] **Priority 1 — verify on local Windows + Android:** Parvas → Adi Parva → available Upa Parva → Chapter 1 text, previous/next order, long Kannada body, no wrong footer/related links; then test another Maha Parva. Record actual errors before marking passed.
 - [ ] Install approved private JSON plus private catalog overlay into a checkout and confirm `/read/aruni-uddalaka` displays correctly.
 - [ ] Manual reader/resume/bookmark checks and handling of revised paragraph anchors.
 - [ ] Manual revision refresh for Adi Parva, additional recensions, and Shastra Samgraha when available.

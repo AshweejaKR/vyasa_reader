@@ -65,7 +65,16 @@ Expected from the approved private overlay: six Kannada paragraphs, B.M. Ramesh 
 
 **Do not run the importer over this approved JSON**: `scripts/import_selected_story.py` refuses to overwrite existing content. The approved ZIP is already the selected reviewed text.
 
-## 4. Responsive reader UI manual acceptance (not executed)
+## 4. Priority check — actual Mahabharata chapters (not executed)
+
+1. After pulling the latest feature branch and restarting Flask, open **Parvas** inside the app, not Stories. The separate Stories list is a selection of 59 narrative episodes.
+2. Choose **Adi Parva**. If the website's current layout exposes **Anukramanika Parva**, select it, then **Chapter 1**. If the source lists chapters directly, select Chapter 1 from the Parva list.
+3. Confirm Kannada text loads **inside** Vyasa Reader, the source is credited as B.M. Ramesh / VyasaOnline, and an unreviewed-preview notice appears. The optional Original link must not auto-open.
+4. Check a second Maha Parva, such as **Sabha Parva**, and its first available chapter. Do not claim all 18 work from two successes.
+5. On failure, record exact app route, source-page link, error/message and whether the site shows the requested chapter in Chrome. Index/chapter caches now use version `v2` paths under ignored `data/runtime/`; no need to delete private reviewed content.
+6. Leave previously listed reader controls/Android PWA checks **TODO for later**; the main acceptance goal here is accurate actual Mahabharata text by Parva/Upa Parva/chapter.
+
+## 5. Responsive reader UI manual acceptance (deferred TODO; not executed)
 
 The design is implemented as source only; do not mark these checks passed until tested on real desktop/Android devices.
 
@@ -76,7 +85,7 @@ The design is implemented as source only; do not mark these checks passed until 
 5. Click the mobile **Chapters** button. For source Parva chapters it should return to the current Parva chapter list; for stories to the Stories list. The optional **View original on VyasaOnline** link should be the **only** action that takes the user away from the app. The Original link is not a precondition for reading a supported chapter.
 6. On actual Android Chrome use a trusted HTTPS app URL (not your Windows PC's `127.0.0.1`). Install via Chrome, open the home-screen icon, verify fixed navigation/spacing and that auto-resume still works. PWA shell-only offline behavior is unchanged. **No real phone or EC2 test has been run**.
 
-## 5. Manual acceptance checks
+## 6. Manual acceptance checks
 
 | Check | Action | Expected |
 | --- | --- | --- |
@@ -94,7 +103,7 @@ The design is implemented as source only; do not mark these checks passed until 
 
 **Limits:** PWA installation on an actual Android phone and the EC2 deployment require HTTPS and remain **separate, unverified** tests. Reading state uses browser `localStorage` only. A fresh browser profile or cleared site data loses it. A phone cannot visit your PC's `127.0.0.1` address. Selected compatible HTML stories/chapters now use private server caching by default; not all chapter/PDF layouts are supported.
 
-## 6. Leave the feature branch clean
+## 7. Leave the feature branch clean
 
 After testing, store the private overlay ZIP separately. If `data/catalog.json` was changed **only** for this private trial, restore the public catalog:
 
@@ -106,6 +115,6 @@ git status --short
 
 **Warning:** `git restore data/catalog.json` discards *all* local changes to that tracked file. Never use it if you have other catalog edits you want to keep. The ignored private story JSON may remain on disk; verify it is not added to Git. Do not use `git add -f` to force-add the private JSON, and do not commit a public catalog `approved` entry without a matching permitted content deployment.
 
-## 7. Record outcomes
+## 8. Record outcomes
 
 For each acceptance check, record **Pass/Fail**, browser/OS, any failure steps and screenshot locally. Do not mark Android/EC2 as verified until tested on those devices. PR #5 is merged already; the **new UI redesign branch** is separate and unmerged. A documentation-only sync does not complete the redesign.
