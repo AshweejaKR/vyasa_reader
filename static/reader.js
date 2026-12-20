@@ -34,7 +34,10 @@
       inc.disabled = step === SIZES.length - 1;
     }
     function showTheme() {
-      themeBtn.textContent = currentTheme() === "dark" ? "Light mode" : "Dark mode";
+      var dark = currentTheme() === "dark";
+      themeBtn.textContent = dark ? "☀" : "☾";
+      themeBtn.setAttribute("aria-label", dark ? "ಬೆಳಕಿನ ಶೈಲಿಗೆ ಬದಲಿಸಿ" : "ಕತ್ತಲೆಯ ಶೈಲಿಗೆ ಬದಲಿಸಿ");
+      themeBtn.title = dark ? "Light mode" : "Dark mode";
     }
 
     function resize(delta) {

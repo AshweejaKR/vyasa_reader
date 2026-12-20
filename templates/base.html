@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Vyasa Reader{% endblock %}</title>
-  <meta name="theme-color" content="#8a2a00">
+  <meta name="theme-color" content="#f9f8f3">
   <link rel="manifest" href="{{ url_for('static', filename='manifest.webmanifest') }}">
   <link rel="icon" href="{{ url_for('static', filename='icons/icon.svg') }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
@@ -12,17 +12,52 @@
   <script src="{{ url_for('static', filename='reader.js') }}"></script>
   <script src="{{ url_for('static', filename='resume.js') }}" defer></script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <h1><a href="{{ url_for('home') }}">ವ್ಯಾಸ ರೀಡರ್ <span>Vyasa Reader</span></a></h1>
-    <p>An independent Kannada Mahabharata reader. Not an official VyasaOnline app.</p>
-    <nav aria-label="Main">
-      <a href="{{ url_for('stories') }}">Stories</a>
-      <a href="{{ url_for('parvas') }}">Parvas</a>
+<body class="{% block body_class %}{% endblock %}">
+<a class="skip" href="#main">ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ</a>
+<div class="site-grid">
+  <aside class="site-sidebar" aria-label="ಪುಸ್ತಕ ಸಂಗ್ರಹ">
+    <a class="brand" href="{{ url_for('home') }}">
+      <span class="brand-mark" aria-hidden="true">✺</span>
+      <span><strong>ವ್ಯಾಸ ಓದುಗ</strong><small>VYASA READER</small></span>
+    </a>
+    <p class="rail-label">LIBRARY</p>
+    <nav class="rail-nav" aria-label="ಮುಖ್ಯ ನ್ಯಾವಿಗೇಷನ್">
+      <a href="{{ url_for('home') }}">⌂ <span>ಮುಖಪುಟ</span></a>
+      <a href="{{ url_for('parvas') }}">▤ <span>ಪರ್ವಗಳು</span></a>
+      <a href="{{ url_for('stories') }}">▦ <span>ಕಥೆಗಳ ಸಂಗ್ರಹ</span></a>
+      <a href="{{ url_for('home') }}#bookmarks">♡ <span>ಉಳಿಸಿದ ಪುಟಗಳು</span></a>
     </nav>
-  </header>
-  <main id="main">{% block content %}{% endblock %}</main>
-  <footer>Story text belongs to its original source; entries here link to the original site.</footer>
+    <section class="rail-section">
+      <h2>ಮಹಾಭಾರತದ ಪರ್ವಗಳು</h2>
+      {% if parva_links %}
+      <ol class="parva-links">
+        {% for parva in parva_links %}
+        <li><a href="{{ url_for('source_browse', section='parvas', parent=parva.id) }}" {% if active_parva is defined and active_parva == parva.id %}aria-current="location"{% endif %}><span>{{ "%02d"|format(loop.index) }}</span> {{ parva.title }}</a></li>
+        {% endfor %}
+      </ol>
+      {% else %}
+      <a class="minor-link" href="{{ url_for('parvas') }}">ಪರ್ವಗಳ ಪಟ್ಟಿಯನ್ನು ತೆರೆಯಿರಿ</a>
+      {% endif %}
+    </section>
+    {% block sidebar_detail %}{% endblock %}
+    <div class="rail-note">
+      <span aria-hidden="true">📖</span>
+      <strong>ನಿಮ್ಮ ಓದುವ ಜಾಗ</strong>
+      <small>ನೀವು ನಿಲ್ಲಿಸಿದ ಸ್ಥಳದಿಂದ ಮತ್ತೆ ಓದಿ.</small>
+    </div>
+  </aside>
+  <div class="site-surface">
+    <header class="site-header">
+      <a class="brand mobile-brand" href="{{ url_for('home') }}">
+        <span class="brand-mark" aria-hidden="true">✺</span>
+        <span><strong>ವ್ಯಾಸ ಓದುಗ</strong><small>VYASA READER</small></span>
+      </a>
+      <div class="top-breadcrumbs">{% block breadcrumbs %}{% endblock %}</div>
+      <div class="header-actions">{% block header_actions %}{% endblock %}</div>
+    </header>
+    <main id="main" class="page-main">{% block content %}{% endblock %}</main>
+    <footer class="site-footer">ವ್ಯಾಸ ಓದುಗ ಸ್ವತಂತ್ರ ಓದುವ ಅಪ್ಲಿಕೇಶನ್. ಮೂಲ ಪಠ್ಯಕ್ಕೆ ಅದರ ಲೇಖಕರ ಹಕ್ಕುಗಳು ಅನ್ವಯಿಸುತ್ತವೆ.</footer>
+  </div>
+</div>
 </body>
 </html>

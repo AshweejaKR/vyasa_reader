@@ -1,6 +1,6 @@
 # Vyasa Reader — Local run and verification (first Kannada story)
 
-**Status (2026-12-20):** Instructions prepared, **not executed**. PR #5 was merged into `main`. This guide now targets `feature/reader-ui-redesign`, which currently has the same reader implementation; the reference-screenshot UI is not implemented. Default in-app chapter selection needs no ZIP or mode switch. Optional HTTP Basic credentials are supported; the reviewed Aruni overlay remains private and uncommitted.
+**Status (2026-12-20):** Instructions prepared, **not executed**. PR #5 was merged into `main`. This guide now targets `feature/reader-ui-redesign`, which now contains the screenshot-style reader layout source; actual desktop/mobile rendering has not been tested. Default in-app chapter selection needs no ZIP or mode switch. Optional HTTP Basic credentials are supported; the reviewed Aruni overlay remains private and uncommitted.
 
 ## 1. Clone the feature branch (Windows PowerShell)
 
@@ -65,7 +65,18 @@ Expected from the approved private overlay: six Kannada paragraphs, B.M. Ramesh 
 
 **Do not run the importer over this approved JSON**: `scripts/import_selected_story.py` refuses to overwrite existing content. The approved ZIP is already the selected reviewed text.
 
-## 4. Manual acceptance checks
+## 4. Responsive reader UI manual acceptance (not executed)
+
+The design is implemented as source only; do not mark these checks passed until tested on real desktop/Android devices.
+
+1. On Windows, open `http://127.0.0.1:5000/read/demo-story` in a desktop browser at **1440px or wider**. Expect a left library/available-Parva sidebar, central Kannada story, right real-time reading progress panel, and A−/A+/moon/bookmark toolbar. The demo is **fictional**. The Parva sidebar lists source-derived titles only **after the Parva index has been opened and cached**.
+2. Scroll through demo paragraphs. The right-side percent should update from **visible content position**, eventually reaching 100% near the final block. This is a **scroll-position approximation**, not proof that the chapter was read. Refresh and confirm the existing paragraph bookmark/resume restores approximately the same location.
+3. Switch to ~**360px and 412px** widths in browser dev tools. Expect compact title/controls at top, a single narrow Kannada text column, and **fixed Previous / Home / Chapters / Next** buttons at bottom. Disabled buttons must not be clickable. Scroll all the way to the last paragraph: no horizontal overflow or text hidden behind the bottom bar or Android navigation safe area.
+4. Click A−/A+, moon, and bookmark. They must remain keyboard/touch-accessible; font size/theme persist across refresh, bookmark remains in Home's Bookmarks list, and its restored anchor works. Confirm the icon-only controls have accessible labels and bookmark success feedback.
+5. Click the mobile **Chapters** button. For source Parva chapters it should return to the current Parva chapter list; for stories to the Stories list. The optional **View original on VyasaOnline** link should be the **only** action that takes the user away from the app. The Original link is not a precondition for reading a supported chapter.
+6. On actual Android Chrome use a trusted HTTPS app URL (not your Windows PC's `127.0.0.1`). Install via Chrome, open the home-screen icon, verify fixed navigation/spacing and that auto-resume still works. PWA shell-only offline behavior is unchanged. **No real phone or EC2 test has been run**.
+
+## 5. Manual acceptance checks
 
 | Check | Action | Expected |
 | --- | --- | --- |
@@ -83,7 +94,7 @@ Expected from the approved private overlay: six Kannada paragraphs, B.M. Ramesh 
 
 **Limits:** PWA installation on an actual Android phone and the EC2 deployment require HTTPS and remain **separate, unverified** tests. Reading state uses browser `localStorage` only. A fresh browser profile or cleared site data loses it. A phone cannot visit your PC's `127.0.0.1` address. Selected compatible HTML stories/chapters now use private server caching by default; not all chapter/PDF layouts are supported.
 
-## 5. Leave the feature branch clean
+## 6. Leave the feature branch clean
 
 After testing, store the private overlay ZIP separately. If `data/catalog.json` was changed **only** for this private trial, restore the public catalog:
 
@@ -95,6 +106,6 @@ git status --short
 
 **Warning:** `git restore data/catalog.json` discards *all* local changes to that tracked file. Never use it if you have other catalog edits you want to keep. The ignored private story JSON may remain on disk; verify it is not added to Git. Do not use `git add -f` to force-add the private JSON, and do not commit a public catalog `approved` entry without a matching permitted content deployment.
 
-## 6. Record outcomes
+## 7. Record outcomes
 
 For each acceptance check, record **Pass/Fail**, browser/OS, any failure steps and screenshot locally. Do not mark Android/EC2 as verified until tested on those devices. PR #5 is merged already; the **new UI redesign branch** is separate and unmerged. A documentation-only sync does not complete the redesign.

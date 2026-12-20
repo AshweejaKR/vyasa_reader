@@ -1,4 +1,4 @@
-var CACHE = "vyasa-shell-v3";
+var CACHE = "vyasa-shell-v4";
 var SHELL = [
   "/offline",
   "/static/style.css",

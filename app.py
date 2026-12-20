@@ -21,6 +21,16 @@ SAFE_ID = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 app = Flask(__name__)
 
 
+@app.context_processor
+def library_sidebar():
+    """Reuse previously loaded parva metadata; no background source requests."""
+    return {"parva_links": [
+        entry for entry in registry().values()
+        if isinstance(entry, dict) and entry.get("kind") == "parva"
+        and entry.get("parent") == "parvas"
+    ]}
+
+
 @app.before_request
 def private_source_access():
     if request.path == "/health":
@@ -160,8 +170,22 @@ def read(item_id):
         except SourceError:
             content = None
         prev_item, next_item = neighbors(record)
-        return render_template("read.html", item=reader_item(record),
-                               content=content, prev_item=prev_item, next_item=next_item)
+        records = registry()
+        siblings = [
+            reader_item(entry) for entry in records.values()
+            if isinstance(entry, dict) and entry.get("kind") == "chapter"
+            and entry.get("parent") == record["parent"]
+        ]
+        parent = records.get(record["parent"])
+        is_parva = record["collection"] == "parvas" and isinstance(parent, dict)
+        return render_template(
+            "read.html", item=reader_item(record), content=content,
+            prev_item=prev_item, next_item=next_item, nav_items=siblings,
+            section_parent=record["parent"] if is_parva else None,
+            active_parva=record["parent"] if is_parva else None,
+            section_label=parent["title"] if is_parva else
+            ("ಕಥೆಗಳು" if record["collection"] == "stories" else "ಪರ್ವಗಳು"),
+        )
     items, _ = load_catalog()
     same = []
     for item in items:
@@ -183,8 +207,12 @@ def read(item_id):
     pos = same.index(current)
     prev_item = same[pos - 1] if pos > 0 else None
     next_item = same[pos + 1] if pos + 1 < len(same) else None
+    nav_items = [entry for entry in same
+                 if entry["id"] not in ("stories-index", "parvas-index")]
     return render_template(
-        "read.html", item=current, content=content, prev_item=prev_item, next_item=next_item
+        "read.html", item=current, content=content, prev_item=prev_item,
+        next_item=next_item, nav_items=nav_items, section_parent=None,
+        section_label="ಕಥೆಗಳು" if current["collection"] == "stories" else "ಪರ್ವಗಳು",
     )
 
 

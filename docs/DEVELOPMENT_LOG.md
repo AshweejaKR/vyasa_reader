@@ -1,5 +1,12 @@
 # Development Log
 
+## 2026-12-20 — Screenshot-inspired desktop and Android reader UI (new feature branch)
+- Scope: UI-only enhancement on `feature/reader-ui-redesign`; no new content ingestion, translation data, remote API, backend crawler or deployment.
+- Summary: Reworked the site shell into desktop left library/Parva/chapter sidebar + central Kannada reading column + right scroll-progress rail, with compact Android header and safe-area-aware fixed bottom Previous/Home/Chapters/Next navigation. Kept the existing Flask routes, permitted click-only HTML chapter loading, attribution/explicit original link, paragraph anchors and localStorage schema. Added real cached Parva/sibling metadata to templates (no invented chapter titles); progress percentage is an **estimate of viewport scroll through content**, not reading verification. Icon-only theme/bookmark controls carry accessibility labels and saved-bookmark feedback.
+- PWA: Changed colors to match reader and bumped shell cache from `vyasa-shell-v3` to `vyasa-shell-v4` for CSS/JS updates. Offline **app shell only**, no downloaded translation text caching.
+- Modified: `app.py`, `templates/base.html`, `templates/read.html`, `static/style.css`, `static/reader.js`, `static/resume.js`, `static/sw.js`, `static/manifest.webmanifest`, `README.md`, `PLAN.md`, `docs/PROGRESS.md`, `docs/DEVELOPMENT_LOG.md`, `docs/PWA.md`, `docs/LOCAL_VERIFICATION.md`, `docs/ON_DEMAND.md`.
+- Verification: GitHub source diff and static markup/CSS/JS review only. No shell, Python, Flask, Android, PWA installation, browser UI, fetching, automated tests or EC2 execution. Mark runtime and screenshot fidelity **not verified**. Do not merge or deploy without manual checks.
+
 ## 2026-12-20 — Synchronize merged reader docs before screenshot UI redesign
 - Scope: Documentation-only audit on `feature/reader-ui-redesign` (created from merged `main`, PR #5); no app code, layout, server configuration, or tests changed.
 - Source comparison: Checked Flask routes, website HTML parser, private cache, public catalog, templates, CSS, JS state, service worker/manifest, Gunicorn service and deployment instructions against README, PLAN, progress, import, local run, default reader, PWA and deployment docs.

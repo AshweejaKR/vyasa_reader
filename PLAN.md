@@ -1,6 +1,6 @@
 # PLAN.md — Vyasa Reader
 
-**Status (2026-12-20):** Phases 00–06 written. PR #4 and PR #5 merged into `main` (PR #5 on 2026-12-20). Default user-selected HTML story/chapter fetching, local server caching, optional HTTP Basic protection and explicit Original links are coded; live fetching, Android and EC2 remain unverified. The reviewed six-paragraph `aruni-uddalaka` **private overlay** is not committed or deployed. New branch `feature/reader-ui-redesign` starts from merged `main`; target screenshot layout is planned, not built.
+**Status (2026-12-20):** Phases 00–06 written. PR #4 and PR #5 merged into `main` (PR #5 on 2026-12-20). Default user-selected HTML story/chapter fetching, local server caching, optional HTTP Basic protection and explicit Original links are coded; live fetching, Android and EC2 remain unverified. The reviewed six-paragraph `aruni-uddalaka` **private overlay** is not committed or deployed. The screenshot-style reader layout is now coded on `feature/reader-ui-redesign` but remains untested, unmerged, and undeployed.
 
 ## Goal
 
@@ -59,16 +59,16 @@ Default in-app, user-selected HTML chapter reading and a private server cache ar
 
 The numbered maintenance items remain proposed unless expressly completed in `docs/PROGRESS.md`; the default in-app click-to-fetch feature is already source-implemented but **not runtime-verified**. Preserve the simple Flask + JSON architecture and work on one scoped task at a time.
 
-## Pending reader UI redesign (new branch; not implemented)
+## Reader UI redesign — source implemented, verification pending
 
-The user's supplied desktop and mobile reference screenshots define the **target visual layout**, not the current output. Implement separately after this documentation-sync task.
+The user's supplied desktop/mobile screenshots guide this branch's visual design. Source code is written; do **not** treat screenshot match, real reading progress, Android rendering, or PWA deployment as verified.
 
 - Desktop: chapter/story navigation sidebar on the left, focused Kannada reader in the middle, reading-progress/bookmark sidebar on the right.
 - Mobile: compact header, readable central story column, **fixed bottom Previous / Home / Chapters / Next** navigation that does not obscure content.
 - Controls: keep font A−/A+, theme, bookmark, Previous/Next, explicit **View original on VyasaOnline**, progress/resume behavior, safe unreviewed notice, and keyboard/touch accessibility.
-- Show real chapter labels/subtitles and reading progress **only when grounded in actual catalog/reader data**; no fabricated chapter number, collection, percentage, or content. The current backend does not provide the proposed full chapter hierarchy or progress percentage.
+- The sidebar uses cached Parva/collection titles and real sibling chapter entries. The percentage is an **approximation computed from the current reader viewport/scroll position**, not backend completion history. No fabricated chapter numbers, translations or subtitles.
 - Preserve current Flask routes, persisted localStorage schema, fetch limits, private approved-content gate, Git-ignored server cache, and personal-use rights boundary.
-- Acceptance still pending: manual desktop and Android viewport checks, chapter index/data quality, fetch fallback, bookmarks, resume, and PWA HTTPS install. No screenshot-style UI or progress-percentage control is present today.
+- Acceptance still pending: manual desktop/Android viewport checks, source chapter index/data quality, chapter fetching fallback, scroll percentage, bookmarks, resume, dark mode, mobile navigation, and PWA HTTPS installation. UI code exists; runtime has not been checked.
 
 ## Strict implementation workflow
 

@@ -71,6 +71,21 @@
       var r = el.getBoundingClientRect();
       window.scrollTo(0, window.scrollY + r.top + r.height * p.ratio);
     }
+    function updateProgress() {
+      var meter = document.getElementById("reading-progress");
+      var label = document.getElementById("reading-percent");
+      if (!meter || !label || !blocks.length) return;
+      var first = blocks[0].getBoundingClientRect();
+      var last = blocks[blocks.length - 1].getBoundingClientRect();
+      var start = first.top + window.scrollY;
+      var end = last.bottom + window.scrollY;
+      var cursor = window.scrollY + window.innerHeight * 0.25;
+      var percent = Math.max(0, Math.min(99,
+        Math.round(100 * (cursor - start) / Math.max(1, end - start))));
+      if (last.bottom <= window.innerHeight * 0.9) percent = 100;
+      meter.value = percent;
+      label.textContent = percent + "% ಓದಲಾಗಿದೆ";
+    }
     function flush() {
       clearTimeout(timer);
       if (!ready || !dirty) return;
@@ -85,6 +100,7 @@
 
     window.addEventListener("scroll", function () {
       if (!ready) return;
+      updateProgress();
       dirty = true;
       clearTimeout(timer);
       timer = setTimeout(flush, 600);
@@ -93,7 +109,10 @@
     window.addEventListener("pagehide", function () { dirty = true; flush(); });
     document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("a")) { dirty = true; flush(); } }, true);
     document.addEventListener("vyasa:beforefont", function () { keep = current(); });
-    document.addEventListener("vyasa:afterfont", function () { apply(keep); dirty = true; flush(); });
+    document.addEventListener("vyasa:afterfont", function () {
+      apply(keep); updateProgress(); dirty = true; flush();
+    });
+    window.addEventListener("resize", updateProgress);
 
     var btn = document.getElementById("bookmark");
     if (btn) btn.addEventListener("click", function () {
@@ -104,7 +123,13 @@
       s.bookmarks = s.bookmarks.filter(function (b) { return b.item !== p.item || b.block !== p.block; });
       s.bookmarks.unshift(p);
       s.bookmarks = s.bookmarks.slice(0, 50);
-      btn.textContent = save(s) ? "Bookmarked" : "Could not save (storage blocked)";
+      var savedOk = save(s);
+      btn.textContent = savedOk ? "♥" : "♡";
+      btn.setAttribute("aria-label", savedOk ? "ಓದುವ ಸ್ಥಳ ಉಳಿಸಲಾಗಿದೆ" : "ಓದುವ ಸ್ಥಳ ಉಳಿಸಲಾಗಲಿಲ್ಲ");
+      btn.title = savedOk ? "Bookmarked" : "Could not save bookmark";
+      var feedback = document.getElementById("bookmark-feedback");
+      if (feedback) feedback.textContent = savedOk ?
+        "ಓದುವ ಸ್ಥಳ ಉಳಿಸಲಾಗಿದೆ" : "ಓದುವ ಸ್ಥಳ ಉಳಿಸಲಾಗಲಿಲ್ಲ";
     });
 
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
@@ -120,6 +145,7 @@
         ready = true;
         dirty = true;
         flush();
+        updateProgress();
       });
     });
   }

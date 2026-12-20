@@ -1,7 +1,7 @@
 # Phase Progress — Vyasa Reader
 
 Current phase: **All planned phases (00–06) written**
-Current status (2026-12-20): **PR #5 merged into `main`. Default click-to-read Kannada HTML story/Parva/chapter code present; private server cache, explicit Original links, optional password, fetch limit, and unreviewed notice preserved. The approved Aruni overlay remains private and uninstalled. Runtime, Android and EC2 unverified. The three-column desktop/fixed-bottom-nav mobile redesign is not implemented; `feature/reader-ui-redesign` is documentation-alignment-only so far.**
+Current status (2026-12-20): **PR #5 merged into `main`. Default click-to-read Kannada HTML story/Parva/chapter code present; private server cache, explicit Original links, optional password, fetch limit, and unreviewed notice preserved. The approved Aruni overlay remains private and uninstalled. Runtime, Android and EC2 unverified. The screenshot-inspired desktop three-column reader and mobile bottom navigation are implemented in source on `feature/reader-ui-redesign` but not runtime-verified or merged.**
 
 Note: Phase 01 was implemented before Phase 00; the sequence is now reconciled. Phase 00 originally used `link_only`; 2026-11-10 author permission now allows the described personal-app website-text use. Existing catalog items remain `link_only` until individually imported.
 
@@ -33,7 +33,8 @@ Rules: Change only the requested phase after approval. Mark complete only after 
 - [x] Updated default reading flow: Stories/Parvas open in-app indexes, selected HTML chapters display in reader, original links are explicit, password is optional, no `VYASA_ON_DEMAND` flag (2026-11-17; source only, not run).
 - [x] PR #5 merged into `main` on 2026-12-20; the reader redesign branch was created from that merged commit. Historical mentions of the old feature branch in dated log entries do not imply current work is unmerged.
 - [x] Reconciled current project documentation with the merged code before UI redesign (2026-12-20; docs only, source inspection; runtime not run).
-- [ ] Implement reference screenshot-inspired responsive desktop/mobile reader UI on `feature/reader-ui-redesign`: left chapter navigation + centre text + right progress on desktop; mobile header and fixed bottom Previous/Home/Chapters/Next; grounded progress and chapter metadata.
+- [x] Implemented screenshot-inspired desktop library/reader/progress layout and mobile fixed Previous/Home/Chapters/Next navigation; retained A−/A+, theme, bookmark, original-source link and existing resume storage. Progress is an estimated viewport percentage; chapter names come only from cached source metadata (2026-12-20, source only).
+- [ ] Verify this UI at 360px, 412px and desktop widths, and validate scroll-based progress, dark mode, bookmarks, resume, and navigation on a real browser/Android PWA. **Not run.**
 - [ ] Install approved private JSON plus private catalog overlay into a checkout and confirm `/read/aruni-uddalaka` displays correctly.
 - [ ] Manual reader/resume/bookmark checks and handling of revised paragraph anchors.
 - [ ] Manual revision refresh for Adi Parva, additional recensions, and Shastra Samgraha when available.

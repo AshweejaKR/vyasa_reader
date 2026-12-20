@@ -1,13 +1,13 @@
 # Vyasa Reader
 
-**Status (2026-12-20):** PR #5 merged into `main`. Default **in-app** reading for user-selected VyasaOnline HTML stories/chapters is in source code, with local server caching and an explicit original-site link. The public catalog approves only the fictional demo; the reviewed six-paragraph Aruni story exists in a **separate private overlay**, not in public Git or deployed. Runtime, Android, and EC2 behavior are **not verified**. The screenshot-inspired desktop/mobile reader redesign is **not implemented**; work is planned on `feature/reader-ui-redesign`.
+**Status (2026-12-20):** PR #5 merged into `main`. Default **in-app** reading for user-selected VyasaOnline HTML stories/chapters is in source code, with local server caching and an explicit original-site link. The public catalog approves only the fictional demo; the reviewed six-paragraph Aruni story exists in a **separate private overlay**, not in public Git or deployed. Runtime, Android, and EC2 behavior are **not verified**. The screenshot-inspired desktop/mobile reader UI is **implemented in source on `feature/reader-ui-redesign`**, but browser/Android rendering and interactions are **not run or verified**.
 
 Small, independent Kannada Mahabharata reader for **Android and PC**, intended to run on an AWS EC2 instance. Goal: comfortable reading and resume from where you stopped.
 
 ## Experience
 
 - Open the installed app icon; resume the last permitted **in-app** story near its saved paragraph.
-- Browse Stories or Parvas/Chapters. The current simple layout has Previous/Next, bookmarks, larger text, and dark/light mode. It does **not** yet have the requested three-column desktop reader, reading-progress sidebar, or fixed mobile navigation.
+- Browse Stories or Parvas/Chapters. The redesigned **desktop** reader has a left library/chapter sidebar, central Kannada text, and right progress panel. **Mobile** has a compact header, A−/A+ controls, theme/bookmark icons, and fixed Previous/Home/Chapters/Next navigation. The progress percentage is an **approximation from current scroll position**, not a record of reading comprehension.
 - **Default:** Stories → select a story, or Parvas → select a Parva → select a chapter; each opens in the app, fetching that one permitted HTML page into private server cache if not already saved. The reader labels auto-extracted text unreviewed. VyasaOnline opens only when the reader explicitly clicks an **Original** link.
 - Same-browser/device progress only; clearing site data or using private browsing can remove it. **Exact resume does not work reliably inside external VyasaOnline pages.**
 
@@ -37,7 +37,7 @@ Smoke check, with the app running on http://127.0.0.1:5000:
 5. `/health` returns `{"status":"ok"}`.
 6. `/anything-else` and `/read/unknown` show the "Page not found" page with a 404 status.
 
-## Reader manual checks (Phase 03; not run / not verified)
+## Reader manual checks (redesigned UI; not run / not verified)
 
 Open `/read/demo-story` at about 360 px, 412 px, and desktop width (browser dev tools device mode, plus a real Android phone if available):
 
@@ -72,7 +72,7 @@ Use [`docs/LOCAL_VERIFICATION.md`](docs/LOCAL_VERIFICATION.md) and [`docs/ON_DEM
 
 ## Next work
 
-**UI redesign is pending on `feature/reader-ui-redesign`.** Target: responsive three-column desktop reader (left chapter navigation, centre text, right progress/bookmarks); mobile header, Kannada reading column, and fixed bottom navigation. Progress percentages/indicators and parva/chapter metadata must use actual tracked state and source, not invented values. Preserve existing reader controls, cache, attribution, original-site opt-in link, and localStorage keys. Manual checks and content-fetch verification must precede deployment. See `PLAN.md` and `docs/PROGRESS.md`.
+**UI redesign written on `feature/reader-ui-redesign`, not yet tested or merged.** The layout uses cached real Parva/chapter titles, an estimated visible-text scroll percentage, and the existing bookmarks/resume storage format. It does **not** invent missing chapter numbers or source subtitles. Verify at desktop and Android widths, confirm real source fetching, and test installed PWA over HTTPS before merging or deploying. See `docs/LOCAL_VERIFICATION.md` and `docs/PROGRESS.md`.
 
 A six-paragraph Kannada story draft for `aruni-uddalaka` was prepared privately on 2026-11-15 and compared with the rendered original source on 2026-11-17. All six normalized story paragraphs matched; an approved private JSON and private catalog overlay were prepared **outside GitHub**. The overlay has **not** been installed or tested in the app. The public catalog remains `link_only`. See `docs/FIRST_IMPORT.md` for source hash, private overlay setup, and independent re-import instructions. The Aruni importer now fails closed unless exactly six paragraphs begin and end with the expected original-story text; this is a source-structure guard, **not** proof of textual accuracy. Reference the author's reader at https://vyasaonline.github.io/mahAbhArata/ and its GitHub `content` branch at https://github.com/vyasaonline/mahAbhArata/tree/content only for chapter cross-checking, not automatic replacement of website text. No translated text is committed or deployed by this documentation update; private runtime fetch/cache exists in source but remains unverified. Revision handling and offline text caching remain separate work.
 
