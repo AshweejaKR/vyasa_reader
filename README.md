@@ -11,6 +11,12 @@ Small, independent Kannada Mahabharata reader for **Android and PC**, intended t
 - **Default library:** Home opens with the **Main Mahabharata — 18 Maha Parvas** list selected, fetched from the website's index once and privately cached. Choose one Maha Parva → linked Upa Parva → chapter; on older pages, source-derived Upa Parva names appear as headings above chapter links. Use the **Home → ಮೊದಲು ತೋರಿಸಬೇಕಾದ ವಿಭಾಗ** selector to switch to **Individual Stories**; the choice is stored only in this browser (`vyasa.v1.libraryMode`). The separately linked Stories index is a collection of selected episodes, not the full epic. Harivamsha is not counted among the 18 main Parvas. A selected HTML chapter is fetched into private server cache and marked unreviewed; Original is always optional.
 - Same-browser/device progress only; clearing site data or using private browsing can remove it. **Exact resume does not work reliably inside external VyasaOnline pages.**
 
+## Chapter text extraction (two WordPress formats)
+
+- `chapter_extract.py` distinguishes the older **numbered shloka + Kannada explanation paragraphs** format from newer **verse-card / embedded chapter JSON** content. It retains source order and labels verses without rewriting the original text. A chapter is cached only when verse evidence and Kannada text pass validation.
+- Live WordPress pages whose verses are **injected by JavaScript from an external endpoint** may still be unavailable to this server-side HTML parser; the app displays a clear error and keeps the optional Original link. This source change has **not been run against Chapter 2 or Chapter 123** in local Flask/Android. Do not declare complete text verified without comparing a full chapter, its ending and shloka numbers to the original.
+- Navigation metadata JSON/CSV is independent from chapter content parsing; no catalog rebuild required.
+
 ## Checked-in Parva index (metadata only)
 
 - `data/reference/mahabharata_index.json` and `data/reference/mahabharata_index.csv` are the user's **2026-12-21 snapshot**. The JSON drives Parva → Upa Parva → Chapter menus; the CSV is for manual review and **is not parsed at runtime**. Neither file contains chapter text.

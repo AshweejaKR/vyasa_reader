@@ -138,6 +138,7 @@ class SourcePage(HTMLParser):
 def parse_page(html):
     page = SourcePage()
     page.feed(html)
+    page.raw_html = html
     if not page.paragraphs and not page.links:
         raise SourceError("No supported website text or chapter links found.")
     return page

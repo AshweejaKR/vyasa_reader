@@ -92,7 +92,11 @@
       {% endfor %}
       </div>
     {% else %}
-      <p class="notice" role="alert">ಈ ಪಠ್ಯ ಈಗ ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ. ಬೇಕಿದ್ದರೆ ಕೆಳಗಿನ ಮೂಲ ಲಿಂಕ್ ತೆರೆಯಿರಿ.</p>
+      <p class="notice" role="alert">
+        ಈ ಅಧ್ಯಾಯದ ಕನ್ನಡ ಶ್ಲೋಕಗಳು ಮತ್ತು ಅನುವಾದವನ್ನು ಮೂಲ ಪುಟದಿಂದ ತರಲು ಸಾಧ್ಯವಾಗಿಲ್ಲ.
+        {% if content_error %}<small>{{ content_error }}</small>{% endif %}
+        ಮೂಲ ಲಿಂಕ್ ಅನ್ನು ಬೇಕಿದ್ದರೆ ತೆರೆಯಬಹುದು.
+      </p>
     {% endif %}
 
     <p class="reader-source">

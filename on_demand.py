@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 
 from source_html import SourceError, fetch_html, parse_page, source_url
 from index_catalog import menu as saved_menu, records as saved_records
+from chapter_extract import extract
 
 ROOT = Path(__file__).resolve().parent / "data" / "runtime"
 INDEX = {
@@ -168,19 +169,21 @@ def load_chapter(record):
     if isinstance(existing, dict) and existing.get("auto_preview") is True:
         return existing
     page = _page(record["url"])
-    parts = page.paragraphs
-    plain = "\n\n".join(parts)
-    if (not 1 <= len(parts) <= 1200 or not 150 <= len(plain) <= 450_000
-            or sum("\u0c80" <= ch <= "\u0cff" for ch in plain) < 10):
-        raise SourceError("Selected chapter text could not be identified safely.")
+    blocks = extract(page.raw_html, page.paragraphs)
+    plain = "\n\n".join(block["text"] for block in blocks)
+    if (not blocks or len(plain) > 450_000
+            or sum("\u0c80" <= ch <= "\u0cff" for ch in plain) < 80):
+        raise SourceError(
+            "Chapter headings found but verses/translation were not available "
+            "in the fetched HTML. The original may load content with JavaScript."
+        )
     content = {
         "title": record["title"], "author": "B.M. Ramesh",
         "source_name": "VyasaOnline", "source_url": record["url"],
         "imported_at": datetime.now(timezone.utc).isoformat(),
         "source_sha256": hashlib.sha256(plain.encode("utf-8")).hexdigest(),
         "review_status": "auto_unreviewed", "auto_preview": True,
-        "blocks": [{"id": f"p{i:04d}", "type": "paragraph", "text": paragraph}
-                   for i, paragraph in enumerate(parts, 1)],
+        "blocks": blocks,
     }
     _write(path, content)
     return content

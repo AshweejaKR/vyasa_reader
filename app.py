@@ -186,10 +186,11 @@ def source_browse(section, parent=None):
 def read(item_id):
     record = source_item(item_id)
     if record:
+        content_error = None
         try:
             content = load_chapter(record)
-        except SourceError:
-            content = None
+        except SourceError as exc:
+            content, content_error = None, str(exc)
         prev_item, next_item = neighbors(record)
         records = registry()
         siblings = [
@@ -205,6 +206,7 @@ def read(item_id):
         )
         return render_template(
             "read.html", item=reader_item(record), content=content,
+            content_error=content_error,
             prev_item=prev_item, next_item=next_item, nav_items=siblings,
             section_parent=record["parent"] if is_parva else None,
             active_parva=parva_node["id"] if parva_node else None,

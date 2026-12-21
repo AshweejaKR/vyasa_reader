@@ -1,5 +1,12 @@
 # Development Log
 
+## 2026-12-21 — Dual legacy/interactive chapter extraction (not runtime verified)
+- Scope: Read selected chapters from two observed VyasaOnline page layouts while preserving existing privacy, navigation, author attribution and chapter-cache policy.
+- Added `chapter_extract.py` with legacy eight-digit shloka marker recognition, newer verse-card and embedded JSON/JSON-literal extraction, ordered verse/translation block construction, and evidence checks. No website text committed.
+- Modified `source_html.py` to retain fetched HTML transiently for safe analysis; `on_demand.py` now uses the chapter extractor and refuses to cache heading-only results; `app.py` and `templates/read.html` expose a safe failure reason instead of a silent empty chapter.
+- Updated `README.md`, `docs/ON_DEMAND.md`, `docs/PROGRESS.md` to record implementation and remaining limits.
+- Verification: Static source review only; no Flask/Python/test/browser execution permitted by repo instructions. Chapter 2's live interactive renderer and Chapter 123's full body **not verified**; external JavaScript loaders may still need site-specific integration.
+
 ## 2026-12-21 — Integrate uploaded incomplete 18-Parva metadata and source-style chapter header
 - Scope: `feature/reader-ui-redesign` only; author-approved personal-use website metadata and reader UI. No public Kannada translation text or background chapter crawling.
 - Imported the user's exact `mahabharata_index.json` and `mahabharata_index.csv` into `data/reference/` as a **snapshot awaiting review**, not an approved complete book: 18 Maha Parvas, Adi 223/225 links, chapters 71 and 154 missing, other 17 Parvas pending.
