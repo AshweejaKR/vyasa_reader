@@ -11,6 +11,7 @@ from tempfile import NamedTemporaryFile
 from urllib.parse import urlsplit
 
 from source_html import SourceError, fetch_html, parse_page, source_url
+from index_catalog import menu as saved_menu, records as saved_records
 
 ROOT = Path(__file__).resolve().parent / "data" / "runtime"
 INDEX = {
@@ -59,7 +60,9 @@ def _page(url):
 
 def registry():
     entries = _read(ROOT / "registry.json", {})
-    return entries if isinstance(entries, dict) else {}
+    combined = entries if isinstance(entries, dict) else {}
+    combined.update(saved_records())
+    return combined
 
 
 def _link_kind(section, parent, url, title):
@@ -71,7 +74,7 @@ def _link_kind(section, parent, url, title):
     root = urlsplit(parent["url"]).path
     if parent["kind"] == "parva" and path.startswith(root):
         suffix = path[len(root):]
-        if re.fullmatch(r"[a-z-]+-parva/", suffix):
+        if re.fullmatch(r"[a-z-]+-parva(?:-\d+)?/", suffix):
             return "upa_parva"
     if CHAPTER_PATH.fullmatch(path):
         return "chapter"
@@ -92,6 +95,10 @@ def navigation(section, parent=None):
     if parent and (section != "parvas" or not isinstance(node, dict)
                    or node.get("kind") not in ("parva", "upa_parva")):
         return None
+    if section == "parvas":
+        known = saved_menu(parent)
+        if known is not None:
+            return known
     url = node["url"] if node else INDEX[section]
     # New index version excludes cached mixed Story/Parva/footer links.
     version = "index-v3-" if section == "parvas" and parent is None else "index-v2-"
@@ -190,7 +197,18 @@ def cached_titles():
 
 
 def neighbors(record):
-    siblings = [e for e in registry().values()
+    all_records = registry()
+    chapter_no = record.get("chapter_number")
+    if record.get("parva_id") and isinstance(chapter_no, int):
+        in_book = {e.get("chapter_number"): e for e in all_records.values()
+                   if isinstance(e, dict) and e.get("kind") == "chapter"
+                   and e.get("parva_id") == record["parva_id"]
+                   and isinstance(e.get("chapter_number"), int)}
+        before = in_book.get(chapter_no - 1)
+        after = in_book.get(chapter_no + 1)
+        return (reader_item(before) if before else None,
+                reader_item(after) if after else None)
+    siblings = [e for e in all_records.values()
                 if isinstance(e, dict) and e.get("kind") == "chapter"
                 and e.get("parent") == record["parent"]]
     ids = [e["id"] for e in siblings]

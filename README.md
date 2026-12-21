@@ -1,6 +1,6 @@
 # Vyasa Reader
 
-**Status (2026-12-20):** PR #5 merged into `main`. Default **in-app** reading for user-selected VyasaOnline HTML stories/chapters is in source code, with local server caching and an explicit original-site link. The public catalog approves only the fictional demo; the reviewed six-paragraph Aruni story exists in a **separate private overlay**, not in public Git or deployed. Runtime, Android, and EC2 behavior are **not verified**. The screenshot-inspired desktop/mobile reader UI is **implemented in source on `feature/reader-ui-redesign`**, but browser/Android rendering and interactions are **not run or verified**.
+**Status (2026-12-21):** `main` contains the merged default click-to-read source (PR #5); `feature/reader-ui-redesign` adds the mobile/desktop redesign and a **bundled incomplete 18-Parva navigation snapshot**. The user visually checked the earlier Android reader layout; the updated chapter-format layout, all indexes and actual shloka text extraction remain **not verified in a running app**. Approved Aruni text remains private; do not commit translations.
 
 Small, independent Kannada Mahabharata reader for **Android and PC**, intended to run on an AWS EC2 instance. Goal: comfortable reading and resume from where you stopped.
 
@@ -10,6 +10,14 @@ Small, independent Kannada Mahabharata reader for **Android and PC**, intended t
 - Browse Stories or Parvas/Chapters. The redesigned **desktop** reader has a left library/chapter sidebar, central Kannada text, and right progress panel. **Mobile** has a compact header, A−/A+ controls, theme/bookmark icons, and fixed Previous/Home/Chapters/Next navigation. The progress percentage is an **approximation from current scroll position**, not a record of reading comprehension.
 - **Default library:** Home opens with the **Main Mahabharata — 18 Maha Parvas** list selected, fetched from the website's index once and privately cached. Choose one Maha Parva → linked Upa Parva → chapter; on older pages, source-derived Upa Parva names appear as headings above chapter links. Use the **Home → ಮೊದಲು ತೋರಿಸಬೇಕಾದ ವಿಭಾಗ** selector to switch to **Individual Stories**; the choice is stored only in this browser (`vyasa.v1.libraryMode`). The separately linked Stories index is a collection of selected episodes, not the full epic. Harivamsha is not counted among the 18 main Parvas. A selected HTML chapter is fetched into private server cache and marked unreviewed; Original is always optional.
 - Same-browser/device progress only; clearing site data or using private browsing can remove it. **Exact resume does not work reliably inside external VyasaOnline pages.**
+
+## Checked-in Parva index (metadata only)
+
+- `data/reference/mahabharata_index.json` and `data/reference/mahabharata_index.csv` are the user's **2026-12-21 snapshot**. The JSON drives Parva → Upa Parva → Chapter menus; the CSV is for manual review and **is not parsed at runtime**. Neither file contains chapter text.
+- **Incomplete snapshot:** 18 Maha Parva records; 223 of 1,995 expected chapter URLs; only Adi Parva is indexed, with 223 of 225 links and missing chapter numbers **71, 154**. Sabha Parva plus the other 16 remain pending. Do not treat counts or the English/Kannada source labels as proof of chapter completeness.
+- At runtime the server first checks the newer ignored `data/runtime/mah_index_v3/mahabharata_index.json` (if generated), otherwise the committed reference JSON. Known menus load locally without a source request; **unfinished Parvas and Upa Parvas fall back to single-page VyasaOnline index fetches**. Existing private chapter-text fetching stays on demand and may still fail on newer site HTML.
+- Chapter screens now show source-backed Maha Parva / Upa Parva / Chapter breadcrumbs, chapter number within its Maha Parva when known, and top Previous/Next links, while retaining existing mobile controls and explicit Original link. No unsupported shloka counts are generated.
+- Before marking the catalog complete, regenerate and manually review missing/duplicate chapters; replace the reference files with a verified snapshot. The developer-authored translator text is never committed by this feature.
 
 ## Design choices
 

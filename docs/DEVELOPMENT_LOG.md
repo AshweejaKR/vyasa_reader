@@ -1,5 +1,14 @@
 # Development Log
 
+## 2026-12-21 — Integrate uploaded incomplete 18-Parva metadata and source-style chapter header
+- Scope: `feature/reader-ui-redesign` only; author-approved personal-use website metadata and reader UI. No public Kannada translation text or background chapter crawling.
+- Imported the user's exact `mahabharata_index.json` and `mahabharata_index.csv` into `data/reference/` as a **snapshot awaiting review**, not an approved complete book: 18 Maha Parvas, Adi 223/225 links, chapters 71 and 154 missing, other 17 Parvas pending.
+- Added `index_catalog.py` to read the newer ignored `data/runtime/mah_index_v3/mahabharata_index.json` when available; otherwise bundled reference JSON. Merge URL-derived records with existing cached registry; known menus avoid website index fetches, pending menus fall back to bounded on-demand fetches. CSV is strictly review data.
+- Updated chapter screen to show Maha Parva and Upa Parva breadcrumbs, source-supported chapter number/total, and top Previous/Next links, without inventing verse totals or changing source text extraction, Android controls, bookmarking, private text cache, or Original link.
+- Modified: `app.py`, `on_demand.py`, `templates/read.html`, `static/style.css`, `static/sw.js`, `README.md`, `PLAN.md`, `docs/PROGRESS.md`, `docs/ON_DEMAND.md`, `docs/LOCAL_VERIFICATION.md`, `docs/PWA.md`, `docs/DEVELOPMENT_LOG.md`.
+- Added: `index_catalog.py`, `data/reference/mahabharata_index.json`, `data/reference/mahabharata_index.csv`.
+- Verification: Source and uploaded metadata reviewed; GitHub objects created; no Python, Flask, tests, Android or live extraction run. Do not merge/deploy as fully verified.
+
 ## 2026-12-20 — Main 18-Parva library default, Individual Stories user setting
 - Scope: Default Home library selection and source-linked Upa Parva headings on the same unmerged reader feature branch; preserve existing Android reader layout, click-to-fetch content rights, and original-site opt-in.
 - Changes: Home now displays the cached/fetched **18 main Maha Parvas** first, not the selected Stories list. User can select Individual Stories in Home settings, persisted in `vyasa.v1.libraryMode`. Existing chapter resume remains available; new browser profiles start auto-resume disabled so the Main library is visible on launch. Excluded the separate Harivamsha from the default Maha Parva count and versioned the root Parva index cache as v3. For older Parva indexes that link directly to individual chapters, show source-derived Upa Parva names as subheadings; newer linked Upa Parvas retain their own pages.

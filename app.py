@@ -9,6 +9,7 @@ from flask import Flask, Response, abort, redirect, render_template, request, se
 from on_demand import (INDEX, cached_titles, item as source_item, load_chapter,
                        navigation, neighbors, reader_item, register_direct, registry)
 from source_html import SourceError
+from index_catalog import menu as saved_menu
 
 BASE_DIR = Path(__file__).resolve().parent
 CATALOG_PATH = BASE_DIR / "data" / "catalog.json"
@@ -24,11 +25,11 @@ app = Flask(__name__)
 @app.context_processor
 def library_sidebar():
     """Reuse previously loaded parva metadata; no background source requests."""
-    return {"parva_links": [
+    saved = saved_menu()
+    return {"parva_links": saved if saved is not None else [
         entry for entry in registry().values()
         if isinstance(entry, dict) and entry.get("kind") == "parva"
         and entry.get("parent") == "parvas"
-        and entry.get("url", "").rstrip("/").endswith("-parva")
     ]}
 
 
@@ -198,14 +199,18 @@ def read(item_id):
         ]
         parent = records.get(record["parent"])
         is_parva = record["collection"] == "parvas" and isinstance(parent, dict)
-        active_parva = record["parent"] if is_parva else None
-        if is_parva and parent.get("kind") == "upa_parva":
-            active_parva = parent.get("parent")
+        upa_node = parent if is_parva and parent.get("kind") == "upa_parva" else None
+        parva_node = records.get(parent["parent"]) if upa_node else (
+            parent if is_parva and parent.get("kind") == "parva" else None
+        )
         return render_template(
             "read.html", item=reader_item(record), content=content,
             prev_item=prev_item, next_item=next_item, nav_items=siblings,
             section_parent=record["parent"] if is_parva else None,
-            active_parva=active_parva,
+            active_parva=parva_node["id"] if parva_node else None,
+            parva_node=parva_node, upa_node=upa_node,
+            chapter_number=record.get("chapter_number"),
+            chapter_total=parva_node.get("chapter_total") if parva_node else None,
             section_label=parent["title"] if is_parva else
             ("ಕಥೆಗಳು" if record["collection"] == "stories" else "ಪರ್ವಗಳು"),
         )
@@ -235,6 +240,7 @@ def read(item_id):
     return render_template(
         "read.html", item=current, content=content, prev_item=prev_item,
         next_item=next_item, nav_items=nav_items, section_parent=None,
+        parva_node=None, upa_node=None, chapter_number=None, chapter_total=None,
         section_label="ಕಥೆಗಳು" if current["collection"] == "stories" else "ಪರ್ವಗಳು",
     )
 

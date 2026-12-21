@@ -238,3 +238,20 @@ h1, h2 { line-height: 1.45; }
   .home-library-choice { padding: 16px; }
   .main-parvas { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Source-backed chapter heading and adjacent chapter navigation. */
+.reader-upa-label { margin: 6px 0 8px; color: var(--accent); font-weight: 650; }
+.reader-chapter-count { color: var(--muted); font-size: .88rem; margin: 10px 0; }
+.reader-top-pager {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center; gap: 14px; margin: 0 0 24px;
+  padding: 12px 0; border-block: 1px solid var(--border);
+  font-size: .92rem;
+}
+.reader-top-pager a { display: block; font-weight: 600; text-decoration: none; }
+.reader-top-pager a:last-child { text-align: right; }
+.reader-top-pager a:hover { text-decoration: underline; }
+@media (max-width: 620px) {
+  .reader-top-pager { gap: 10px; font-size: .84rem; }
+  .reading-heading .reader-chapter-count { font-size: .82rem; }
+}

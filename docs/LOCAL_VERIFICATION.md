@@ -65,7 +65,13 @@ Expected from the approved private overlay: six Kannada paragraphs, B.M. Ramesh 
 
 **Do not run the importer over this approved JSON**: `scripts/import_selected_story.py` refuses to overwrite existing content. The approved ZIP is already the selected reviewed text.
 
-## 4. Priority check — default library and actual chapters (not executed)
+## 4. Priority check — local uploaded index and chapter format (not executed)
+
+- Confirm the checked-in `data/reference/mahabharata_index.json` + CSV are present after pulling the feature branch. The snapshot contains exactly 18 Maha Parva entries, but only 223 chapter URLs for Adi Parva. Live website fallback is expected for Sabha and the other 16, and remains subject to fetch limits.
+- On the first Adi Chapter 1 reader view, inspect Maha Parva → Upa Parva → Chapter breadcrumbs, a source-backed chapter position, top Previous/Next (Chapter 2 across the first Upa Parva boundary), and the pre-existing Android bottom navigation. Compare with the original author page; **do not mark Kannada shloka extraction complete from the heading alone**.
+- When the index builder later creates `data/runtime/mah_index_v3/mahabharata_index.json`, restart Flask; that newer ignored file takes precedence without a Git commit. Review missing Adi Chapter 71 and 154 and any incomplete Parva before publishing an updated reference snapshot.
+
+## 5. Previous main content checklist (not executed)
 
 0. Open `/` in a fresh browser profile. **Main Mahabharata** should be selected, with the 18 source-linked Maha Parvas listed. Select **Individual Stories** using the collection setting, reload, verify it remains selected, then switch back and reload. If a saved explicit auto-resume preference redirects to a previous chapter, disable that preference on Home to inspect the library.
 

@@ -2,7 +2,7 @@
 
 ## What is cached
 
-- App shell only: `/offline`, `static/style.css`, `static/reader.js`, `static/resume.js`, the manifest, and the SVG/192px/512px PNG icons (cache `vyasa-shell-v5` in `static/sw.js`).
+- App shell only: `/offline`, `static/style.css`, `static/reader.js`, `static/resume.js`, the manifest, and the SVG/192px/512px PNG icons (cache `vyasa-shell-v6` in `static/sw.js`).
 - Story pages, catalog pages, and `data/content` text are **not** cached by the service worker. **Default in-app reading** may fetch a selected permitted VyasaOnline HTML page into Flask's **private server** cache under `data/runtime/`, but that is **not offline browser/PWA content caching**. The service worker does not fetch or cache story pages, PDFs, or external links; cross-origin requests are ignored.
 - Offline, a page navigation shows `/offline` ("You are offline"). Saved position and bookmarks stay in localStorage but cannot open stories without a connection.
 - Written permission for limited offline caching in the described personal app was received 2026-11-10. **No text cache is implemented yet.** Consider bounded, versioned same-origin caching of reviewed approved items in a separate task; support cache invalidation/removal and do not cache third-party images or PDFs.

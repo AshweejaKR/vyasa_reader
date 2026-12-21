@@ -70,6 +70,13 @@ The user's supplied desktop/mobile screenshots guide this branch's visual design
 - Preserve current Flask routes, persisted localStorage schema, fetch limits, private approved-content gate, Git-ignored server cache, and personal-use rights boundary.
 - Acceptance still pending: manual desktop/Android behavior, index accuracy, chapter fetch quality, previous/next, scroll percentage, bookmarks, resume, and HTTPS PWA installation. **Defer UI polish checks while the full Mahabharata Parva/Upa Parva/chapter flow is validated.**
 
+## Metadata index and chapter display — scoped source update 2026-12-21
+
+- Commit the owner's **index metadata only** JSON/CSV under `data/reference/`; they are reviewable but incomplete (18 Parvas, 223/1,995 linked chapters, Adi chapters 71 and 154 absent, other 17 Parvas pending).
+- Prefer an updated ignored `data/runtime/mah_index_v3/mahabharata_index.json` when present; otherwise use bundled reference JSON. Menus for indexed items are local; pending indexes use the existing bounded, one-page on-demand site fetcher. CSV is manual evidence only.
+- Match updated original chapter presentation with real Maha Parva/Upa Parva breadcrumb hierarchy, chapter position and top Previous/Next controls. Preserve mobile bottom navigation, typography, privacy, source rights and optional Original link. Do not infer untranslated verse bodies or shloka totals.
+- Runtime, updated page visual fidelity, all 18 Parva indexes, and Kannada shloka extraction are **not verified**. No chapter text was added to public Git.
+
 ## Main reader default and alternate stories mode — source implemented
 
 - **Default Home selection:** Main Mahabharata (18 Maha Parvas), then source-linked Upa Parvas and Chapters. The index is loaded once into private server cache on Home; chapter text fetches only upon selection.

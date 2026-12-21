@@ -19,8 +19,18 @@
 <nav aria-label="Breadcrumbs">
   <a href="{{ url_for('home') }}">ಮಹಾಭಾರತ</a>
   <span aria-hidden="true">›</span>
+  {% if parva_node %}
+  <a href="{{ url_for('source_browse', section='parvas', parent=parva_node.id) }}">{{ parva_node.title }}</a>
+  <span aria-hidden="true">›</span>
+  {% endif %}
+  {% if upa_node %}
+  <a href="{{ url_for('source_browse', section='parvas', parent=upa_node.id) }}">{{ upa_node.title }}</a>
+  <span aria-hidden="true">›</span>
+  {% endif %}
+  {% if not parva_node %}
   <a href="{{ url_for('source_browse', section='parvas', parent=section_parent) if section_parent else url_for('parvas' if item.collection == 'parvas' else 'stories') }}">{{ section_label }}</a>
   <span aria-hidden="true">›</span>
+  {% endif %}
   <span aria-current="page">{{ item.title }}</span>
 </nav>
 {% endblock %}
@@ -41,13 +51,32 @@
 <div class="reading-layout{% if not content %} reading-no-progress{% endif %}">
   <article class="reading-article">
     <div class="reading-heading">
-      <p class="reading-kicker">{{ section_label }}</p>
-      <h1>{{ item.title }}</h1>
+      <p class="reading-kicker">{{ parva_node.title if parva_node else section_label }}</p>
+      {% if upa_node %}<p class="reader-upa-label">{{ upa_node.title }}</p>{% endif %}
+      <h1>{{ upa_node.title ~ ': ' ~ item.title if upa_node else item.title }}</h1>
+      {% if chapter_number %}
+      <p class="reader-chapter-count">
+        {% if upa_node and upa_node.upa_number %}ಉಪಪರ್ವ {{ upa_node.upa_number }} · {% endif %}
+        ಅಧ್ಯಾಯ {{ chapter_number }}{% if chapter_total %} / {{ chapter_total }}{% endif %}
+      </p>
+      {% endif %}
       <p class="reading-byline">
-        {% if item.author %}{{ item.author }}{% else %}{{ item.source_name or 'ವ್ಯಾಸ ಓದುಗ' }}{% endif %}
+        ಮೂಲ: {{ item.source_name or 'VyasaOnline' }} ·
+        {% if item.author %}{{ item.author }}{% else %}B.M. Ramesh{% endif %}
       </p>
       <div class="chapter-ornament" aria-hidden="true"><span></span>✺<span></span></div>
     </div>
+
+    {% if prev_item or next_item %}
+    <nav class="reader-top-pager" aria-label="ಅಧ್ಯಾಯ ಬದಲಾವಣೆ">
+      {% if prev_item %}
+      <a href="{{ url_for('read', item_id=prev_item.id) }}">← {{ prev_item.title }}</a>
+      {% else %}<span></span>{% endif %}
+      {% if next_item %}
+      <a href="{{ url_for('read', item_id=next_item.id) }}">{{ next_item.title }} →</a>
+      {% else %}<span></span>{% endif %}
+    </nav>
+    {% endif %}
 
     {% if content and item.content_status in ('approved', 'preview') %}
       {% if content.auto_preview %}

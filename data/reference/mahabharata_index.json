@@ -1,0 +1,1944 @@
+{
+  "schema_version": 3,
+  "source": "https://www.vyasaonline.com/translations10/",
+  "root_indexed": true,
+  "request_times": [
+    1797861395.631093,
+    1797861397.5634468,
+    1797861401.2003214,
+    1797861404.8347468,
+    1797861408.3579946,
+    1797861412.0379686,
+    1797861415.8071692,
+    1797861419.8131554,
+    1797861423.8810742,
+    1797861427.5267694,
+    1797861458.956412,
+    1797861460.670384,
+    1797861464.3714893,
+    1797861468.0813627,
+    1797861471.5589817,
+    1797861475.1801467,
+    1797861478.7121158,
+    1797861482.4108002,
+    1797861486.0613568,
+    1797861489.6479163
+  ],
+  "parvas": [
+    {
+      "number": 1,
+      "slug": "adi-parva",
+      "title": "ಆದಿ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/adi-parva/",
+      "expected_chapters": 225,
+      "indexed": true,
+      "upa_parvas": [
+        {
+          "title": "ಅನುಕ್ರಮಣೀ ಪರ್ವ",
+          "source_label": "1Anukramanika Parvaಅನುಕ್ರಮಣೀ ಪರ್ವChapter 1 · 210 shlokasಅಧ್ಯಾಯ 1 · 210 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/anukramanika-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 1,
+              "title": "ಅಧ್ಯಾಯ 1",
+              "source_label": "Chapter 1ಅಧ್ಯಾಯ 1ಅಧ್ಯಾಯ 1Read →",
+              "url": "https://www.vyasaonline.com/2025/07/01/%e0%b2%86%e0%b2%a6%e0%b2%bf%e0%b2%aa%e0%b2%b0%e0%b3%8d%e0%b2%b5-%e0%b2%85%e0%b2%a8%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%b0%e0%b2%ae%e0%b2%a3%e0%b3%80%e0%b2%aa%e0%b2%b0%e0%b3%8d%e0%b2%b5-%e0%b2%85/mahabharata/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/anukramanika-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಪರ್ವಸಂಗ್ರಹ ಪರ್ವ",
+          "source_label": "2Parvasamgraha Parvaಪರ್ವಸಂಗ್ರಹ ಪರ್ವChapter 2 · 243 shlokasಅಧ್ಯಾಯ 2 · 243 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/parvasamgraha-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 2,
+              "title": "ಅಧ್ಯಾಯ 2",
+              "source_label": "Chapter 2ಅಧ್ಯಾಯ 2ಪರ್ವಸಂಗ್ರಹ ಪರ್ವRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-2/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/parvasamgraha-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಪೌಷ್ಯ ಪರ್ವ",
+          "source_label": "3Paushya Parvaಪೌಷ್ಯ ಪರ್ವChapter 3 · 195 shlokasಅಧ್ಯಾಯ 3 · 195 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/paushya-parva-2/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 3,
+              "title": "ಅಧ್ಯಾಯ 3",
+              "source_label": "Chapter 3ಅಧ್ಯಾಯ 3ಪೌಷ್ಯ ಪರ್ವRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-3/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/paushya-parva-2/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಪೌಲೋಮ ಪರ್ವ",
+          "source_label": "4Pauloma Parvaಪೌಲೋಮ ಪರ್ವChapters 4–12 · 9 chapters · 150 shlokasಅಧ್ಯಾಯ 4–12 · 9 ಅಧ್ಯಾಯಗಳು · 150 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 4,
+              "title": "ಅಧ್ಯಾಯ 4",
+              "source_label": "Chapter 4ಅಧ್ಯಾಯ 4ಕಥಾಪ್ರವೇಶRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-4/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/"
+            },
+            {
+              "number": 5,
+              "title": "ಅಧ್ಯಾಯ 5",
+              "source_label": "Chapter 5ಅಧ್ಯಾಯ 5ಪುಲೋಮಾಗ್ನಿಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-5/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/"
+            },
+            {
+              "number": 6,
+              "title": "ಅಧ್ಯಾಯ 6",
+              "source_label": "Chapter 6ಅಧ್ಯಾಯ 6ಅಗ್ನಿಶಾಪRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-6/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/"
+            },
+            {
+              "number": 7,
+              "title": "ಅಧ್ಯಾಯ 7",
+              "source_label": "Chapter 7ಅಧ್ಯಾಯ 7ಅಗ್ನಿಶಾಪಮೋಚನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-7/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/"
+            },
+            {
+              "number": 8,
+              "title": "ಅಧ್ಯಾಯ 8",
+              "source_label": "Chapter 8ಅಧ್ಯಾಯ 8ಪ್ರಮದ್ವರಾಸರ್ಪದಂಶRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-8/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/"
+            },
+            {
+              "number": 9,
+              "title": "ಅಧ್ಯಾಯ 9",
+              "source_label": "Chapter 9ಅಧ್ಯಾಯ 9ಪ್ರಮದ್ವರಾಜೀವRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-9/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/"
+            },
+            {
+              "number": 10,
+              "title": "ಅಧ್ಯಾಯ 10",
+              "source_label": "Chapter 10ಅಧ್ಯಾಯ 10ರುರುಡುಂಡುಭಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-10/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/"
+            },
+            {
+              "number": 11,
+              "title": "ಅಧ್ಯಾಯ 11",
+              "source_label": "Chapter 11ಅಧ್ಯಾಯ 11ಡುಂಡುಭಶಾಪಮೋಕ್ಷRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-11/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/"
+            },
+            {
+              "number": 12,
+              "title": "ಅಧ್ಯಾಯ 12",
+              "source_label": "Chapter 12ಅಧ್ಯಾಯ 12ಸರ್ಪಸತ್ರಪ್ರಸ್ತಾವನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-12/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/pauloma-parva-3/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಆಸ್ತೀಕ ಪರ್ವ",
+          "source_label": "5Astika Parvaಆಸ್ತೀಕ ಪರ್ವChapters 13–53 · 41 chapters · 1,025 shlokasಅಧ್ಯಾಯ 13–53 · 41 ಅಧ್ಯಾಯಗಳು · 1,025 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/astika-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 13,
+              "title": "ಅಧ್ಯಾಯ 13",
+              "source_label": "Chapter 13ಅಧ್ಯಾಯ 13ಜರತ್ಕಾರುತತ್ಪಿತೃಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-13/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 14,
+              "title": "ಅಧ್ಯಾಯ 14",
+              "source_label": "Chapter 14ಅಧ್ಯಾಯ 14ಸರ್ಪಾದೀನಾಮುತ್ಪನ್ನಃRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-14/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 15,
+              "title": "ಅಧ್ಯಾಯ 15",
+              "source_label": "Chapter 15ಅಧ್ಯಾಯ 15ಅಮೃತಮಂಥನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-15/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 16,
+              "title": "ಅಧ್ಯಾಯ 16",
+              "source_label": "Chapter 16ಅಧ್ಯಾಯ 16ಅಮೃತಮಂಥನ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-16/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 17,
+              "title": "ಅಧ್ಯಾಯ 17",
+              "source_label": "Chapter 17ಅಧ್ಯಾಯ 17ಅಮೃತಮಂಥನಸಮಾಪ್ತಿRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-17/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 18,
+              "title": "ಅಧ್ಯಾಯ 18",
+              "source_label": "Chapter 18ಅಧ್ಯಾಯ 18ಸುಪರ್ಣ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-18/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 19,
+              "title": "ಅಧ್ಯಾಯ 19",
+              "source_label": "Chapter 19ಅಧ್ಯಾಯ 19ಸುಪರ್ಣ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-19/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 20,
+              "title": "ಅಧ್ಯಾಯ 20",
+              "source_label": "Chapter 20ಅಧ್ಯಾಯ 20ಸುಪರ್ಣ-೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-20/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 21,
+              "title": "ಅಧ್ಯಾಯ 21",
+              "source_label": "Chapter 21ಅಧ್ಯಾಯ 21ಸುಪರ್ಣ-೪Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-21/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 22,
+              "title": "ಅಧ್ಯಾಯ 22",
+              "source_label": "Chapter 22ಅಧ್ಯಾಯ 22ಸುಪರ್ಣ-೫Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-22/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 23,
+              "title": "ಅಧ್ಯಾಯ 23",
+              "source_label": "Chapter 23ಅಧ್ಯಾಯ 23ಸುಪರ್ಣ-೬Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-23/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 24,
+              "title": "ಅಧ್ಯಾಯ 24",
+              "source_label": "Chapter 24ಅಧ್ಯಾಯ 24ಸುಪರ್ಣ-೭Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-24/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 25,
+              "title": "ಅಧ್ಯಾಯ 25",
+              "source_label": "Chapter 25ಅಧ್ಯಾಯ 25ಸುಪರ್ಣ-೮Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-25/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 26,
+              "title": "ಅಧ್ಯಾಯ 26",
+              "source_label": "Chapter 26ಅಧ್ಯಾಯ 26ಸುಪರ್ಣ-೯Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-26/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 27,
+              "title": "ಅಧ್ಯಾಯ 27",
+              "source_label": "Chapter 27ಅಧ್ಯಾಯ 27ಸುಪರ್ಣ-೧೦Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-27/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 28,
+              "title": "ಅಧ್ಯಾಯ 28",
+              "source_label": "Chapter 28ಅಧ್ಯಾಯ 28ಸುಪರ್ಣ-೧೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-28/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 29,
+              "title": "ಅಧ್ಯಾಯ 29",
+              "source_label": "Chapter 29ಅಧ್ಯಾಯ 29ಸುಪರ್ಣ-೧೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-29/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 30,
+              "title": "ಅಧ್ಯಾಯ 30",
+              "source_label": "Chapter 30ಅಧ್ಯಾಯ 30ಸುಪರ್ಣ-೧೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-30/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 31,
+              "title": "ಅಧ್ಯಾಯ 31",
+              "source_label": "Chapter 31ಅಧ್ಯಾಯ 31ಸರ್ಪನಾಮಕಥನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-31/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 32,
+              "title": "ಅಧ್ಯಾಯ 32",
+              "source_label": "Chapter 32ಅಧ್ಯಾಯ 32ಶೇಷವೃತ್ತಕಥನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-32/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 33,
+              "title": "ಅಧ್ಯಾಯ 33",
+              "source_label": "Chapter 33ಅಧ್ಯಾಯ 33ವಾಸುಕ್ಯಾದಿಮಂತ್ರಣRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-33/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 34,
+              "title": "ಅಧ್ಯಾಯ 34",
+              "source_label": "Chapter 34ಅಧ್ಯಾಯ 34ಏಲಾಪತ್ರವಾಕ್ಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-34/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 35,
+              "title": "ಅಧ್ಯಾಯ 35",
+              "source_label": "Chapter 35ಅಧ್ಯಾಯ 35ಜರತ್ಕಾರನ್ವೇಷಣRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-35/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 36,
+              "title": "ಅಧ್ಯಾಯ 36",
+              "source_label": "Chapter 36ಅಧ್ಯಾಯ 36ಪರಿಕ್ಷಿದುಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-36/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 37,
+              "title": "ಅಧ್ಯಾಯ 37",
+              "source_label": "Chapter 37ಅಧ್ಯಾಯ 37ಪರಿಕ್ಷಿತ್ ಶಾಪRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-37/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 38,
+              "title": "ಅಧ್ಯಾಯ 38",
+              "source_label": "Chapter 38ಅಧ್ಯಾಯ 38ಕಶ್ಯಪಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-38/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 39,
+              "title": "ಅಧ್ಯಾಯ 39",
+              "source_label": "Chapter 39ಅಧ್ಯಾಯ 39ತಕ್ಷಕದಂಶRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-39/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 40,
+              "title": "ಅಧ್ಯಾಯ 40",
+              "source_label": "Chapter 40ಅಧ್ಯಾಯ 40ಜನಮೇಜಯ ರಾಜ್ಯಾಭಿಷೇಕRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-40/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 41,
+              "title": "ಅಧ್ಯಾಯ 41",
+              "source_label": "Chapter 41ಅಧ್ಯಾಯ 41ಜರತ್ಕಾರುಪಿತೃದರ್ಶನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-41/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 42,
+              "title": "ಅಧ್ಯಾಯ 42",
+              "source_label": "Chapter 42ಅಧ್ಯಾಯ 42ವಾಸುಕಿಜರತ್ಕಾರುಸಮಾಗಮRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-42/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 43,
+              "title": "ಅಧ್ಯಾಯ 43",
+              "source_label": "Chapter 43ಅಧ್ಯಾಯ 43ಜರತ್ಕಾರುನಿರ್ಗಮRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-43/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 44,
+              "title": "ಅಧ್ಯಾಯ 44",
+              "source_label": "Chapter 44ಅಧ್ಯಾಯ 44ಆಸ್ತೀಕೋತ್ಪತ್ತಿಃ-1Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-44/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 45,
+              "title": "ಅಧ್ಯಾಯ 45",
+              "source_label": "Chapter 45ಅಧ್ಯಾಯ 45ಆಸ್ತೀಕೋತ್ಪತ್ತಿಃ-2Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-45/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 46,
+              "title": "ಅಧ್ಯಾಯ 46",
+              "source_label": "Chapter 46ಅಧ್ಯಾಯ 46ಪಾರಿಕ್ಷಿನ್ಮಂತ್ರಿಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-46/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 47,
+              "title": "ಅಧ್ಯಾಯ 47",
+              "source_label": "Chapter 47ಅಧ್ಯಾಯ 47ಸರ್ಪಸತ್ರೋಪಕ್ರಮRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-47/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 48,
+              "title": "ಅಧ್ಯಾಯ 48",
+              "source_label": "Chapter 48ಅಧ್ಯಾಯ 48ವಾಸುಕಿವಾಕ್ಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-48/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 49,
+              "title": "ಅಧ್ಯಾಯ 49",
+              "source_label": "Chapter 49ಅಧ್ಯಾಯ 49ಆಸ್ತೀಕಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-49/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 50,
+              "title": "ಅಧ್ಯಾಯ 50",
+              "source_label": "Chapter 50ಅಧ್ಯಾಯ 50ಆಸ್ತೀಕಕೃತರಾಜಸ್ತವRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-50/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 51,
+              "title": "ಅಧ್ಯಾಯ 51",
+              "source_label": "Chapter 51ಅಧ್ಯಾಯ 51ಆಸ್ತೀಕವರಪ್ರದಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-51/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 52,
+              "title": "ಅಧ್ಯಾಯ 52",
+              "source_label": "Chapter 52ಅಧ್ಯಾಯ 52ಸರ್ಪನಾಮಕಥನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-52/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            },
+            {
+              "number": 53,
+              "title": "ಅಧ್ಯಾಯ 53",
+              "source_label": "Chapter 53ಅಧ್ಯಾಯ 53ಕಥಾನುಬಂಧRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-53/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/astika-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಆದಿವಂಶಾವತರಣ ಪರ್ವ",
+          "source_label": "6Adivamshavatarana Parvaಆದಿವಂಶಾವತರಣ ಪರ್ವChapters 54–61 · 8 chapters · 482 shlokasಅಧ್ಯಾಯ 54–61 · 8 ಅಧ್ಯಾಯಗಳು · 482 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/adivamshavatarana-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 54,
+              "title": "ಅಧ್ಯಾಯ 54",
+              "source_label": "Chapter 54ಅಧ್ಯಾಯ 54ಕಥಾನುಬಂಧRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-54/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/adivamshavatarana-parva/"
+            },
+            {
+              "number": 55,
+              "title": "ಅಧ್ಯಾಯ 55",
+              "source_label": "Chapter 55ಅಧ್ಯಾಯ 55ಭಾರತಸೂತ್ರRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-55/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/adivamshavatarana-parva/"
+            },
+            {
+              "number": 56,
+              "title": "ಅಧ್ಯಾಯ 56",
+              "source_label": "Chapter 56ಅಧ್ಯಾಯ 56ಮಹಾಭಾರತಪ್ರಶಂಸಾRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-56/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/adivamshavatarana-parva/"
+            },
+            {
+              "number": 57,
+              "title": "ಅಧ್ಯಾಯ 57",
+              "source_label": "Chapter 57ಅಧ್ಯಾಯ 57ವ್ಯಾಸಾದ್ಯುತ್ಪತ್ತಿಃRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-57/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/adivamshavatarana-parva/"
+            },
+            {
+              "number": 58,
+              "title": "ಅಧ್ಯಾಯ 58",
+              "source_label": "Chapter 58ಅಧ್ಯಾಯ 58ಅಂಶಾವತರಣRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-58/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/adivamshavatarana-parva/"
+            },
+            {
+              "number": 59,
+              "title": "ಅಧ್ಯಾಯ 59",
+              "source_label": "Chapter 59ಅಧ್ಯಾಯ 59ಆದಿತ್ಯಾದಿವಂಶಕಥನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-59/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/adivamshavatarana-parva/"
+            },
+            {
+              "number": 60,
+              "title": "ಅಧ್ಯಾಯ 60",
+              "source_label": "Chapter 60ಅಧ್ಯಾಯ 60ಆದಿತ್ಯಾದಿವಂಶಕಥನ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-60/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/adivamshavatarana-parva/"
+            },
+            {
+              "number": 61,
+              "title": "ಅಧ್ಯಾಯ 61",
+              "source_label": "Chapter 61ಅಧ್ಯಾಯ 61ಅಂಶಾವತರಣಸಮಾಪ್ತಿRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-61/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/adivamshavatarana-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಸಂಭವ ಪರ್ವ",
+          "source_label": "7Sambhava Parvaಸಂಭವ ಪರ್ವChapters 62–123 · 62 chapters · 2,169 shlokasಅಧ್ಯಾಯ 62–123 · 62 ಅಧ್ಯಾಯಗಳು · 2,169 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 62,
+              "title": "ಅಧ್ಯಾಯ 62",
+              "source_label": "Chapter 62ಅಧ್ಯಾಯ 62ಶಕುಂತಲೋಽಪಾಖ್ಯಾನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-62/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 63,
+              "title": "ಅಧ್ಯಾಯ 63",
+              "source_label": "Chapter 63ಅಧ್ಯಾಯ 63ಶಕುಂತಲೋಽಪಾಖ್ಯಾನ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-63/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 64,
+              "title": "ಅಧ್ಯಾಯ 64",
+              "source_label": "Chapter 64ಅಧ್ಯಾಯ 64ಶಕುಂತಲೋಽಪಾಖ್ಯಾನ-೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-64/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 65,
+              "title": "ಅಧ್ಯಾಯ 65",
+              "source_label": "Chapter 65ಅಧ್ಯಾಯ 65ಶಕುಂತಲೋಽಪಾಖ್ಯಾನ-೪Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-65/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 66,
+              "title": "ಅಧ್ಯಾಯ 66",
+              "source_label": "Chapter 66ಅಧ್ಯಾಯ 66ಶಕುಂತಲೋಽಪಾಖ್ಯಾನ-೫Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-66/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 67,
+              "title": "ಅಧ್ಯಾಯ 67",
+              "source_label": "Chapter 67ಅಧ್ಯಾಯ 67ಶಕುಂತಲೋಽಪಾಖ್ಯಾನ-೬Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-67/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 68,
+              "title": "ಅಧ್ಯಾಯ 68",
+              "source_label": "Chapter 68ಅಧ್ಯಾಯ 68ಶಕುಂತಲೋಽಪಾಖ್ಯಾನ-೭Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-68/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 69,
+              "title": "ಅಧ್ಯಾಯ 69",
+              "source_label": "Chapter 69ಅಧ್ಯಾಯ 69ಶಕುಂತಲೋಽಪಾಖ್ಯಾನ-೮Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-69/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 70,
+              "title": "ಅಧ್ಯಾಯ 70",
+              "source_label": "Chapter 70ಅಧ್ಯಾಯ 70ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-70/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 72,
+              "title": "ಅಧ್ಯಾಯ 72",
+              "source_label": "Chapter 71ಅಧ್ಯಾಯ 71ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-72/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 73,
+              "title": "ಅಧ್ಯಾಯ 73",
+              "source_label": "Chapter 73ಅಧ್ಯಾಯ 73ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೪Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-73/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 74,
+              "title": "ಅಧ್ಯಾಯ 74",
+              "source_label": "Chapter 74ಅಧ್ಯಾಯ 74ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೫Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-74/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 75,
+              "title": "ಅಧ್ಯಾಯ 75",
+              "source_label": "Chapter 75ಅಧ್ಯಾಯ 75ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೬Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-75/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 76,
+              "title": "ಅಧ್ಯಾಯ 76",
+              "source_label": "Chapter 76ಅಧ್ಯಾಯ 76ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೭Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-76/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 77,
+              "title": "ಅಧ್ಯಾಯ 77",
+              "source_label": "Chapter 77ಅಧ್ಯಾಯ 77ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೮Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-77/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 78,
+              "title": "ಅಧ್ಯಾಯ 78",
+              "source_label": "Chapter 78ಅಧ್ಯಾಯ 78ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೯Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-78/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 79,
+              "title": "ಅಧ್ಯಾಯ 79",
+              "source_label": "Chapter 79ಅಧ್ಯಾಯ 79ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೦Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-79/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 80,
+              "title": "ಅಧ್ಯಾಯ 80",
+              "source_label": "Chapter 80ಅಧ್ಯಾಯ 80ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-80/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 81,
+              "title": "ಅಧ್ಯಾಯ 81",
+              "source_label": "Chapter 81ಅಧ್ಯಾಯ 81ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-81/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 82,
+              "title": "ಅಧ್ಯಾಯ 82",
+              "source_label": "Chapter 82ಅಧ್ಯಾಯ 82ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-82/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 83,
+              "title": "ಅಧ್ಯಾಯ 83",
+              "source_label": "Chapter 83ಅಧ್ಯಾಯ 83ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೪Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-83/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 84,
+              "title": "ಅಧ್ಯಾಯ 84",
+              "source_label": "Chapter 84ಅಧ್ಯಾಯ 84ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೫Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-84/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 85,
+              "title": "ಅಧ್ಯಾಯ 85",
+              "source_label": "Chapter 85ಅಧ್ಯಾಯ 85ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೬Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-85/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 86,
+              "title": "ಅಧ್ಯಾಯ 86",
+              "source_label": "Chapter 86ಅಧ್ಯಾಯ 86ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೭Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-86/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 87,
+              "title": "ಅಧ್ಯಾಯ 87",
+              "source_label": "Chapter 87ಅಧ್ಯಾಯ 87ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೮Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-87/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 88,
+              "title": "ಅಧ್ಯಾಯ 88",
+              "source_label": "Chapter 88ಅಧ್ಯಾಯ 88ಯಯಾತ್ಯುಪಾಖ್ಯಾನ-೧೯Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-88/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 89,
+              "title": "ಅಧ್ಯಾಯ 89",
+              "source_label": "Chapter 89ಅಧ್ಯಾಯ 89ಪುರುವಂಶಾನುಕೀರ್ತನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-89/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 90,
+              "title": "ಅಧ್ಯಾಯ 90",
+              "source_label": "Chapter 90ಅಧ್ಯಾಯ 90ಪುರುವಂಶಾನುಕೀರ್ತನ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-90/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 91,
+              "title": "ಅಧ್ಯಾಯ 91",
+              "source_label": "Chapter 91ಅಧ್ಯಾಯ 91ಮಹಾಭಿಷೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-91/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 92,
+              "title": "ಅಧ್ಯಾಯ 92",
+              "source_label": "Chapter 92ಅಧ್ಯಾಯ 92ಶಾಂತನೂಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-92/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 93,
+              "title": "ಅಧ್ಯಾಯ 93",
+              "source_label": "Chapter 93ಅಧ್ಯಾಯ 93ಆಪವೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-93/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 94,
+              "title": "ಅಧ್ಯಾಯ 94",
+              "source_label": "Chapter 94ಅಧ್ಯಾಯ 94ಸತ್ಯವತೀಲಾಭೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-94/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 95,
+              "title": "ಅಧ್ಯಾಯ 95",
+              "source_label": "Chapter 95ಅಧ್ಯಾಯ 95ಚಿತ್ರಾಂಗದೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-95/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 96,
+              "title": "ಅಧ್ಯಾಯ 96",
+              "source_label": "Chapter 96ಅಧ್ಯಾಯ 96ವಿಚಿತ್ರವೀರ್ಯ ನಿಧನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-96/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 97,
+              "title": "ಅಧ್ಯಾಯ 97",
+              "source_label": "Chapter 97ಅಧ್ಯಾಯ 97ಭೀಷ್ಮಸತ್ಯವತೀ ಸಂವಾದ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-97/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 98,
+              "title": "ಅಧ್ಯಾಯ 98",
+              "source_label": "Chapter 98ಅಧ್ಯಾಯ 98ಭೀಷ್ಮಸತ್ಯವತೀ ಸಂವಾದ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-98/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 99,
+              "title": "ಅಧ್ಯಾಯ 99",
+              "source_label": "Chapter 99ಅಧ್ಯಾಯ 99ಸತ್ಯವತ್ಯುಪದೇಶRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-99/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 100,
+              "title": "ಅಧ್ಯಾಯ 100",
+              "source_label": "Chapter 100ಅಧ್ಯಾಯ 100ವಿಚಿತ್ರವೀರ್ಯಸುತೋಽತ್ಪತ್ತಿRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-100/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 101,
+              "title": "ಅಧ್ಯಾಯ 101",
+              "source_label": "Chapter 101ಅಧ್ಯಾಯ 101ಅಣಿಮಾಂಡವ್ಯೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-101/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 102,
+              "title": "ಅಧ್ಯಾಯ 102",
+              "source_label": "Chapter 102ಅಧ್ಯಾಯ 102ಪಾಂಡುರಾಜ್ಯಾಭಿಷೇಕRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-102/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 103,
+              "title": "ಅಧ್ಯಾಯ 103",
+              "source_label": "Chapter 103ಅಧ್ಯಾಯ 103ಧೃತರಾಷ್ಟ್ರ ವಿವಾಹRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-103/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 104,
+              "title": "ಅಧ್ಯಾಯ 104",
+              "source_label": "Chapter 104ಅಧ್ಯಾಯ 104ಕರ್ಣಸಂಭವRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-104/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 105,
+              "title": "ಅಧ್ಯಾಯ 105",
+              "source_label": "Chapter 105ಅಧ್ಯಾಯ 105ಪಾಂಡುದಿಗ್ವಿಜಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-105/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 106,
+              "title": "ಅಧ್ಯಾಯ 106",
+              "source_label": "Chapter 106ಅಧ್ಯಾಯ 106ವಿದುರಪರಿಣಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-106/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 107,
+              "title": "ಅಧ್ಯಾಯ 107",
+              "source_label": "Chapter 107ಅಧ್ಯಾಯ 107ಗಂಧಾರೀಪುತ್ರೋತ್ಪತ್ತಿಃRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-107/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 108,
+              "title": "ಅಧ್ಯಾಯ 108",
+              "source_label": "Chapter 108ಅಧ್ಯಾಯ 108ಧೃತರಾಷ್ಟ್ರಪುತ್ರನಾಮ ಕಥನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-108/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 109,
+              "title": "ಅಧ್ಯಾಯ 109",
+              "source_label": "Chapter 109ಅಧ್ಯಾಯ 109ಪಾಂಡುಮೃಗಶಾಪRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-109/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 110,
+              "title": "ಅಧ್ಯಾಯ 110",
+              "source_label": "Chapter 110ಅಧ್ಯಾಯ 110ಪಾಂಡುಚರಿತRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-110/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 111,
+              "title": "ಅಧ್ಯಾಯ 111",
+              "source_label": "Chapter 111ಅಧ್ಯಾಯ 111ಪಾಂಡುಪೃಥಾಸಂವಾದಃRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-111/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 112,
+              "title": "ಅಧ್ಯಾಯ 112",
+              "source_label": "Chapter 112ಅಧ್ಯಾಯ 112ವ್ಯುಷಿತೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-112/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 113,
+              "title": "ಅಧ್ಯಾಯ 113",
+              "source_label": "Chapter 113ಅಧ್ಯಾಯ 113ಕುಂತೀಪುತ್ರೋತ್ಪನ್ಯನುಜ್ಞಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-113/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 114,
+              "title": "ಅಧ್ಯಾಯ 114",
+              "source_label": "Chapter 114ಅಧ್ಯಾಯ 114ಪಾಂಡವೋತ್ಪತ್ತಿಃ -೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-114/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 115,
+              "title": "ಅಧ್ಯಾಯ 115",
+              "source_label": "Chapter 115ಅಧ್ಯಾಯ 115ಪಾಂಡವೋತ್ಪತ್ತಿಃ -೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-115/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 116,
+              "title": "ಅಧ್ಯಾಯ 116",
+              "source_label": "Chapter 116ಅಧ್ಯಾಯ 116ಪಾಂಡುನಿಧನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-116/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 117,
+              "title": "ಅಧ್ಯಾಯ 117",
+              "source_label": "Chapter 117ಅಧ್ಯಾಯ 117ಋಷಿಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-117/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 118,
+              "title": "ಅಧ್ಯಾಯ 118",
+              "source_label": "Chapter 118ಅಧ್ಯಾಯ 118ಪಾಂಡುದಾಹRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-118/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 119,
+              "title": "ಅಧ್ಯಾಯ 119",
+              "source_label": "Chapter 119ಅಧ್ಯಾಯ 119ಭೀಮಸೇನರಸಪಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-119/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 120,
+              "title": "ಅಧ್ಯಾಯ 120",
+              "source_label": "Chapter 120ಅಧ್ಯಾಯ 120ಕೃಪಾಚಾರ್ಯಜನ್ಮRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-120/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 121,
+              "title": "ಅಧ್ಯಾಯ 121",
+              "source_label": "Chapter 121ಅಧ್ಯಾಯ 121ದ್ರೋಣಸ್ಯಭಾರ್ಗವಾದಸ್ತ್ರಪ್ರಾಪ್ತಿಃRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-121/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 122,
+              "title": "ಅಧ್ಯಾಯ 122",
+              "source_label": "Chapter 122ಅಧ್ಯಾಯ 122ಭೀಷ್ಮದ್ರೋಣಸಮಾಗಮRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-122/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            },
+            {
+              "number": 123,
+              "title": "ಅಧ್ಯಾಯ 123",
+              "source_label": "Chapter 123ಅಧ್ಯಾಯ 123ದ್ರೋಣಶಿಷ್ಯಪರೀಕ್ಷಾRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-123/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/sambhava-parva-2/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಜತುಗೃಹದಾಹ ಪರ್ವ",
+          "source_label": "8Jatugrihadaha Parvaಜತುಗೃಹದಾಹ ಪರ್ವChapters 124–138 · 15 chapters · 373 shlokasಅಧ್ಯಾಯ 124–138 · 15 ಅಧ್ಯಾಯಗಳು · 373 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 124,
+              "title": "ಅಧ್ಯಾಯ 124",
+              "source_label": "Chapter 124ಅಧ್ಯಾಯ 124ಅಸ್ತ್ರದರ್ಶನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-124/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 125,
+              "title": "ಅಧ್ಯಾಯ 125",
+              "source_label": "Chapter 125ಅಧ್ಯಾಯ 125ಅಸ್ತ್ರದರ್ಶನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-125/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 126,
+              "title": "ಅಧ್ಯಾಯ 126",
+              "source_label": "Chapter 126ಅಧ್ಯಾಯ 126ಕರ್ಣಾಭಿಷೇಕRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-126/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 127,
+              "title": "ಅಧ್ಯಾಯ 127",
+              "source_label": "Chapter 127ಅಧ್ಯಾಯ 127ಅಸ್ತ್ರದರ್ಶನ-೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-127/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 128,
+              "title": "ಅಧ್ಯಾಯ 128",
+              "source_label": "Chapter 128ಅಧ್ಯಾಯ 128ದ್ರುಪದಶಾಸನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-128/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },            {
+              "number": 129,
+              "title": "ಅಧ್ಯಾಯ 129",
+              "source_label": "Chapter 129ಅಧ್ಯಾಯ 129ದುರ್ಯೋಧನನ ಈರ್ಷ್ಯೆRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-129/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 130,
+              "title": "ಅಧ್ಯಾಯ 130",
+              "source_label": "Chapter 130ಅಧ್ಯಾಯ 130ದುರ್ಯೋಧನ ಪರಾಮರ್ಷRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-130/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 131,
+              "title": "ಅಧ್ಯಾಯ 131",
+              "source_label": "Chapter 131ಅಧ್ಯಾಯ 131ವಾರಣಾವತಯಾತ್ರಾRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-131/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 132,
+              "title": "ಅಧ್ಯಾಯ 132",
+              "source_label": "Chapter 132ಅಧ್ಯಾಯ 132ಪುರೋಚನೋಪದೇಶRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-132/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 133,
+              "title": "ಅಧ್ಯಾಯ 133",
+              "source_label": "Chapter 133ಅಧ್ಯಾಯ 133ವಾರಣಾವತಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-133/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 134,
+              "title": "ಅಧ್ಯಾಯ 134",
+              "source_label": "Chapter 134ಅಧ್ಯಾಯ 134ಭೀಮಸೇನಯುಧಿಷ್ಠಿರಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-134/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 135,
+              "title": "ಅಧ್ಯಾಯ 135",
+              "source_label": "Chapter 135ಅಧ್ಯಾಯ 135ಜತುಗೃಹವಾಸRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-135/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 136,
+              "title": "ಅಧ್ಯಾಯ 136",
+              "source_label": "Chapter 136ಅಧ್ಯಾಯ 136ಜತುಗೃಹದಾಹRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-136/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 137,
+              "title": "ಅಧ್ಯಾಯ 137",
+              "source_label": "Chapter 137ಅಧ್ಯಾಯ 137ಪಾಂಡವವನಪ್ರವೇಶRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-137/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            },
+            {
+              "number": 138,
+              "title": "ಅಧ್ಯಾಯ 138",
+              "source_label": "Chapter 138ಅಧ್ಯಾಯ 138ಭೀಮಜಲಾಹರಣRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-138/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/jatugrihadaha-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಹಿಡಿಂಬವಧ ಪರ್ವ",
+          "source_label": "9Hidimbavadha Parvaಹಿಡಿಂಬವಧ ಪರ್ವChapters 139–144 · 6 chapters · 169 shlokasಅಧ್ಯಾಯ 139–144 · 6 ಅಧ್ಯಾಯಗಳು · 169 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/hidimbavadha-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 139,
+              "title": "ಅಧ್ಯಾಯ 139",
+              "source_label": "Chapter 139ಅಧ್ಯಾಯ 139ಭೀಮಹಿಡಿಂಬಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-139/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/hidimbavadha-parva/"
+            },
+            {
+              "number": 140,
+              "title": "ಅಧ್ಯಾಯ 140",
+              "source_label": "Chapter 140ಅಧ್ಯಾಯ 140ಹಿಡಿಂಬಯುದ್ಧ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-140/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/hidimbavadha-parva/"
+            },
+            {
+              "number": 141,
+              "title": "ಅಧ್ಯಾಯ 141",
+              "source_label": "Chapter 141ಅಧ್ಯಾಯ 141ಹಿಡಿಂಬಯುದ್ಧ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-141/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/hidimbavadha-parva/"
+            },
+            {
+              "number": 142,
+              "title": "ಅಧ್ಯಾಯ 142",
+              "source_label": "Chapter 142ಅಧ್ಯಾಯ 142ಹಿಡಿಂಬವಧRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-142/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/hidimbavadha-parva/"
+            },
+            {
+              "number": 143,
+              "title": "ಅಧ್ಯಾಯ 143",
+              "source_label": "Chapter 143ಅಧ್ಯಾಯ 143ಘಟೋತ್ಕಚೋತ್ಪತ್ತಿಃRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-143/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/hidimbavadha-parva/"
+            },
+            {
+              "number": 144,
+              "title": "ಅಧ್ಯಾಯ 144",
+              "source_label": "Chapter 144ಅಧ್ಯಾಯ 144ವ್ಯಾಸದರ್ಶನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-144/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/hidimbavadha-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಬಕವಧ ಪರ್ವ",
+          "source_label": "10Bakavadha Parvaಬಕವಧ ಪರ್ವChapters 145–152 · 8 chapters · 206 shlokasಅಧ್ಯಾಯ 145–152 · 8 ಅಧ್ಯಾಯಗಳು · 206 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/bakavadha-parva-2/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 145,
+              "title": "ಅಧ್ಯಾಯ 145",
+              "source_label": "Chapter 145ಅಧ್ಯಾಯ 145೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-145/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/bakavadha-parva-2/"
+            },
+            {
+              "number": 146,
+              "title": "ಅಧ್ಯಾಯ 146",
+              "source_label": "Chapter 146ಅಧ್ಯಾಯ 146೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-146/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/bakavadha-parva-2/"
+            },
+            {
+              "number": 147,
+              "title": "ಅಧ್ಯಾಯ 147",
+              "source_label": "Chapter 147ಅಧ್ಯಾಯ 147೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-147/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/bakavadha-parva-2/"
+            },
+            {
+              "number": 148,
+              "title": "ಅಧ್ಯಾಯ 148",
+              "source_label": "Chapter 148ಅಧ್ಯಾಯ 148೪Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-148/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/bakavadha-parva-2/"
+            },
+            {
+              "number": 149,
+              "title": "ಅಧ್ಯಾಯ 149",
+              "source_label": "Chapter 149ಅಧ್ಯಾಯ 149೫Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-149/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/bakavadha-parva-2/"
+            },
+            {
+              "number": 150,
+              "title": "ಅಧ್ಯಾಯ 150",
+              "source_label": "Chapter 150ಅಧ್ಯಾಯ 150೬Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-150/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/bakavadha-parva-2/"
+            },
+            {
+              "number": 151,
+              "title": "ಅಧ್ಯಾಯ 151",
+              "source_label": "Chapter 151ಅಧ್ಯಾಯ 151೭Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-151/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/bakavadha-parva-2/"
+            },
+            {
+              "number": 152,
+              "title": "ಅಧ್ಯಾಯ 152",
+              "source_label": "Chapter 152ಅಧ್ಯಾಯ 152೮Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-152/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/bakavadha-parva-2/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಚೈತ್ರರಥ ಪರ್ವ",
+          "source_label": "11Chaitraratha Parvaಚೈತ್ರರಥ ಪರ್ವChapters 153–173 · 21 chapters · 557 shlokasಅಧ್ಯಾಯ 153–173 · 21 ಅಧ್ಯಾಯಗಳು · 557 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 153,
+              "title": "ಅಧ್ಯಾಯ 153",
+              "source_label": "Chapter 153ಅಧ್ಯಾಯ 153ದ್ರೌಪದೀಸಂಭವ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-153/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 155,
+              "title": "ಅಧ್ಯಾಯ 155",
+              "source_label": "Chapter 155ಅಧ್ಯಾಯ 155ದ್ರೌಪದೀಸಂಭವ-೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-155/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 156,
+              "title": "ಅಧ್ಯಾಯ 156",
+              "source_label": "Chapter 156ಅಧ್ಯಾಯ 156ಪಾಂಚಾಲದೇಶಯಾತ್ರಾRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-156/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 157,
+              "title": "ಅಧ್ಯಾಯ 157",
+              "source_label": "Chapter 157ಅಧ್ಯಾಯ 157ದ್ರೌಪದೀಜನ್ಮಾಂತರಕಥನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-157/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 158,
+              "title": "ಅಧ್ಯಾಯ 158",
+              "source_label": "Chapter 158ಅಧ್ಯಾಯ 158ಗಂಧರ್ವಪರಾಭವ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-158/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 159,
+              "title": "ಅಧ್ಯಾಯ 159",
+              "source_label": "Chapter 159ಅಧ್ಯಾಯ 159ಗಂಧರ್ವಪರಾಭವ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-159/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 160,
+              "title": "ಅಧ್ಯಾಯ 160",
+              "source_label": "Chapter 160ಅಧ್ಯಾಯ 160ತಪತ್ಯುಪಾಖ್ಯಾನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-160/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 161,
+              "title": "ಅಧ್ಯಾಯ 161",
+              "source_label": "Chapter 161ಅಧ್ಯಾಯ 161ತಪತ್ಯುಪಾಖ್ಯಾನ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-161/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 162,
+              "title": "ಅಧ್ಯಾಯ 162",
+              "source_label": "Chapter 162ಅಧ್ಯಾಯ 162ತಪತ್ಯುಪಾಖ್ಯಾನ-೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-162/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 163,
+              "title": "ಅಧ್ಯಾಯ 163",
+              "source_label": "Chapter 163ಅಧ್ಯಾಯ 163ತಪತ್ಯುಪಾಖ್ಯಾನಸಮಾಪ್ತಿRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-163/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 164,
+              "title": "ಅಧ್ಯಾಯ 164",
+              "source_label": "Chapter 164ಅಧ್ಯಾಯ 164ಪುರೋಹಿತಕರಣಕಥನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-164/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 165,
+              "title": "ಅಧ್ಯಾಯ 165",
+              "source_label": "Chapter 165ಅಧ್ಯಾಯ 165ವಿಶ್ವಾಮಿತ್ರಪರಾಭವRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-165/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 166,
+              "title": "ಅಧ್ಯಾಯ 166",
+              "source_label": "Chapter 166ಅಧ್ಯಾಯ 166ವಸಿಷ್ಠಶೋಕ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-166/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 167,
+              "title": "ಅಧ್ಯಾಯ 167",
+              "source_label": "Chapter 167ಅಧ್ಯಾಯ 167ವಸಿಷ್ಠಶೋಕ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-167/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 168,
+              "title": "ಅಧ್ಯಾಯ 168",
+              "source_label": "Chapter 168ಅಧ್ಯಾಯ 168ಸೌದಾಮಸುತೋತ್ಪತ್ತಿಃRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-168/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 169,
+              "title": "ಅಧ್ಯಾಯ 169",
+              "source_label": "Chapter 169ಅಧ್ಯಾಯ 169ಔರ್ವೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-169/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 170,
+              "title": "ಅಧ್ಯಾಯ 170",
+              "source_label": "Chapter 170ಅಧ್ಯಾಯ 170ಔರ್ವವಾರಣRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-170/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 171,
+              "title": "ಅಧ್ಯಾಯ 171",
+              "source_label": "Chapter 171ಅಧ್ಯಾಯ 171ಔರ್ವೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-171/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 172,
+              "title": "ಅಧ್ಯಾಯ 172",
+              "source_label": "Chapter 172ಅಧ್ಯಾಯ 172ಔರ್ವೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-172/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            },
+            {
+              "number": 173,
+              "title": "ಅಧ್ಯಾಯ 173",
+              "source_label": "Chapter 173ಅಧ್ಯಾಯ 173ವಸಿಷ್ಠೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-173/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/chaitraratha-parva-2/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಸ್ವಯಂವರ ಪರ್ವ",
+          "source_label": "12Svayamvara Parvaಸ್ವಯಂವರ ಪರ್ವChapters 174–189 · 16 chapters · 381 shlokasಅಧ್ಯಾಯ 174–189 · 16 ಅಧ್ಯಾಯಗಳು · 381 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 174,
+              "title": "ಅಧ್ಯಾಯ 174",
+              "source_label": "Chapter 174ಅಧ್ಯಾಯ 174ಧೌಮ್ಯಪುರೋಹಿತಕರಣRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-174/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 175,
+              "title": "ಅಧ್ಯಾಯ 175",
+              "source_label": "Chapter 175ಅಧ್ಯಾಯ 175ಪಾಂಡವಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-175/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 176,
+              "title": "ಅಧ್ಯಾಯ 176",
+              "source_label": "Chapter 176ಅಧ್ಯಾಯ 176ಧೃಷ್ಟದ್ಯುಮ್ನವಾಕ್ಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-176/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 177,
+              "title": "ಅಧ್ಯಾಯ 177",
+              "source_label": "Chapter 177ಅಧ್ಯಾಯ 177ರಾಜನಾಮಕೀರ್ತನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-177/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 178,
+              "title": "ಅಧ್ಯಾಯ 178",
+              "source_label": "Chapter 178ಅಧ್ಯಾಯ 178ರಾಜಪರಾಙ್ಮುಖೀಭವನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-178/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 179,
+              "title": "ಅಧ್ಯಾಯ 179",
+              "source_label": "Chapter 179ಅಧ್ಯಾಯ 179ಲಕ್ಷ್ಯಛೇದನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-179/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 180,
+              "title": "ಅಧ್ಯಾಯ 180",
+              "source_label": "Chapter 180ಅಧ್ಯಾಯ 180ಕೃಷ್ಣವಾಕ್ಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-180/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 181,
+              "title": "ಅಧ್ಯಾಯ 181",
+              "source_label": "Chapter 181ಅಧ್ಯಾಯ 181ಪಾಂಡವಪ್ರತ್ಯಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-181/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 182,
+              "title": "ಅಧ್ಯಾಯ 182",
+              "source_label": "Chapter 182ಅಧ್ಯಾಯ 182ಪಾಂಡವಪ್ರತ್ಯಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-182/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 183,
+              "title": "ಅಧ್ಯಾಯ 183",
+              "source_label": "Chapter 183ಅಧ್ಯಾಯ 183ರಾಮಕೃಷ್ಣಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-183/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 184,
+              "title": "ಅಧ್ಯಾಯ 184",
+              "source_label": "Chapter 184ಅಧ್ಯಾಯ 184ಧೃಷ್ಟದ್ಯುಮ್ನಪ್ರತ್ಯಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-184/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 185,
+              "title": "ಅಧ್ಯಾಯ 185",
+              "source_label": "Chapter 185ಅಧ್ಯಾಯ 185ಪುರೋಹಿತಯುಧಿಷ್ಠಿರಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-185/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 186,
+              "title": "ಅಧ್ಯಾಯ 186",
+              "source_label": "Chapter 186ಅಧ್ಯಾಯ 186ಯುಧಿಷ್ಠಿರಾದಿಪರೀಕ್ಷಣRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-186/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 187,
+              "title": "ಅಧ್ಯಾಯ 187",
+              "source_label": "Chapter 187ಅಧ್ಯಾಯ 187ದ್ವೈಪಾಯನಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-187/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 188,
+              "title": "ಅಧ್ಯಾಯ 188",
+              "source_label": "Chapter 188ಅಧ್ಯಾಯ 188ವ್ಯಾಸವಾಕ್ಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-188/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            },
+            {
+              "number": 189,
+              "title": "ಅಧ್ಯಾಯ 189",
+              "source_label": "Chapter 189ಅಧ್ಯಾಯ 189ಪಂಚೇಂದ್ರೋಪಾಖ್ಯಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-189/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/svayamvara-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ವೈವಾಹಿಕ ಪರ್ವ",
+          "source_label": "13Vaivahika Parvaವೈವಾಹಿಕ ಪರ್ವChapters 190–191 · 2 chapters · 37 shlokasಅಧ್ಯಾಯ 190–191 · 2 ಅಧ್ಯಾಯಗಳು · 37 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/vaivahika-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 190,
+              "title": "ಅಧ್ಯಾಯ 190",
+              "source_label": "Chapter 190ಅಧ್ಯಾಯ 190ದ್ರೌಪದೀವಿವಾಹ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-190/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/vaivahika-parva/"
+            },
+            {
+              "number": 191,
+              "title": "ಅಧ್ಯಾಯ 191",
+              "source_label": "Chapter 191ಅಧ್ಯಾಯ 191ದ್ರೌಪದೀವಿವಾಹ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-191/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/vaivahika-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ವಿದುರಾಗಮನ ಪರ್ವ",
+          "source_label": "14Viduragamana Parvaವಿದುರಾಗಮನ ಪರ್ವChapters 192–198 · 7 chapters · 174 shlokasಅಧ್ಯಾಯ 192–198 · 7 ಅಧ್ಯಾಯಗಳು · 174 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/viduragamana-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 192,
+              "title": "ಅಧ್ಯಾಯ 192",
+              "source_label": "Chapter 192ಅಧ್ಯಾಯ 192ದುರ್ಯೋಧನವಾಕ್ಯ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-192/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/viduragamana-parva/"
+            },
+            {
+              "number": 193,
+              "title": "ಅಧ್ಯಾಯ 193",
+              "source_label": "Chapter 193ಅಧ್ಯಾಯ 193ಕರ್ಣವಾಕ್ಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-193/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/viduragamana-parva/"
+            },
+            {
+              "number": 194,
+              "title": "ಅಧ್ಯಾಯ 194",
+              "source_label": "Chapter 194ಅಧ್ಯಾಯ 194ಧೃತರಾಷ್ಟ್ರಮಂತ್ರಣRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-194/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/viduragamana-parva/"
+            },
+            {
+              "number": 195,
+              "title": "ಅಧ್ಯಾಯ 195",
+              "source_label": "Chapter 195ಅಧ್ಯಾಯ 195ಭೀಷ್ಮವಾಕ್ಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-195/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/viduragamana-parva/"
+            },
+            {
+              "number": 196,
+              "title": "ಅಧ್ಯಾಯ 196",
+              "source_label": "Chapter 196ಅಧ್ಯಾಯ 196ದ್ರೋಣವಾಕ್ಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-196/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/viduragamana-parva/"
+            },
+            {
+              "number": 197,
+              "title": "ಅಧ್ಯಾಯ 197",
+              "source_label": "Chapter 197ಅಧ್ಯಾಯ 197ವಿದುರವಾಕ್ಯRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-197/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/viduragamana-parva/"
+            },
+            {
+              "number": 198,
+              "title": "ಅಧ್ಯಾಯ 198",
+              "source_label": "Chapter 198ಅಧ್ಯಾಯ 198ವಿದುರದ್ರುಪದಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-198/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/viduragamana-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ರಾಜ್ಯಲಂಭ ಪರ್ವ",
+          "source_label": "15Rajyalambha Parvaರಾಜ್ಯಲಂಭ ಪರ್ವChapter 199 · 50 shlokasಅಧ್ಯಾಯ 199 · 50 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/rajyalambha-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 199,
+              "title": "ಅಧ್ಯಾಯ 199",
+              "source_label": "Chapter 199ಅಧ್ಯಾಯ 199ರಾಜ್ಯಲಂಭ ಪರ್ವRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-199/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/rajyalambha-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಅರ್ಜುನವನವಾಸ ಪರ್ವ",
+          "source_label": "16Arjunavanavasa Parvaಅರ್ಜುನವನವಾಸ ಪರ್ವChapters 200–210 · 11 chapters · 295 shlokasಅಧ್ಯಾಯ 200–210 · 11 ಅಧ್ಯಾಯಗಳು · 295 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 200,
+              "title": "ಅಧ್ಯಾಯ 200",
+              "source_label": "Chapter 200ಅಧ್ಯಾಯ 200ಯುಧಿಷ್ಠಿರನಾರದಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-200/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 201,
+              "title": "ಅಧ್ಯಾಯ 201",
+              "source_label": "Chapter 201ಅಧ್ಯಾಯ 201ಸುಂದೋಪಸುಂದೋಪಾಖ್ಯಾನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-201/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 202,
+              "title": "ಅಧ್ಯಾಯ 202",
+              "source_label": "Chapter 202ಅಧ್ಯಾಯ 202ಸುಂದೋಪಸುಂದೋಪಾಖ್ಯಾನ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-202/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 203,
+              "title": "ಅಧ್ಯಾಯ 203",
+              "source_label": "Chapter 203ಅಧ್ಯಾಯ 203ಸುಂದೋಪಸುಂದೋಪಾಖ್ಯಾನ-೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-203/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 204,
+              "title": "ಅಧ್ಯಾಯ 204",
+              "source_label": "Chapter 204ಅಧ್ಯಾಯ 204ಸುಂದೋಪಸುಂದೋಪಾಖ್ಯಾನ-೪Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-204/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 205,
+              "title": "ಅಧ್ಯಾಯ 205",
+              "source_label": "Chapter 205ಅಧ್ಯಾಯ 205ಅರ್ಜುನತೀರ್ಥಯಾತ್ರಾRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-205/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 206,
+              "title": "ಅಧ್ಯಾಯ 206",
+              "source_label": "Chapter 206ಅಧ್ಯಾಯ 206ಉಲೂಪಿಸಂಗಮRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-206/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 207,
+              "title": "ಅಧ್ಯಾಯ 207",
+              "source_label": "Chapter 207ಅಧ್ಯಾಯ 207ಚಿತ್ರಾಂಗದಸಂಗಮRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-207/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 208,
+              "title": "ಅಧ್ಯಾಯ 208",
+              "source_label": "Chapter 208ಅಧ್ಯಾಯ 208ತೀರ್ಥಗ್ರಾಹವಿಮೋಚನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-208/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 209,
+              "title": "ಅಧ್ಯಾಯ 209",
+              "source_label": "Chapter 209ಅಧ್ಯಾಯ 209ತೀರ್ಥಗ್ರಾಹವಿಮೋಚನ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-209/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            },
+            {
+              "number": 210,
+              "title": "ಅಧ್ಯಾಯ 210",
+              "source_label": "Chapter 210ಅಧ್ಯಾಯ 210ಅರ್ಜುನದ್ವಾರಕಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-210/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/arjunavanavasa-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಸುಭದ್ರಾಹರಣ ಪರ್ವ",
+          "source_label": "17Subhadraharana Parvaಸುಭದ್ರಾಹರಣ ಪರ್ವChapters 211–212 · 2 chapters · 57 shlokasಅಧ್ಯಾಯ 211–212 · 2 ಅಧ್ಯಾಯಗಳು · 57 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/subhadraharana-parva-2/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 211,
+              "title": "ಅಧ್ಯಾಯ 211",
+              "source_label": "Chapter 211ಅಧ್ಯಾಯ 211ಯುಧಿಷ್ಠಿರಾನುಜ್ಞಾRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-211/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/subhadraharana-parva-2/"
+            },
+            {
+              "number": 212,
+              "title": "ಅಧ್ಯಾಯ 212",
+              "source_label": "Chapter 212ಅಧ್ಯಾಯ 212ಬಲದೇವಕ್ರೋಧRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-212/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/subhadraharana-parva-2/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಹರಣಹಾರಿಕ ಪರ್ವ",
+          "source_label": "18Haranaharika Parvaಹರಣಹಾರಿಕ ಪರ್ವChapter 213 · 82 shlokasಅಧ್ಯಾಯ 213 · 82 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/haranaharika-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 213,
+              "title": "ಅಧ್ಯಾಯ 213",
+              "source_label": "Chapter 213ಅಧ್ಯಾಯ 213ಹರಣಹಾರಿಕ ಪರ್ವRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-213/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/haranaharika-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        },
+        {
+          "title": "ಖಾಂಡವದಾಹ ಪರ್ವ",
+          "source_label": "19Khandavadaha Parvaಖಾಂಡವದಾಹ ಪರ್ವChapters 214–225 · 12 chapters · 344 shlokasಅಧ್ಯಾಯ 214–225 · 12 ಅಧ್ಯಾಯಗಳು · 344 ಶ್ಲೋಕಗಳು",
+          "url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/",
+          "indexed": true,
+          "chapters": [
+            {
+              "number": 214,
+              "title": "ಅಧ್ಯಾಯ 214",
+              "source_label": "Chapter 214ಅಧ್ಯಾಯ 214ಬ್ರಾಹ್ಮಣರೂಪ್ಯನಲಾಗಮನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-214/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 215,
+              "title": "ಅಧ್ಯಾಯ 215",
+              "source_label": "Chapter 215ಅಧ್ಯಾಯ 215ಅರ್ಜುನಾಗ್ನಿಸಂವಾದRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-215/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 216,
+              "title": "ಅಧ್ಯಾಯ 216",
+              "source_label": "Chapter 216ಅಧ್ಯಾಯ 216ಗಾಂಡೀವಾದಿದಾನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-216/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 217,
+              "title": "ಅಧ್ಯಾಯ 217",
+              "source_label": "Chapter 217ಅಧ್ಯಾಯ 217ಇಂದ್ರಕ್ರೋಧRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-217/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 218,
+              "title": "ಅಧ್ಯಾಯ 218",
+              "source_label": "Chapter 218ಅಧ್ಯಾಯ 218ದೇವಕೃಷ್ಣಾರ್ಜುನಯುದ್ಧRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-218/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 219,
+              "title": "ಅಧ್ಯಾಯ 219",
+              "source_label": "Chapter 219ಅಧ್ಯಾಯ 219ಮಯದರ್ಶನRead →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-219/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 220,
+              "title": "ಅಧ್ಯಾಯ 220",
+              "source_label": "Chapter 220ಅಧ್ಯಾಯ 220ಶಾಂಗೃಕೋಪಾಖ್ಯಾನ-೧Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-220/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 221,
+              "title": "ಅಧ್ಯಾಯ 221",
+              "source_label": "Chapter 221ಅಧ್ಯಾಯ 221ಶಾಂಗೃಕೋಪಾಖ್ಯಾನ-೨Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-221/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 222,
+              "title": "ಅಧ್ಯಾಯ 222",
+              "source_label": "Chapter 222ಅಧ್ಯಾಯ 222ಶಾಂಗೃಕೋಪಾಖ್ಯಾನ-೩Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-222/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 223,
+              "title": "ಅಧ್ಯಾಯ 223",
+              "source_label": "Chapter 223ಅಧ್ಯಾಯ 223ಶಾಂಗೃಕೋಪಾಖ್ಯಾನ-೪Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-223/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 224,
+              "title": "ಅಧ್ಯಾಯ 224",
+              "source_label": "Chapter 224ಅಧ್ಯಾಯ 224ಶಾಂಗೃಕೋಪಾಖ್ಯಾನ-೫Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-224/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            },
+            {
+              "number": 225,
+              "title": "ಅಧ್ಯಾಯ 225",
+              "source_label": "Chapter 225ಅಧ್ಯಾಯ 225ಶಾಂಗೃಕೋಪಾಖ್ಯಾನ-೬Read →",
+              "url": "https://www.vyasaonline.com/adi-parva-chapter-225/",
+              "source_index_url": "https://www.vyasaonline.com/adi-parva/khandavadaha-parva/"
+            }
+          ],
+          "derived_from_chapter_titles": false,
+          "error": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "number": 2,
+      "slug": "sabha-parva",
+      "title": "ಸಭಾ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/sabha-parva/",
+      "expected_chapters": 72,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 3,
+      "slug": "aranyaka-parva",
+      "title": "ಆರಣ್ಯಕ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/aranyaka-parva/",
+      "expected_chapters": 299,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 4,
+      "slug": "virata-parva",
+      "title": "ವಿರಾಟ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/virata-parva/",
+      "expected_chapters": 67,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 5,
+      "slug": "udyoga-parva",
+      "title": "ಉದ್ಯೋಗ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/udyoga-parva/",
+      "expected_chapters": 197,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 6,
+      "slug": "bhishma-parva",
+      "title": "ಭೀಷ್ಮ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/bhishma-parva/",
+      "expected_chapters": 117,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 7,
+      "slug": "drona-parva",
+      "title": "ದ್ರೋಣ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/drona-parva/",
+      "expected_chapters": 173,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 8,
+      "slug": "karna-parva",
+      "title": "ಕರ್ಣ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/karna-parva/",
+      "expected_chapters": 69,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 9,
+      "slug": "shalya-parva",
+      "title": "ಶಲ್ಯ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/shalya-parva/",
+      "expected_chapters": 64,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 10,
+      "slug": "sauptika-parva",
+      "title": "ಸೌಪ್ತಿಕ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/sauptika-parva/",
+      "expected_chapters": 18,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 11,
+      "slug": "stri-parva-maha",
+      "title": "ಸ್ತ್ರೀ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/stri-parva-maha/",
+      "expected_chapters": 27,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 12,
+      "slug": "shanti-parva",
+      "title": "ಶಾಂತಿ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/shanti-parva/",
+      "expected_chapters": 353,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 13,
+      "slug": "anushasana-parva-2",
+      "title": "ಅನುಶಾಸನ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/anushasana-parva-2/",
+      "expected_chapters": 154,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 14,
+      "slug": "ashwamedhika-parva",
+      "title": "ಅಶ್ವಮೇಧಿಕ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/ashwamedhika-parva/",
+      "expected_chapters": 96,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 15,
+      "slug": "ashramavasika-parva",
+      "title": "ಆಶ್ರಮವಾಸಿಕ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/ashramavasika-parva/",
+      "expected_chapters": 47,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 16,
+      "slug": "mausala-parva",
+      "title": "ಮೌಸಲ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/mausala-parva/",
+      "expected_chapters": 9,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 17,
+      "slug": "mahaprasthanika-parva",
+      "title": "ಮಹಾಪ್ರಸ್ಥಾನಿಕ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/mahaprasthanika-parva/",
+      "expected_chapters": 3,
+      "indexed": false,
+      "upa_parvas": []
+    },
+    {
+      "number": 18,
+      "slug": "swargarohana-parva",
+      "title": "ಸ್ವರ್ಗಾರೋಹಣ ಪರ್ವ",
+      "url": "https://www.vyasaonline.com/swargarohana-parva/",
+      "expected_chapters": 5,
+      "indexed": false,
+      "upa_parvas": []
+    }
+  ],
+  "updated_at": "2026-12-21T14:06:55+00:00"
+}
